@@ -2,64 +2,59 @@
   "model": "yoob-asr-pro-v1-medical",
   "medical_canonicalization": "Canonical M-WER v2: reference typo fixes + reviewed low-risk morphology, with dangerous clinical/drug confusables kept penalized",
   "files": 55,
-  "avg_wer": 0.083681,
-  "avg_m_wer": 0.029069,
-  "global_m_wer": 0.025397,
-  "global_m_cer": 0.5642,
-  "avg_medical_entity_recall": 0.9829,
-  "global_medical_token_recall": 0.9746,
-  "global_high_risk_m_wer": 0.064378,
+  "avg_wer": 0.084675,
+  "avg_m_wer": 0.029756,
+  "global_m_wer": 0.02381,
+  "global_m_cer": 0.5996,
+  "avg_medical_entity_recall": 0.9849,
+  "global_medical_token_recall": 0.9762,
+  "global_high_risk_m_wer": 0.060086,
   "global_high_risk_ref_count": 466,
   "global_per_category": {
     "drugs": {
       "ref_count": 466,
-      "correct": 436,
-      "substitutions": 23,
-      "deletions": 7,
-      "m_wer": 0.064378
+      "correct": 438,
+      "substitutions": 24,
+      "deletions": 4,
+      "m_wer": 0.060086
     },
     "conditions": {
       "ref_count": 391,
-      "correct": 377,
-      "substitutions": 6,
-      "deletions": 8,
-      "m_wer": 0.035806
+      "correct": 379,
+      "substitutions": 8,
+      "deletions": 4,
+      "m_wer": 0.030691
     },
     "symptoms": {
       "ref_count": 1162,
-      "correct": 1140,
-      "substitutions": 13,
-      "deletions": 9,
-      "m_wer": 0.018933
+      "correct": 1138,
+      "substitutions": 16,
+      "deletions": 8,
+      "m_wer": 0.020654
     },
     "anatomy": {
       "ref_count": 616,
-      "correct": 609,
+      "correct": 610,
       "substitutions": 5,
-      "deletions": 2,
-      "m_wer": 0.011364
+      "deletions": 1,
+      "m_wer": 0.00974
     },
     "clinical": {
       "ref_count": 493,
-      "correct": 486,
-      "substitutions": 3,
-      "deletions": 4,
-      "m_wer": 0.014199
+      "correct": 488,
+      "substitutions": 2,
+      "deletions": 3,
+      "m_wer": 0.010142
     }
   },
   "total_medical_ref_words": 3150,
-  "total_medical_correct": 3070,
-  "total_medical_substitutions": 50,
-  "total_medical_deletions": 30,
+  "total_medical_correct": 3075,
+  "total_medical_substitutions": 55,
+  "total_medical_deletions": 20,
   "top_medical_errors": [
     {
       "ref": "implanon",
       "hyp": "implant",
-      "count": 3
-    },
-    {
-      "ref": "modulite",
-      "hyp": "modulate",
       "count": 3
     },
     {
@@ -70,6 +65,11 @@
     {
       "ref": "hyperthyroidism",
       "hyp": "hypothyroidism",
+      "count": 2
+    },
+    {
+      "ref": "modulite",
+      "hyp": "modulate",
       "count": 2
     },
     {
@@ -113,18 +113,33 @@
       "count": 1
     },
     {
-      "ref": "skin",
-      "hyp": "the",
-      "count": 1
-    },
-    {
       "ref": "piriton",
       "hyp": "pyritin",
       "count": 1
     },
     {
       "ref": "nausea",
-      "hyp": "i",
+      "hyp": "noticed",
+      "count": 1
+    },
+    {
+      "ref": "vomiting",
+      "hyp": "a",
+      "count": 1
+    },
+    {
+      "ref": "symptom",
+      "hyp": "bowel",
+      "count": 1
+    },
+    {
+      "ref": "bowel",
+      "hyp": "not",
+      "count": 1
+    },
+    {
+      "ref": "pain",
+      "hyp": "not",
       "count": 1
     },
     {
@@ -133,29 +148,14 @@
       "count": 1
     },
     {
-      "ref": "antihistamine",
-      "hyp": "anti",
-      "count": 1
-    },
-    {
-      "ref": "blood",
-      "hyp": "forms",
-      "count": 1
-    },
-    {
-      "ref": "cough",
-      "hyp": "up",
-      "count": 1
-    },
-    {
-      "ref": "headache",
-      "hyp": "that",
+      "ref": "diabetes",
+      "hyp": "hospital",
       "count": 1
     }
   ],
   "per_file": [
     {
-      "wer": 0.117604,
+      "wer": 0.119795,
       "m_wer": 0.038462,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -230,7 +230,7 @@
       "file": "day1_consultation01"
     },
     {
-      "wer": 0.109319,
+      "wer": 0.111111,
       "m_wer": 0.021505,
       "m_cer": 0.8333,
       "medical_entity_recall": 1.0,
@@ -302,8 +302,8 @@
       "file": "day1_consultation02"
     },
     {
-      "wer": 0.095208,
-      "m_wer": 0.013889,
+      "wer": 0.097125,
+      "m_wer": 0.027778,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
       "medical_token_recall": 0.9861,
@@ -312,13 +312,18 @@
       "medical_correct": 71,
       "medical_substitutions": 0,
       "medical_deletions": 1,
-      "medical_insertions": 0,
-      "spurious_medical_insertions": 0,
+      "medical_insertions": 1,
+      "spurious_medical_insertions": 1,
       "medical_errors_detail": [
         {
           "type": "deletion",
           "reference": "cancer",
           "category": "conditions",
+          "file": "day1_consultation03"
+        },
+        {
+          "type": "insertion",
+          "hypothesis": "breathing",
           "file": "day1_consultation03"
         }
       ],
@@ -366,7 +371,7 @@
       "file": "day1_consultation03"
     },
     {
-      "wer": 0.114943,
+      "wer": 0.110708,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -424,15 +429,15 @@
     },
     {
       "wer": 0.085627,
-      "m_wer": 0.08046,
+      "m_wer": 0.057471,
       "m_cer": 0.3667,
       "medical_entity_recall": 0.9677,
-      "medical_token_recall": 0.9195,
+      "medical_token_recall": 0.9425,
       "total_ref_words": 1635,
       "total_medical_ref_words": 87,
-      "medical_correct": 80,
+      "medical_correct": 82,
       "medical_substitutions": 5,
-      "medical_deletions": 2,
+      "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
       "medical_errors_detail": [
@@ -469,18 +474,6 @@
           "file": "day1_consultation05"
         },
         {
-          "type": "deletion",
-          "reference": "urine",
-          "category": "anatomy",
-          "file": "day1_consultation05"
-        },
-        {
-          "type": "deletion",
-          "reference": "infection",
-          "category": "conditions",
-          "file": "day1_consultation05"
-        },
-        {
           "type": "substitution",
           "reference": "trimethoprim",
           "hypothesis": "trimethoprin",
@@ -501,10 +494,10 @@
         },
         "conditions": {
           "ref_count": 4,
-          "correct": 3,
+          "correct": 4,
           "substitutions": 0,
-          "deletions": 1,
-          "m_wer": 0.25
+          "deletions": 0,
+          "m_wer": 0.0
         },
         "symptoms": {
           "ref_count": 32,
@@ -515,10 +508,10 @@
         },
         "anatomy": {
           "ref_count": 24,
-          "correct": 22,
+          "correct": 23,
           "substitutions": 1,
-          "deletions": 1,
-          "m_wer": 0.083333
+          "deletions": 0,
+          "m_wer": 0.041667
         },
         "clinical": {
           "ref_count": 13,
@@ -534,30 +527,18 @@
     },
     {
       "wer": 0.10343,
-      "m_wer": 0.054945,
+      "m_wer": 0.032967,
       "m_cer": 0.4778,
-      "medical_entity_recall": 0.9355,
-      "medical_token_recall": 0.9451,
+      "medical_entity_recall": 0.9677,
+      "medical_token_recall": 0.967,
       "total_ref_words": 1837,
       "total_medical_ref_words": 91,
-      "medical_correct": 86,
+      "medical_correct": 88,
       "medical_substitutions": 3,
-      "medical_deletions": 2,
+      "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
       "medical_errors_detail": [
-        {
-          "type": "deletion",
-          "reference": "medicine",
-          "category": "drugs",
-          "file": "day1_consultation06"
-        },
-        {
-          "type": "deletion",
-          "reference": "cough",
-          "category": "symptoms",
-          "file": "day1_consultation06"
-        },
         {
           "type": "substitution",
           "reference": "ankles",
@@ -584,14 +565,14 @@
         }
       ],
       "unique_medical_terms_in_ref": 31,
-      "unique_medical_terms_found": 29,
+      "unique_medical_terms_found": 30,
       "per_category": {
         "drugs": {
           "ref_count": 10,
-          "correct": 7,
+          "correct": 8,
           "substitutions": 2,
-          "deletions": 1,
-          "m_wer": 0.3
+          "deletions": 0,
+          "m_wer": 0.2
         },
         "conditions": {
           "ref_count": 2,
@@ -602,10 +583,10 @@
         },
         "symptoms": {
           "ref_count": 25,
-          "correct": 24,
+          "correct": 25,
           "substitutions": 0,
-          "deletions": 1,
-          "m_wer": 0.04
+          "deletions": 0,
+          "m_wer": 0.0
         },
         "anatomy": {
           "ref_count": 38,
@@ -622,20 +603,20 @@
           "m_wer": 0.0
         }
       },
-      "high_risk_m_wer": 0.3,
+      "high_risk_m_wer": 0.2,
       "high_risk_ref_count": 10,
       "file": "day1_consultation06"
     },
     {
-      "wer": 0.085125,
-      "m_wer": 0.065574,
-      "m_cer": 0.6786,
+      "wer": 0.077386,
+      "m_wer": 0.04918,
+      "m_cer": 0.5179,
       "medical_entity_recall": 0.9655,
-      "medical_token_recall": 0.9508,
+      "medical_token_recall": 0.9672,
       "total_ref_words": 1163,
       "total_medical_ref_words": 61,
-      "medical_correct": 58,
-      "medical_substitutions": 3,
+      "medical_correct": 59,
+      "medical_substitutions": 2,
       "medical_deletions": 0,
       "medical_insertions": 1,
       "spurious_medical_insertions": 1,
@@ -651,14 +632,6 @@
           "hypothesis": "yes",
           "category": "conditions",
           "cer": 0.75,
-          "file": "day1_consultation08"
-        },
-        {
-          "type": "substitution",
-          "reference": "skin",
-          "hypothesis": "the",
-          "category": "anatomy",
-          "cer": 1.0,
           "file": "day1_consultation08"
         },
         {
@@ -696,10 +669,10 @@
         },
         "anatomy": {
           "ref_count": 15,
-          "correct": 14,
-          "substitutions": 1,
+          "correct": 15,
+          "substitutions": 0,
           "deletions": 0,
-          "m_wer": 0.066667
+          "m_wer": 0.0
         },
         "clinical": {
           "ref_count": 8,
@@ -715,7 +688,7 @@
     },
     {
       "wer": 0.100257,
-      "m_wer": 0.014085,
+      "m_wer": 0.028169,
       "m_cer": 0.0833,
       "medical_entity_recall": 0.963,
       "medical_token_recall": 0.9859,
@@ -724,9 +697,14 @@
       "medical_correct": 70,
       "medical_substitutions": 1,
       "medical_deletions": 0,
-      "medical_insertions": 0,
-      "spurious_medical_insertions": 0,
+      "medical_insertions": 1,
+      "spurious_medical_insertions": 1,
       "medical_errors_detail": [
+        {
+          "type": "insertion",
+          "hypothesis": "medical",
+          "file": "day1_consultation09"
+        },
         {
           "type": "substitution",
           "reference": "trimethoprim",
@@ -780,15 +758,15 @@
       "file": "day1_consultation09"
     },
     {
-      "wer": 0.126078,
-      "m_wer": 0.013333,
-      "m_cer": 1.0,
+      "wer": 0.121228,
+      "m_wer": 0.053333,
+      "m_cer": 0.9083,
       "medical_entity_recall": 1.0,
-      "medical_token_recall": 0.9867,
+      "medical_token_recall": 0.9467,
       "total_ref_words": 1856,
       "total_medical_ref_words": 75,
-      "medical_correct": 74,
-      "medical_substitutions": 1,
+      "medical_correct": 71,
+      "medical_substitutions": 4,
       "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
@@ -796,9 +774,33 @@
         {
           "type": "substitution",
           "reference": "nausea",
-          "hypothesis": "i",
+          "hypothesis": "noticed",
+          "category": "symptoms",
+          "cer": 0.8333,
+          "file": "day1_consultation10"
+        },
+        {
+          "type": "substitution",
+          "reference": "vomiting",
+          "hypothesis": "a",
           "category": "symptoms",
           "cer": 1.0,
+          "file": "day1_consultation10"
+        },
+        {
+          "type": "substitution",
+          "reference": "symptom",
+          "hypothesis": "bowel",
+          "category": "symptoms",
+          "cer": 1.0,
+          "file": "day1_consultation10"
+        },
+        {
+          "type": "substitution",
+          "reference": "bowel",
+          "hypothesis": "not",
+          "category": "anatomy",
+          "cer": 0.8,
           "file": "day1_consultation10"
         }
       ],
@@ -821,17 +823,17 @@
         },
         "symptoms": {
           "ref_count": 37,
-          "correct": 36,
-          "substitutions": 1,
+          "correct": 34,
+          "substitutions": 3,
           "deletions": 0,
-          "m_wer": 0.027027
+          "m_wer": 0.081081
         },
         "anatomy": {
           "ref_count": 24,
-          "correct": 24,
-          "substitutions": 0,
+          "correct": 23,
+          "substitutions": 1,
           "deletions": 0,
-          "m_wer": 0.0
+          "m_wer": 0.041667
         },
         "clinical": {
           "ref_count": 4,
@@ -846,7 +848,7 @@
       "file": "day1_consultation10"
     },
     {
-      "wer": 0.083904,
+      "wer": 0.081336,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -903,7 +905,7 @@
       "file": "day1_consultation11"
     },
     {
-      "wer": 0.088312,
+      "wer": 0.083983,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -960,7 +962,7 @@
       "file": "day1_consultation12"
     },
     {
-      "wer": 0.059834,
+      "wer": 0.05628,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1017,19 +1019,32 @@
       "file": "day1_consultation13"
     },
     {
-      "wer": 0.106667,
-      "m_wer": 0.060976,
-      "m_cer": 1.0,
+      "wer": 0.110769,
+      "m_wer": 0.073171,
+      "m_cer": 0.9583,
       "medical_entity_recall": 0.9706,
       "medical_token_recall": 0.9634,
       "total_ref_words": 1950,
       "total_medical_ref_words": 82,
       "medical_correct": 79,
-      "medical_substitutions": 1,
-      "medical_deletions": 2,
-      "medical_insertions": 2,
-      "spurious_medical_insertions": 2,
+      "medical_substitutions": 3,
+      "medical_deletions": 0,
+      "medical_insertions": 3,
+      "spurious_medical_insertions": 3,
       "medical_errors_detail": [
+        {
+          "type": "insertion",
+          "hypothesis": "pain",
+          "file": "day1_consultation14"
+        },
+        {
+          "type": "substitution",
+          "reference": "pain",
+          "hypothesis": "not",
+          "category": "symptoms",
+          "cer": 1.0,
+          "file": "day1_consultation14"
+        },
         {
           "type": "substitution",
           "reference": "discharge",
@@ -1049,15 +1064,11 @@
           "file": "day1_consultation14"
         },
         {
-          "type": "deletion",
+          "type": "substitution",
           "reference": "diabetes",
+          "hypothesis": "hospital",
           "category": "conditions",
-          "file": "day1_consultation14"
-        },
-        {
-          "type": "deletion",
-          "reference": "diarrhea",
-          "category": "conditions",
+          "cer": 0.875,
           "file": "day1_consultation14"
         }
       ],
@@ -1073,17 +1084,17 @@
         },
         "conditions": {
           "ref_count": 11,
-          "correct": 9,
-          "substitutions": 0,
-          "deletions": 2,
-          "m_wer": 0.181818
+          "correct": 10,
+          "substitutions": 1,
+          "deletions": 0,
+          "m_wer": 0.090909
         },
         "symptoms": {
           "ref_count": 34,
-          "correct": 33,
-          "substitutions": 1,
+          "correct": 32,
+          "substitutions": 2,
           "deletions": 0,
-          "m_wer": 0.029412
+          "m_wer": 0.058824
         },
         "anatomy": {
           "ref_count": 20,
@@ -1105,16 +1116,16 @@
       "file": "day1_consultation14"
     },
     {
-      "wer": 0.107874,
+      "wer": 0.112598,
       "m_wer": 0.065217,
-      "m_cer": 0.6923,
+      "m_cer": 0.4615,
       "medical_entity_recall": 0.96,
       "medical_token_recall": 0.9565,
       "total_ref_words": 1270,
       "total_medical_ref_words": 46,
       "medical_correct": 44,
-      "medical_substitutions": 1,
-      "medical_deletions": 1,
+      "medical_substitutions": 2,
+      "medical_deletions": 0,
       "medical_insertions": 1,
       "spurious_medical_insertions": 1,
       "medical_errors_detail": [
@@ -1124,9 +1135,11 @@
           "file": "day1_consultation15"
         },
         {
-          "type": "deletion",
+          "type": "substitution",
           "reference": "antihistamine",
+          "hypothesis": "antistamin",
           "category": "drugs",
+          "cer": 0.2308,
           "file": "day1_consultation15"
         },
         {
@@ -1144,8 +1157,8 @@
         "drugs": {
           "ref_count": 8,
           "correct": 6,
-          "substitutions": 1,
-          "deletions": 1,
+          "substitutions": 2,
+          "deletions": 0,
           "m_wer": 0.25
         },
         "conditions": {
@@ -1182,7 +1195,7 @@
       "file": "day1_consultation15"
     },
     {
-      "wer": 0.083761,
+      "wer": 0.092308,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1239,25 +1252,19 @@
       "file": "day2_consultation01"
     },
     {
-      "wer": 0.093009,
-      "m_wer": 0.057692,
+      "wer": 0.093602,
+      "m_wer": 0.038462,
       "m_cer": 1.0,
-      "medical_entity_recall": 0.9524,
-      "medical_token_recall": 0.9423,
+      "medical_entity_recall": 1.0,
+      "medical_token_recall": 0.9615,
       "total_ref_words": 1688,
       "total_medical_ref_words": 52,
-      "medical_correct": 49,
+      "medical_correct": 50,
       "medical_substitutions": 1,
-      "medical_deletions": 2,
+      "medical_deletions": 1,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
       "medical_errors_detail": [
-        {
-          "type": "deletion",
-          "reference": "medical",
-          "category": "clinical",
-          "file": "day2_consultation02"
-        },
         {
           "type": "deletion",
           "reference": "skin",
@@ -1274,7 +1281,7 @@
         }
       ],
       "unique_medical_terms_in_ref": 21,
-      "unique_medical_terms_found": 20,
+      "unique_medical_terms_found": 21,
       "per_category": {
         "drugs": {
           "ref_count": 4,
@@ -1306,10 +1313,10 @@
         },
         "clinical": {
           "ref_count": 15,
-          "correct": 14,
+          "correct": 15,
           "substitutions": 0,
-          "deletions": 1,
-          "m_wer": 0.066667
+          "deletions": 0,
+          "m_wer": 0.0
         }
       },
       "high_risk_m_wer": 0.0,
@@ -1317,7 +1324,7 @@
       "file": "day2_consultation02"
     },
     {
-      "wer": 0.107444,
+      "wer": 0.115871,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1374,7 +1381,7 @@
       "file": "day2_consultation03"
     },
     {
-      "wer": 0.072877,
+      "wer": 0.071781,
       "m_wer": 0.029412,
       "m_cer": 0.8,
       "medical_entity_recall": 1.0,
@@ -1446,7 +1453,7 @@
       "file": "day2_consultation04"
     },
     {
-      "wer": 0.045905,
+      "wer": 0.051122,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1503,8 +1510,8 @@
       "file": "day2_consultation05"
     },
     {
-      "wer": 0.079463,
-      "m_wer": 0.03125,
+      "wer": 0.072755,
+      "m_wer": 0.046875,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
       "medical_token_recall": 0.9688,
@@ -1513,9 +1520,14 @@
       "medical_correct": 62,
       "medical_substitutions": 0,
       "medical_deletions": 2,
-      "medical_insertions": 0,
-      "spurious_medical_insertions": 0,
+      "medical_insertions": 1,
+      "spurious_medical_insertions": 1,
       "medical_errors_detail": [
+        {
+          "type": "insertion",
+          "hypothesis": "anxiety",
+          "file": "day2_consultation06"
+        },
         {
           "type": "deletion",
           "reference": "pharmacy",
@@ -1573,7 +1585,7 @@
       "file": "day2_consultation06"
     },
     {
-      "wer": 0.092846,
+      "wer": 0.103501,
       "m_wer": 0.022727,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1637,7 +1649,7 @@
       "file": "day2_consultation07"
     },
     {
-      "wer": 0.071074,
+      "wer": 0.074931,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1694,7 +1706,7 @@
       "file": "day2_consultation08"
     },
     {
-      "wer": 0.085714,
+      "wer": 0.076847,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1751,7 +1763,7 @@
       "file": "day2_consultation09"
     },
     {
-      "wer": 0.061977,
+      "wer": 0.060302,
       "m_wer": 0.033333,
       "m_cer": 0.875,
       "medical_entity_recall": 1.0,
@@ -1823,15 +1835,15 @@
       "file": "day2_consultation10"
     },
     {
-      "wer": 0.092332,
-      "m_wer": 0.021739,
-      "m_cer": 0.2857,
+      "wer": 0.090767,
+      "m_wer": 0.043478,
+      "m_cer": 0.5429,
       "medical_entity_recall": 0.9412,
-      "medical_token_recall": 0.9783,
+      "medical_token_recall": 0.9565,
       "total_ref_words": 1278,
       "total_medical_ref_words": 46,
-      "medical_correct": 45,
-      "medical_substitutions": 1,
+      "medical_correct": 44,
+      "medical_substitutions": 2,
       "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
@@ -1842,6 +1854,14 @@
           "hypothesis": "peritin",
           "category": "drugs",
           "cer": 0.2857,
+          "file": "day3_consultation01"
+        },
+        {
+          "type": "substitution",
+          "reference": "dizzy",
+          "hypothesis": "busy",
+          "category": "symptoms",
+          "cer": 0.8,
           "file": "day3_consultation01"
         }
       ],
@@ -1864,10 +1884,10 @@
         },
         "symptoms": {
           "ref_count": 12,
-          "correct": 12,
-          "substitutions": 0,
+          "correct": 11,
+          "substitutions": 1,
           "deletions": 0,
-          "m_wer": 0.0
+          "m_wer": 0.083333
         },
         "anatomy": {
           "ref_count": 7,
@@ -1889,7 +1909,7 @@
       "file": "day3_consultation01"
     },
     {
-      "wer": 0.082456,
+      "wer": 0.099123,
       "m_wer": 0.020833,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -1952,8 +1972,8 @@
       "file": "day3_consultation02"
     },
     {
-      "wer": 0.10602,
-      "m_wer": 0.105263,
+      "wer": 0.114106,
+      "m_wer": 0.122807,
       "m_cer": 0.55,
       "medical_entity_recall": 0.913,
       "medical_token_recall": 0.9649,
@@ -1962,8 +1982,8 @@
       "medical_correct": 55,
       "medical_substitutions": 2,
       "medical_deletions": 0,
-      "medical_insertions": 4,
-      "spurious_medical_insertions": 4,
+      "medical_insertions": 5,
+      "spurious_medical_insertions": 5,
       "medical_errors_detail": [
         {
           "type": "insertion",
@@ -1991,6 +2011,11 @@
           "hypothesis": "hayfever",
           "category": "symptoms",
           "cer": 0.6,
+          "file": "day3_consultation04"
+        },
+        {
+          "type": "insertion",
+          "hypothesis": "breathing",
           "file": "day3_consultation04"
         },
         {
@@ -2047,27 +2072,18 @@
     },
     {
       "wer": 0.065895,
-      "m_wer": 0.037037,
-      "m_cer": 0.8333,
+      "m_wer": 0.0,
+      "m_cer": 0.0,
       "medical_entity_recall": 1.0,
-      "medical_token_recall": 0.963,
+      "medical_token_recall": 1.0,
       "total_ref_words": 1123,
       "total_medical_ref_words": 27,
-      "medical_correct": 26,
-      "medical_substitutions": 1,
+      "medical_correct": 27,
+      "medical_substitutions": 0,
       "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
-      "medical_errors_detail": [
-        {
-          "type": "substitution",
-          "reference": "prescription",
-          "hypothesis": "across",
-          "category": "clinical",
-          "cer": 0.8333,
-          "file": "day3_consultation05"
-        }
-      ],
+      "medical_errors_detail": [],
       "unique_medical_terms_in_ref": 17,
       "unique_medical_terms_found": 17,
       "per_category": {
@@ -2101,10 +2117,10 @@
         },
         "clinical": {
           "ref_count": 8,
-          "correct": 7,
-          "substitutions": 1,
+          "correct": 8,
+          "substitutions": 0,
           "deletions": 0,
-          "m_wer": 0.125
+          "m_wer": 0.0
         }
       },
       "high_risk_m_wer": 0.0,
@@ -2169,28 +2185,22 @@
       "file": "day3_consultation06"
     },
     {
-      "wer": 0.105085,
+      "wer": 0.116102,
       "m_wer": 0.084746,
-      "m_cer": 0.1333,
+      "m_cer": 0.4952,
       "medical_entity_recall": 0.92,
-      "medical_token_recall": 0.9322,
+      "medical_token_recall": 0.9492,
       "total_ref_words": 1180,
       "total_medical_ref_words": 59,
-      "medical_correct": 55,
-      "medical_substitutions": 1,
-      "medical_deletions": 3,
-      "medical_insertions": 1,
-      "spurious_medical_insertions": 1,
+      "medical_correct": 56,
+      "medical_substitutions": 2,
+      "medical_deletions": 1,
+      "medical_insertions": 2,
+      "spurious_medical_insertions": 2,
       "medical_errors_detail": [
         {
           "type": "insertion",
           "hypothesis": "eczema",
-          "file": "day3_consultation07"
-        },
-        {
-          "type": "deletion",
-          "reference": "steroid",
-          "category": "drugs",
           "file": "day3_consultation07"
         },
         {
@@ -2200,9 +2210,11 @@
           "file": "day3_consultation07"
         },
         {
-          "type": "deletion",
+          "type": "substitution",
           "reference": "hypothyroidism",
+          "hypothesis": "hi",
           "category": "conditions",
+          "cer": 0.8571,
           "file": "day3_consultation07"
         },
         {
@@ -2212,6 +2224,11 @@
           "category": "conditions",
           "cer": 0.1333,
           "file": "day3_consultation07"
+        },
+        {
+          "type": "insertion",
+          "hypothesis": "breathing",
+          "file": "day3_consultation07"
         }
       ],
       "unique_medical_terms_in_ref": 25,
@@ -2219,16 +2236,16 @@
       "per_category": {
         "drugs": {
           "ref_count": 16,
-          "correct": 15,
+          "correct": 16,
           "substitutions": 0,
-          "deletions": 1,
-          "m_wer": 0.0625
+          "deletions": 0,
+          "m_wer": 0.0
         },
         "conditions": {
           "ref_count": 15,
           "correct": 13,
-          "substitutions": 1,
-          "deletions": 1,
+          "substitutions": 2,
+          "deletions": 0,
           "m_wer": 0.133333
         },
         "symptoms": {
@@ -2253,12 +2270,12 @@
           "m_wer": 0.0
         }
       },
-      "high_risk_m_wer": 0.0625,
+      "high_risk_m_wer": 0.0,
       "high_risk_ref_count": 16,
       "file": "day3_consultation07"
     },
     {
-      "wer": 0.097933,
+      "wer": 0.107726,
       "m_wer": 0.02,
       "m_cer": 1.0,
       "medical_entity_recall": 0.9583,
@@ -2324,7 +2341,7 @@
       "file": "day3_consultation08"
     },
     {
-      "wer": 0.069386,
+      "wer": 0.075949,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -2438,19 +2455,27 @@
       "file": "day3_consultation10"
     },
     {
-      "wer": 0.083987,
-      "m_wer": 0.019231,
-      "m_cer": 0.0,
+      "wer": 0.082418,
+      "m_wer": 0.038462,
+      "m_cer": 0.5,
       "medical_entity_recall": 1.0,
-      "medical_token_recall": 1.0,
+      "medical_token_recall": 0.9808,
       "total_ref_words": 1274,
       "total_medical_ref_words": 52,
-      "medical_correct": 52,
-      "medical_substitutions": 0,
+      "medical_correct": 51,
+      "medical_substitutions": 1,
       "medical_deletions": 0,
       "medical_insertions": 1,
       "spurious_medical_insertions": 1,
       "medical_errors_detail": [
+        {
+          "type": "substitution",
+          "reference": "medicine",
+          "hypothesis": "medication",
+          "category": "drugs",
+          "cer": 0.5,
+          "file": "day4_consultation01"
+        },
         {
           "type": "insertion",
           "hypothesis": "aspirin",
@@ -2462,10 +2487,10 @@
       "per_category": {
         "drugs": {
           "ref_count": 3,
-          "correct": 3,
-          "substitutions": 0,
+          "correct": 2,
+          "substitutions": 1,
           "deletions": 0,
-          "m_wer": 0.0
+          "m_wer": 0.333333
         },
         "conditions": {
           "ref_count": 5,
@@ -2496,12 +2521,12 @@
           "m_wer": 0.0
         }
       },
-      "high_risk_m_wer": 0.0,
+      "high_risk_m_wer": 0.333333,
       "high_risk_ref_count": 3,
       "file": "day4_consultation01"
     },
     {
-      "wer": 0.054662,
+      "wer": 0.053859,
       "m_wer": 0.035714,
       "m_cer": 0.1333,
       "medical_entity_recall": 0.9231,
@@ -2567,7 +2592,7 @@
       "file": "day4_consultation02"
     },
     {
-      "wer": 0.040078,
+      "wer": 0.041056,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -2681,25 +2706,19 @@
       "file": "day4_consultation04"
     },
     {
-      "wer": 0.108696,
-      "m_wer": 0.040541,
+      "wer": 0.104859,
+      "m_wer": 0.027027,
       "m_cer": 1.2,
       "medical_entity_recall": 1.0,
-      "medical_token_recall": 0.9595,
+      "medical_token_recall": 0.973,
       "total_ref_words": 1564,
       "total_medical_ref_words": 74,
-      "medical_correct": 71,
+      "medical_correct": 72,
       "medical_substitutions": 1,
-      "medical_deletions": 2,
+      "medical_deletions": 1,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
       "medical_errors_detail": [
-        {
-          "type": "deletion",
-          "reference": "pain",
-          "category": "symptoms",
-          "file": "day4_consultation05"
-        },
         {
           "type": "deletion",
           "reference": "inhaler",
@@ -2734,10 +2753,10 @@
         },
         "symptoms": {
           "ref_count": 25,
-          "correct": 24,
+          "correct": 25,
           "substitutions": 0,
-          "deletions": 1,
-          "m_wer": 0.04
+          "deletions": 0,
+          "m_wer": 0.0
         },
         "anatomy": {
           "ref_count": 23,
@@ -2759,7 +2778,7 @@
       "file": "day4_consultation05"
     },
     {
-      "wer": 0.076364,
+      "wer": 0.073939,
       "m_wer": 0.027027,
       "m_cer": 0.0,
       "medical_entity_recall": 0.9524,
@@ -2828,7 +2847,7 @@
       "file": "day4_consultation06"
     },
     {
-      "wer": 0.088825,
+      "wer": 0.089398,
       "m_wer": 0.021739,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -2896,7 +2915,7 @@
       "file": "day4_consultation07"
     },
     {
-      "wer": 0.081464,
+      "wer": 0.077332,
       "m_wer": 0.064516,
       "m_cer": 0.1964,
       "medical_entity_recall": 1.0,
@@ -2970,15 +2989,15 @@
       "file": "day4_consultation08"
     },
     {
-      "wer": 0.079505,
-      "m_wer": 0.084034,
-      "m_cer": 0.2719,
-      "medical_entity_recall": 0.9706,
-      "medical_token_recall": 0.916,
+      "wer": 0.078327,
+      "m_wer": 0.07563,
+      "m_cer": 0.3167,
+      "medical_entity_recall": 1.0,
+      "medical_token_recall": 0.9244,
       "total_ref_words": 1698,
       "total_medical_ref_words": 119,
-      "medical_correct": 109,
-      "medical_substitutions": 8,
+      "medical_correct": 110,
+      "medical_substitutions": 7,
       "medical_deletions": 2,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
@@ -3001,18 +3020,10 @@
         },
         {
           "type": "substitution",
-          "reference": "modulite",
-          "hypothesis": "modulate",
-          "category": "drugs",
-          "cer": 0.125,
-          "file": "day4_consultation09"
-        },
-        {
-          "type": "substitution",
           "reference": "clenil",
-          "hypothesis": "clonil",
+          "hypothesis": "clonal",
           "category": "drugs",
-          "cer": 0.1667,
+          "cer": 0.3333,
           "file": "day4_consultation09"
         },
         {
@@ -3061,14 +3072,14 @@
         }
       ],
       "unique_medical_terms_in_ref": 34,
-      "unique_medical_terms_found": 33,
+      "unique_medical_terms_found": 34,
       "per_category": {
         "drugs": {
           "ref_count": 41,
-          "correct": 33,
-          "substitutions": 7,
+          "correct": 34,
+          "substitutions": 6,
           "deletions": 1,
-          "m_wer": 0.195122
+          "m_wer": 0.170732
         },
         "conditions": {
           "ref_count": 14,
@@ -3099,12 +3110,12 @@
           "m_wer": 0.0
         }
       },
-      "high_risk_m_wer": 0.195122,
+      "high_risk_m_wer": 0.170732,
       "high_risk_ref_count": 41,
       "file": "day4_consultation09"
     },
     {
-      "wer": 0.069503,
+      "wer": 0.065309,
       "m_wer": 0.013514,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -3168,21 +3179,28 @@
       "file": "day4_consultation10"
     },
     {
-      "wer": 0.070048,
-      "m_wer": 0.0,
+      "wer": 0.072464,
+      "m_wer": 0.018868,
       "m_cer": 0.0,
-      "medical_entity_recall": 1.0,
-      "medical_token_recall": 1.0,
+      "medical_entity_recall": 0.9643,
+      "medical_token_recall": 0.9811,
       "total_ref_words": 1242,
       "total_medical_ref_words": 53,
-      "medical_correct": 53,
+      "medical_correct": 52,
       "medical_substitutions": 0,
-      "medical_deletions": 0,
+      "medical_deletions": 1,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
-      "medical_errors_detail": [],
+      "medical_errors_detail": [
+        {
+          "type": "deletion",
+          "reference": "painful",
+          "category": "symptoms",
+          "file": "day5_consultation01"
+        }
+      ],
       "unique_medical_terms_in_ref": 28,
-      "unique_medical_terms_found": 28,
+      "unique_medical_terms_found": 27,
       "per_category": {
         "drugs": {
           "ref_count": 11,
@@ -3200,10 +3218,10 @@
         },
         "symptoms": {
           "ref_count": 26,
-          "correct": 26,
+          "correct": 25,
           "substitutions": 0,
-          "deletions": 0,
-          "m_wer": 0.0
+          "deletions": 1,
+          "m_wer": 0.038462
         },
         "anatomy": {
           "ref_count": 5,
@@ -3225,7 +3243,7 @@
       "file": "day5_consultation01"
     },
     {
-      "wer": 0.059963,
+      "wer": 0.060886,
       "m_wer": 0.0,
       "m_cer": 0.0,
       "medical_entity_recall": 1.0,
@@ -3282,7 +3300,7 @@
       "file": "day5_consultation02"
     },
     {
-      "wer": 0.063103,
+      "wer": 0.063505,
       "m_wer": 0.060606,
       "m_cer": 1.0,
       "medical_entity_recall": 1.0,
@@ -3353,7 +3371,7 @@
       "file": "day5_consultation03"
     },
     {
-      "wer": 0.15918,
+      "wer": 0.162333,
       "m_wer": 0.098039,
       "m_cer": 1.0093,
       "medical_entity_recall": 1.0,
@@ -3511,45 +3529,28 @@
       "file": "day5_consultation05"
     },
     {
-      "wer": 0.081646,
-      "m_wer": 0.039216,
-      "m_cer": 0.6944,
-      "medical_entity_recall": 0.9615,
-      "medical_token_recall": 0.9608,
+      "wer": 0.080993,
+      "m_wer": 0.0,
+      "m_cer": 0.0,
+      "medical_entity_recall": 1.0,
+      "medical_token_recall": 1.0,
       "total_ref_words": 1531,
       "total_medical_ref_words": 51,
-      "medical_correct": 49,
-      "medical_substitutions": 2,
+      "medical_correct": 51,
+      "medical_substitutions": 0,
       "medical_deletions": 0,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
-      "medical_errors_detail": [
-        {
-          "type": "substitution",
-          "reference": "cramps",
-          "hypothesis": "comes",
-          "category": "symptoms",
-          "cer": 0.5,
-          "file": "day5_consultation06"
-        },
-        {
-          "type": "substitution",
-          "reference": "ibuprofen",
-          "hypothesis": "i",
-          "category": "drugs",
-          "cer": 0.8889,
-          "file": "day5_consultation06"
-        }
-      ],
+      "medical_errors_detail": [],
       "unique_medical_terms_in_ref": 26,
-      "unique_medical_terms_found": 25,
+      "unique_medical_terms_found": 26,
       "per_category": {
         "drugs": {
           "ref_count": 3,
-          "correct": 2,
-          "substitutions": 1,
+          "correct": 3,
+          "substitutions": 0,
           "deletions": 0,
-          "m_wer": 0.333333
+          "m_wer": 0.0
         },
         "conditions": {
           "ref_count": 6,
@@ -3560,10 +3561,10 @@
         },
         "symptoms": {
           "ref_count": 21,
-          "correct": 20,
-          "substitutions": 1,
+          "correct": 21,
+          "substitutions": 0,
           "deletions": 0,
-          "m_wer": 0.047619
+          "m_wer": 0.0
         },
         "anatomy": {
           "ref_count": 16,
@@ -3580,7 +3581,7 @@
           "m_wer": 0.0
         }
       },
-      "high_risk_m_wer": 0.333333,
+      "high_risk_m_wer": 0.0,
       "high_risk_ref_count": 3,
       "file": "day5_consultation06"
     },
@@ -3642,9 +3643,9 @@
       "file": "day5_consultation07"
     },
     {
-      "wer": 0.047994,
-      "m_wer": 0.045455,
-      "m_cer": 0.6667,
+      "wer": 0.04878,
+      "m_wer": 0.060606,
+      "m_cer": 0.8333,
       "medical_entity_recall": 0.9615,
       "medical_token_recall": 0.9697,
       "total_ref_words": 1271,
@@ -3652,15 +3653,20 @@
       "medical_correct": 64,
       "medical_substitutions": 1,
       "medical_deletions": 1,
-      "medical_insertions": 1,
-      "spurious_medical_insertions": 1,
+      "medical_insertions": 2,
+      "spurious_medical_insertions": 2,
       "medical_errors_detail": [
+        {
+          "type": "insertion",
+          "hypothesis": "dizzy",
+          "file": "day5_consultation08"
+        },
         {
           "type": "substitution",
           "reference": "wheezy",
-          "hypothesis": "dizzy",
+          "hypothesis": "busy",
           "category": "symptoms",
-          "cer": 0.6667,
+          "cer": 0.8333,
           "file": "day5_consultation08"
         },
         {
@@ -3719,8 +3725,8 @@
       "file": "day5_consultation08"
     },
     {
-      "wer": 0.103372,
-      "m_wer": 0.026667,
+      "wer": 0.105572,
+      "m_wer": 0.04,
       "m_cer": 1.0,
       "medical_entity_recall": 0.9722,
       "medical_token_recall": 0.9867,
@@ -3729,9 +3735,14 @@
       "medical_correct": 74,
       "medical_substitutions": 1,
       "medical_deletions": 0,
-      "medical_insertions": 1,
-      "spurious_medical_insertions": 1,
+      "medical_insertions": 2,
+      "spurious_medical_insertions": 2,
       "medical_errors_detail": [
+        {
+          "type": "insertion",
+          "hypothesis": "chest",
+          "file": "day5_consultation09"
+        },
         {
           "type": "insertion",
           "hypothesis": "hayfever",
@@ -3790,15 +3801,15 @@
       "file": "day5_consultation09"
     },
     {
-      "wer": 0.071336,
-      "m_wer": 0.044776,
-      "m_cer": 0.1111,
+      "wer": 0.075875,
+      "m_wer": 0.059701,
+      "m_cer": 0.5,
       "medical_entity_recall": 1.0,
-      "medical_token_recall": 0.9552,
+      "medical_token_recall": 0.9403,
       "total_ref_words": 1542,
       "total_medical_ref_words": 67,
-      "medical_correct": 64,
-      "medical_substitutions": 1,
+      "medical_correct": 63,
+      "medical_substitutions": 2,
       "medical_deletions": 2,
       "medical_insertions": 0,
       "spurious_medical_insertions": 0,
@@ -3817,6 +3828,14 @@
         },
         {
           "type": "substitution",
+          "reference": "ibuprofen",
+          "hypothesis": "epidural",
+          "category": "drugs",
+          "cer": 0.8889,
+          "file": "day5_consultation10"
+        },
+        {
+          "type": "substitution",
           "reference": "prescribe",
           "hypothesis": "prescribed",
           "category": "clinical",
@@ -3829,10 +3848,10 @@
       "per_category": {
         "drugs": {
           "ref_count": 10,
-          "correct": 10,
-          "substitutions": 0,
+          "correct": 9,
+          "substitutions": 1,
           "deletions": 0,
-          "m_wer": 0.0
+          "m_wer": 0.1
         },
         "conditions": {
           "ref_count": 6,
@@ -3863,12 +3882,12 @@
           "m_wer": 0.142857
         }
       },
-      "high_risk_m_wer": 0.0,
+      "high_risk_m_wer": 0.1,
       "high_risk_ref_count": 10,
       "file": "day5_consultation10"
     },
     {
-      "wer": 0.0565,
+      "wer": 0.057,
       "m_wer": 0.065217,
       "m_cer": 0.5583,
       "medical_entity_recall": 0.913,

@@ -7,7 +7,7 @@ Built by [Omi Health](https://omi.health) · [All research](https://omi.health/r
 
 ## Leaderboard
 
-**Dataset**: PriMock57 (55 files, ~80,500 words) | **Models**: 43 comparable single-stream models | **Updated**: 2026-11-30
+**Dataset**: PriMock57 (55 files, ~80,500 words) | **Models**: 43 comparable single-stream models | **Updated**: 2026-12-01
 
 ### Ranked by Canonical Medical WER (M-WER)
 
@@ -18,8 +18,8 @@ Built by [Omi Health](https://omi.health) · [All research](https://omi.health/r
 | 3 | VibeVoice-ASR 9B | 8.34% | 1.81% | 4.5% | 96.7s | H100 |
 | 4 | Google Gemini 3 Flash Preview | 11.33% | 2.03% | 3.0% | 51.5s | API |
 | 5 | Soniox stt-async-v4 | 9.18% | 2.06% | 5.4% | 46.2s | API |
-| 6 | ElevenLabs Scribe v2 | 9.72% | 2.54% | 2.8% | 43.5s | API |
-| 7 | Yoob-ASR-Pro v1 (medical) | 8.37% | 2.54% | 6.4% | 53.7s | API |
+| 6 | Yoob-ASR-Pro v1 (medical) | 8.47% | 2.38% | 6.0% | 17.7s | API |
+| 7 | ElevenLabs Scribe v2 | 9.72% | 2.54% | 2.8% | 43.5s | API |
 | 8 | AssemblyAI Universal-3 Pro (medical-v1) | 9.55% | 2.83% | 4.9% | 37.3s | API |
 | 9 | Qwen3 ASR 1.7B | 9.00% | 3.14% | 7.1% | 6.8s | A10 |
 | 10 | Deepgram Nova-3 Medical | 9.05% | 3.17% | 7.9% | 12.9s | API |

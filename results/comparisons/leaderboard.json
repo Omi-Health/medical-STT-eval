@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "dataset": {
     "name": "PriMock57",
     "files": 55,
@@ -78,6 +78,19 @@
     },
     {
       "rank": 6,
+      "name": "yoob-asr-pro-v1-medical",
+      "wer": 0.0847,
+      "accuracy": 0.9153,
+      "avg_speed_sec": 17.7,
+      "best_wer": 0.0411,
+      "worst_wer": 0.1623,
+      "wer_std": 0.0244,
+      "files_evaluated": 55,
+      "m_wer": 0.0238,
+      "drug_m_wer": 0.0601
+    },
+    {
+      "rank": 7,
       "name": "elevenlabs-scribe_v2",
       "wer": 0.0972,
       "accuracy": 0.9028,
@@ -88,19 +101,6 @@
       "files_evaluated": 55,
       "m_wer": 0.0254,
       "drug_m_wer": 0.0279
-    },
-    {
-      "rank": 7,
-      "name": "yoob-asr-pro-v1-medical",
-      "wer": 0.0837,
-      "accuracy": 0.9163,
-      "avg_speed_sec": 53.7,
-      "best_wer": 0.0401,
-      "worst_wer": 0.1592,
-      "wer_std": 0.0233,
-      "files_evaluated": 55,
-      "m_wer": 0.0254,
-      "drug_m_wer": 0.0644
     },
     {
       "rank": 8,
