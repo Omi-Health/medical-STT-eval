@@ -1,0 +1,288 @@
+{
+  "model_name": "yoob-asr-pro-v1-medical",
+  "timestamp": "2026-12-01 02:19:42",
+  "summary": {
+    "total_files": 55,
+    "total_duration": 974.5595602989197,
+    "average_duration": 17.719264732707632,
+    "fastest_file": 12.032477378845215,
+    "slowest_file": 28.235368251800537
+  },
+  "file_details": [
+    {
+      "audio_file": "day1_consultation01_conversation.wav",
+      "duration": 13.344308614730835,
+      "text_length": 7272
+    },
+    {
+      "audio_file": "day1_consultation02_conversation.wav",
+      "duration": 19.921510219573975,
+      "text_length": 8494
+    },
+    {
+      "audio_file": "day1_consultation03_conversation.wav",
+      "duration": 19.49928307533264,
+      "text_length": 8336
+    },
+    {
+      "audio_file": "day1_consultation04_conversation.wav",
+      "duration": 17.740331172943115,
+      "text_length": 8602
+    },
+    {
+      "audio_file": "day1_consultation05_conversation.wav",
+      "duration": 17.95667266845703,
+      "text_length": 8569
+    },
+    {
+      "audio_file": "day1_consultation06_conversation.wav",
+      "duration": 18.191277265548706,
+      "text_length": 9432
+    },
+    {
+      "audio_file": "day1_consultation08_conversation.wav",
+      "duration": 16.246180772781372,
+      "text_length": 6142
+    },
+    {
+      "audio_file": "day1_consultation09_conversation.wav",
+      "duration": 17.12336540222168,
+      "text_length": 8055
+    },
+    {
+      "audio_file": "day1_consultation10_conversation.wav",
+      "duration": 19.859801530838013,
+      "text_length": 9200
+    },
+    {
+      "audio_file": "day1_consultation11_conversation.wav",
+      "duration": 19.41886878013611,
+      "text_length": 11483
+    },
+    {
+      "audio_file": "day1_consultation12_conversation.wav",
+      "duration": 16.522023916244507,
+      "text_length": 6072
+    },
+    {
+      "audio_file": "day1_consultation13_conversation.wav",
+      "duration": 17.168776512145996,
+      "text_length": 8592
+    },
+    {
+      "audio_file": "day1_consultation14_conversation.wav",
+      "duration": 20.212017059326172,
+      "text_length": 9666
+    },
+    {
+      "audio_file": "day1_consultation15_conversation.wav",
+      "duration": 17.3584942817688,
+      "text_length": 6818
+    },
+    {
+      "audio_file": "day2_consultation01_conversation.wav",
+      "duration": 17.5564284324646,
+      "text_length": 6098
+    },
+    {
+      "audio_file": "day2_consultation02_conversation.wav",
+      "duration": 21.908213138580322,
+      "text_length": 8274
+    },
+    {
+      "audio_file": "day2_consultation03_conversation.wav",
+      "duration": 21.91466760635376,
+      "text_length": 7331
+    },
+    {
+      "audio_file": "day2_consultation04_conversation.wav",
+      "duration": 19.00126004219055,
+      "text_length": 9122
+    },
+    {
+      "audio_file": "day2_consultation05_conversation.wav",
+      "duration": 20.291695833206177,
+      "text_length": 9796
+    },
+    {
+      "audio_file": "day2_consultation06_conversation.wav",
+      "duration": 19.87039875984192,
+      "text_length": 9719
+    },
+    {
+      "audio_file": "day2_consultation07_conversation.wav",
+      "duration": 19.338215112686157,
+      "text_length": 6781
+    },
+    {
+      "audio_file": "day2_consultation08_conversation.wav",
+      "duration": 20.835155725479126,
+      "text_length": 9404
+    },
+    {
+      "audio_file": "day2_consultation09_conversation.wav",
+      "duration": 16.630391836166382,
+      "text_length": 5228
+    },
+    {
+      "audio_file": "day2_consultation10_conversation.wav",
+      "duration": 19.04507827758789,
+      "text_length": 9049
+    },
+    {
+      "audio_file": "day3_consultation01_conversation.wav",
+      "duration": 17.09167790412903,
+      "text_length": 6316
+    },
+    {
+      "audio_file": "day3_consultation02_conversation.wav",
+      "duration": 18.03609299659729,
+      "text_length": 5912
+    },
+    {
+      "audio_file": "day3_consultation04_conversation.wav",
+      "duration": 20.029963970184326,
+      "text_length": 5757
+    },
+    {
+      "audio_file": "day3_consultation05_conversation.wav",
+      "duration": 19.734178066253662,
+      "text_length": 5733
+    },
+    {
+      "audio_file": "day3_consultation06_conversation.wav",
+      "duration": 21.577550649642944,
+      "text_length": 3201
+    },
+    {
+      "audio_file": "day3_consultation07_conversation.wav",
+      "duration": 21.360777854919434,
+      "text_length": 6222
+    },
+    {
+      "audio_file": "day3_consultation08_conversation.wav",
+      "duration": 16.645320415496826,
+      "text_length": 4820
+    },
+    {
+      "audio_file": "day3_consultation09_conversation.wav",
+      "duration": 19.593122959136963,
+      "text_length": 10586
+    },
+    {
+      "audio_file": "day3_consultation10_conversation.wav",
+      "duration": 18.11739730834961,
+      "text_length": 7011
+    },
+    {
+      "audio_file": "day4_consultation01_conversation.wav",
+      "duration": 17.06786584854126,
+      "text_length": 6688
+    },
+    {
+      "audio_file": "day4_consultation02_conversation.wav",
+      "duration": 28.235368251800537,
+      "text_length": 6304
+    },
+    {
+      "audio_file": "day4_consultation03_conversation.wav",
+      "duration": 16.304064512252808,
+      "text_length": 5053
+    },
+    {
+      "audio_file": "day4_consultation04_conversation.wav",
+      "duration": 16.799693822860718,
+      "text_length": 4964
+    },
+    {
+      "audio_file": "day4_consultation05_conversation.wav",
+      "duration": 17.347560167312622,
+      "text_length": 7479
+    },
+    {
+      "audio_file": "day4_consultation06_conversation.wav",
+      "duration": 18.0717875957489,
+      "text_length": 8689
+    },
+    {
+      "audio_file": "day4_consultation07_conversation.wav",
+      "duration": 17.38791799545288,
+      "text_length": 8843
+    },
+    {
+      "audio_file": "day4_consultation08_conversation.wav",
+      "duration": 17.35970950126648,
+      "text_length": 8872
+    },
+    {
+      "audio_file": "day4_consultation09_conversation.wav",
+      "duration": 17.47212243080139,
+      "text_length": 8693
+    },
+    {
+      "audio_file": "day4_consultation10_conversation.wav",
+      "duration": 15.737054586410522,
+      "text_length": 8716
+    },
+    {
+      "audio_file": "day5_consultation01_conversation.wav",
+      "duration": 16.2148277759552,
+      "text_length": 6591
+    },
+    {
+      "audio_file": "day5_consultation02_conversation.wav",
+      "duration": 12.032477378845215,
+      "text_length": 5588
+    },
+    {
+      "audio_file": "day5_consultation03_conversation.wav",
+      "duration": 17.446510076522827,
+      "text_length": 11863
+    },
+    {
+      "audio_file": "day5_consultation04_conversation.wav",
+      "duration": 12.706429481506348,
+      "text_length": 6524
+    },
+    {
+      "audio_file": "day5_consultation05_conversation.wav",
+      "duration": 13.712173700332642,
+      "text_length": 4796
+    },
+    {
+      "audio_file": "day5_consultation06_conversation.wav",
+      "duration": 14.48280930519104,
+      "text_length": 7926
+    },
+    {
+      "audio_file": "day5_consultation07_conversation.wav",
+      "duration": 13.813807487487793,
+      "text_length": 6608
+    },
+    {
+      "audio_file": "day5_consultation08_conversation.wav",
+      "duration": 13.444998741149902,
+      "text_length": 6624
+    },
+    {
+      "audio_file": "day5_consultation09_conversation.wav",
+      "duration": 14.288048505783081,
+      "text_length": 7343
+    },
+    {
+      "audio_file": "day5_consultation10_conversation.wav",
+      "duration": 15.680419445037842,
+      "text_length": 7975
+    },
+    {
+      "audio_file": "day5_consultation11_conversation.wav",
+      "duration": 15.900851249694824,
+      "text_length": 9928
+    },
+    {
+      "audio_file": "day5_consultation12_conversation.wav",
+      "duration": 13.912564277648926,
+      "text_length": 4056
+    }
+  ]
+}

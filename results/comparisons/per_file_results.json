@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-04-28 23:42:47",
+  "timestamp": "2026-11-30 19:51:18",
   "models": [
     "elevenlabs-scribe_v2",
     "mms-1b-all",
@@ -42,7 +42,8 @@
     "gemma-4-e4b-it",
     "soniox-stt-async-v4",
     "parakeet-parakeet-tdt-0.6b-v3",
-    "parakeet-parakeet-tdt-0.6b-v2"
+    "parakeet-parakeet-tdt-0.6b-v2",
+    "yoob-asr-pro-v1-medical"
   ],
   "files": [
     {
@@ -255,6 +256,11 @@
           "wer": 0.14755295836376917,
           "reference_words": 1369,
           "hypothesis_words": 1284
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.1197954711468225,
+          "reference_words": 1369,
+          "hypothesis_words": 1350
         }
       }
     },
@@ -470,6 +476,11 @@
           "wer": 0.13500597371565112,
           "reference_words": 1674,
           "hypothesis_words": 1593
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.1111111111111111,
+          "reference_words": 1674,
+          "hypothesis_words": 1671
         }
       }
     },
@@ -685,6 +696,11 @@
           "wer": 0.12587859424920128,
           "reference_words": 1565,
           "hypothesis_words": 1520
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09712460063897764,
+          "reference_words": 1565,
+          "hypothesis_words": 1588
         }
       }
     },
@@ -900,6 +916,11 @@
           "wer": 0.17785843920145192,
           "reference_words": 1653,
           "hypothesis_words": 1515
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.11070780399274047,
+          "reference_words": 1653,
+          "hypothesis_words": 1672
         }
       }
     },
@@ -1115,6 +1136,11 @@
           "wer": 0.10642201834862386,
           "reference_words": 1635,
           "hypothesis_words": 1567
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.0856269113149847,
+          "reference_words": 1635,
+          "hypothesis_words": 1637
         }
       }
     },
@@ -1330,6 +1356,11 @@
           "wer": 0.14643440391943385,
           "reference_words": 1837,
           "hypothesis_words": 1709
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10342950462710941,
+          "reference_words": 1837,
+          "hypothesis_words": 1814
         }
       }
     },
@@ -1545,6 +1576,11 @@
           "wer": 0.10748065348237318,
           "reference_words": 1163,
           "hypothesis_words": 1120
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07738607050730868,
+          "reference_words": 1163,
+          "hypothesis_words": 1154
         }
       }
     },
@@ -1760,6 +1796,11 @@
           "wer": 0.14331619537275064,
           "reference_words": 1556,
           "hypothesis_words": 1448
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10025706940874037,
+          "reference_words": 1556,
+          "hypothesis_words": 1538
         }
       }
     },
@@ -1975,6 +2016,11 @@
           "wer": 0.1567887931034483,
           "reference_words": 1856,
           "hypothesis_words": 1731
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.12122844827586207,
+          "reference_words": 1856,
+          "hypothesis_words": 1791
         }
       }
     },
@@ -2190,6 +2236,11 @@
           "wer": 0.1305650684931507,
           "reference_words": 2336,
           "hypothesis_words": 2184
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.08133561643835617,
+          "reference_words": 2336,
+          "hypothesis_words": 2336
         }
       }
     },
@@ -2405,6 +2456,11 @@
           "wer": 0.10649350649350649,
           "reference_words": 1155,
           "hypothesis_words": 1101
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.08398268398268398,
+          "reference_words": 1155,
+          "hypothesis_words": 1158
         }
       }
     },
@@ -2620,6 +2676,11 @@
           "wer": 0.07345971563981042,
           "reference_words": 1688,
           "hypothesis_words": 1628
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.05627962085308057,
+          "reference_words": 1688,
+          "hypothesis_words": 1671
         }
       }
     },
@@ -2835,6 +2896,11 @@
           "wer": 0.12512820512820513,
           "reference_words": 1950,
           "hypothesis_words": 1843
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.11076923076923077,
+          "reference_words": 1950,
+          "hypothesis_words": 1905
         }
       }
     },
@@ -3050,6 +3116,11 @@
           "wer": 0.13307086614173227,
           "reference_words": 1270,
           "hypothesis_words": 1245
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.1125984251968504,
+          "reference_words": 1270,
+          "hypothesis_words": 1303
         }
       }
     },
@@ -3265,6 +3336,11 @@
           "wer": 0.1111111111111111,
           "reference_words": 1170,
           "hypothesis_words": 1158
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09230769230769231,
+          "reference_words": 1170,
+          "hypothesis_words": 1198
         }
       }
     },
@@ -3480,6 +3556,11 @@
           "wer": 0.13270142180094788,
           "reference_words": 1688,
           "hypothesis_words": 1569
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09360189573459715,
+          "reference_words": 1688,
+          "hypothesis_words": 1661
         }
       }
     },
@@ -3695,6 +3776,11 @@
           "wer": 0.14396067415730338,
           "reference_words": 1424,
           "hypothesis_words": 1369
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.11587078651685394,
+          "reference_words": 1424,
+          "hypothesis_words": 1411
         }
       }
     },
@@ -3910,6 +3996,11 @@
           "wer": 0.10136986301369863,
           "reference_words": 1825,
           "hypothesis_words": 1734
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07178082191780821,
+          "reference_words": 1825,
+          "hypothesis_words": 1800
         }
       }
     },
@@ -4125,6 +4216,11 @@
           "wer": 0.07772561293688054,
           "reference_words": 1917,
           "hypothesis_words": 1847
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.05112154407929056,
+          "reference_words": 1917,
+          "hypothesis_words": 1907
         }
       }
     },
@@ -4340,6 +4436,11 @@
           "wer": 0.11403508771929824,
           "reference_words": 1938,
           "hypothesis_words": 1813
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07275541795665634,
+          "reference_words": 1938,
+          "hypothesis_words": 1905
         }
       }
     },
@@ -4555,6 +4656,11 @@
           "wer": 0.13013698630136986,
           "reference_words": 1314,
           "hypothesis_words": 1221
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.1035007610350076,
+          "reference_words": 1314,
+          "hypothesis_words": 1310
         }
       }
     },
@@ -4770,6 +4876,11 @@
           "wer": 0.08925619834710743,
           "reference_words": 1815,
           "hypothesis_words": 1748
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07493112947658402,
+          "reference_words": 1815,
+          "hypothesis_words": 1820
         }
       }
     },
@@ -4985,6 +5096,11 @@
           "wer": 0.10443349753694581,
           "reference_words": 1015,
           "hypothesis_words": 966
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07684729064039408,
+          "reference_words": 1015,
+          "hypothesis_words": 1013
         }
       }
     },
@@ -5200,6 +5316,11 @@
           "wer": 0.07537688442211055,
           "reference_words": 1791,
           "hypothesis_words": 1712
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.06030150753768844,
+          "reference_words": 1791,
+          "hypothesis_words": 1759
         }
       }
     },
@@ -5415,6 +5536,11 @@
           "wer": 0.10485133020344288,
           "reference_words": 1278,
           "hypothesis_words": 1223
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09076682316118936,
+          "reference_words": 1278,
+          "hypothesis_words": 1257
         }
       }
     },
@@ -5630,6 +5756,11 @@
           "wer": 0.10175438596491228,
           "reference_words": 1140,
           "hypothesis_words": 1113
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09912280701754386,
+          "reference_words": 1140,
+          "hypothesis_words": 1167
         }
       }
     },
@@ -5845,6 +5976,11 @@
           "wer": 0.1302785265049416,
           "reference_words": 1113,
           "hypothesis_words": 1106
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.11410601976639713,
+          "reference_words": 1113,
+          "hypothesis_words": 1117
         }
       }
     },
@@ -6060,6 +6196,11 @@
           "wer": 0.10418521816562779,
           "reference_words": 1123,
           "hypothesis_words": 1086
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.06589492430988424,
+          "reference_words": 1123,
+          "hypothesis_words": 1129
         }
       }
     },
@@ -6275,6 +6416,11 @@
           "wer": 0.10217755443886097,
           "reference_words": 597,
           "hypothesis_words": 583
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.09045226130653267,
+          "reference_words": 597,
+          "hypothesis_words": 615
         }
       }
     },
@@ -6490,6 +6636,11 @@
           "wer": 0.13050847457627118,
           "reference_words": 1180,
           "hypothesis_words": 1162
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.11610169491525424,
+          "reference_words": 1180,
+          "hypothesis_words": 1207
         }
       }
     },
@@ -6705,6 +6856,11 @@
           "wer": 0.12404787812840043,
           "reference_words": 919,
           "hypothesis_words": 887
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10772578890097932,
+          "reference_words": 919,
+          "hypothesis_words": 925
         }
       }
     },
@@ -6920,6 +7076,11 @@
           "wer": 0.07407407407407407,
           "reference_words": 2133,
           "hypothesis_words": 2091
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.0759493670886076,
+          "reference_words": 2133,
+          "hypothesis_words": 2160
         }
       }
     },
@@ -7135,6 +7296,11 @@
           "wer": 0.06563421828908554,
           "reference_words": 1356,
           "hypothesis_words": 1330
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.05604719764011799,
+          "reference_words": 1356,
+          "hypothesis_words": 1356
         }
       }
     },
@@ -7350,6 +7516,11 @@
           "wer": 0.09183673469387756,
           "reference_words": 1274,
           "hypothesis_words": 1233
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.08241758241758242,
+          "reference_words": 1274,
+          "hypothesis_words": 1263
         }
       }
     },
@@ -7565,6 +7736,11 @@
           "wer": 0.06993569131832797,
           "reference_words": 1244,
           "hypothesis_words": 1219
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.053858520900321546,
+          "reference_words": 1244,
+          "hypothesis_words": 1256
         }
       }
     },
@@ -7780,6 +7956,11 @@
           "wer": 0.059628543499511244,
           "reference_words": 1023,
           "hypothesis_words": 997
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.04105571847507331,
+          "reference_words": 1023,
+          "hypothesis_words": 1013
         }
       }
     },
@@ -7995,6 +8176,11 @@
           "wer": 0.06382978723404255,
           "reference_words": 987,
           "hypothesis_words": 977
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.04964539007092199,
+          "reference_words": 987,
+          "hypothesis_words": 988
         }
       }
     },
@@ -8210,6 +8396,11 @@
           "wer": 0.15153452685421995,
           "reference_words": 1564,
           "hypothesis_words": 1430
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10485933503836317,
+          "reference_words": 1564,
+          "hypothesis_words": 1542
         }
       }
     },
@@ -8425,6 +8616,11 @@
           "wer": 0.08727272727272728,
           "reference_words": 1650,
           "hypothesis_words": 1597
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07393939393939394,
+          "reference_words": 1650,
+          "hypothesis_words": 1650
         }
       }
     },
@@ -8640,6 +8836,11 @@
           "wer": 0.10830945558739255,
           "reference_words": 1745,
           "hypothesis_words": 1672
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.08939828080229226,
+          "reference_words": 1745,
+          "hypothesis_words": 1742
         }
       }
     },
@@ -8855,6 +9056,11 @@
           "wer": 0.10212514757969303,
           "reference_words": 1694,
           "hypothesis_words": 1595
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07733175914994096,
+          "reference_words": 1694,
+          "hypothesis_words": 1667
         }
       }
     },
@@ -9070,6 +9276,11 @@
           "wer": 0.11189634864546526,
           "reference_words": 1698,
           "hypothesis_words": 1618
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07832744405182568,
+          "reference_words": 1698,
+          "hypothesis_words": 1676
         }
       }
     },
@@ -9285,6 +9496,11 @@
           "wer": 0.09466746554823248,
           "reference_words": 1669,
           "hypothesis_words": 1586
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.06530856800479329,
+          "reference_words": 1669,
+          "hypothesis_words": 1653
         }
       }
     },
@@ -9500,6 +9716,11 @@
           "wer": 0.09098228663446055,
           "reference_words": 1242,
           "hypothesis_words": 1222
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07246376811594203,
+          "reference_words": 1242,
+          "hypothesis_words": 1242
         }
       }
     },
@@ -9715,6 +9936,11 @@
           "wer": 0.06457564575645756,
           "reference_words": 1084,
           "hypothesis_words": 1066
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.06088560885608856,
+          "reference_words": 1084,
+          "hypothesis_words": 1080
         }
       }
     },
@@ -9930,6 +10156,11 @@
           "wer": 0.08319935691318328,
           "reference_words": 2488,
           "hypothesis_words": 2392
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.0635048231511254,
+          "reference_words": 2488,
+          "hypothesis_words": 2455
         }
       }
     },
@@ -10145,6 +10376,11 @@
           "wer": 0.169424743892829,
           "reference_words": 1269,
           "hypothesis_words": 1241
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.16233254531126873,
+          "reference_words": 1269,
+          "hypothesis_words": 1293
         }
       }
     },
@@ -10360,6 +10596,11 @@
           "wer": 0.11086474501108648,
           "reference_words": 902,
           "hypothesis_words": 893
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10643015521064302,
+          "reference_words": 902,
+          "hypothesis_words": 913
         }
       }
     },
@@ -10575,6 +10816,11 @@
           "wer": 0.11952971913781842,
           "reference_words": 1531,
           "hypothesis_words": 1458
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.08099281515349445,
+          "reference_words": 1531,
+          "hypothesis_words": 1539
         }
       }
     },
@@ -10790,6 +11036,11 @@
           "wer": 0.07119741100323625,
           "reference_words": 1236,
           "hypothesis_words": 1225
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.06067961165048544,
+          "reference_words": 1236,
+          "hypothesis_words": 1239
         }
       }
     },
@@ -11005,6 +11256,11 @@
           "wer": 0.06766325727773406,
           "reference_words": 1271,
           "hypothesis_words": 1251
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.04878048780487805,
+          "reference_words": 1271,
+          "hypothesis_words": 1288
         }
       }
     },
@@ -11220,6 +11476,11 @@
           "wer": 0.12903225806451613,
           "reference_words": 1364,
           "hypothesis_words": 1325
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.10557184750733138,
+          "reference_words": 1364,
+          "hypothesis_words": 1384
         }
       }
     },
@@ -11435,6 +11696,11 @@
           "wer": 0.09208819714656291,
           "reference_words": 1542,
           "hypothesis_words": 1489
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.07587548638132295,
+          "reference_words": 1542,
+          "hypothesis_words": 1535
         }
       }
     },
@@ -11650,6 +11916,11 @@
           "wer": 0.075,
           "reference_words": 2000,
           "hypothesis_words": 1924
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.057,
+          "reference_words": 2000,
+          "hypothesis_words": 1974
         }
       }
     },
@@ -11865,6 +12136,11 @@
           "wer": 0.06590621039290241,
           "reference_words": 789,
           "hypothesis_words": 757
+        },
+        "yoob-asr-pro-v1-medical": {
+          "wer": 0.045627376425855515,
+          "reference_words": 789,
+          "hypothesis_words": 772
         }
       }
     }

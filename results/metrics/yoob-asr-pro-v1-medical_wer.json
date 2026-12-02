@@ -1,0 +1,581 @@
+{
+  "model_name": "yoob-asr-pro-v1-medical",
+  "timestamp": "2026-12-01 02:20:19",
+  "normalization": "Custom EnglishTextNormalizer (Whisper-based, oh-fix + post-word-map)",
+  "wer_metrics": {
+    "average_wer": 0.08467463305439785,
+    "median_wer": 0.08133561643835617,
+    "best_wer": 0.04105571847507331,
+    "worst_wer": 0.16233254531126873,
+    "wer_std": 0.024358224432734093
+  },
+  "word_statistics": {
+    "total_reference_words": 80709,
+    "total_hypothesis_words": 80469,
+    "total_correct_words": 76031,
+    "total_substitutions": 2306,
+    "total_deletions": 2372,
+    "total_insertions": 2132,
+    "word_accuracy": 0.942038682179187
+  },
+  "file_count": 55,
+  "speed_metrics": {
+    "total_files": 55,
+    "total_duration": 974.5595602989197,
+    "average_duration": 17.719264732707632,
+    "fastest_file": 12.032477378845215,
+    "slowest_file": 28.235368251800537
+  },
+  "file_details": [
+    {
+      "file": "day5_consultation10_conversation_transcript.txt",
+      "wer": 0.07587548638132295,
+      "reference_words": 1542,
+      "hypothesis_words": 1535,
+      "substitutions": 52,
+      "deletions": 36,
+      "insertions": 29,
+      "transcription_duration": 15.680419445037842
+    },
+    {
+      "file": "day1_consultation03_conversation_transcript.txt",
+      "wer": 0.09712460063897764,
+      "reference_words": 1565,
+      "hypothesis_words": 1588,
+      "substitutions": 61,
+      "deletions": 34,
+      "insertions": 57,
+      "transcription_duration": 19.49928307533264
+    },
+    {
+      "file": "day1_consultation10_conversation_transcript.txt",
+      "wer": 0.12122844827586207,
+      "reference_words": 1856,
+      "hypothesis_words": 1791,
+      "substitutions": 72,
+      "deletions": 109,
+      "insertions": 44,
+      "transcription_duration": 19.859801530838013
+    },
+    {
+      "file": "day3_consultation04_conversation_transcript.txt",
+      "wer": 0.11410601976639713,
+      "reference_words": 1113,
+      "hypothesis_words": 1117,
+      "substitutions": 55,
+      "deletions": 34,
+      "insertions": 38,
+      "transcription_duration": 20.029963970184326
+    },
+    {
+      "file": "day1_consultation13_conversation_transcript.txt",
+      "wer": 0.05627962085308057,
+      "reference_words": 1688,
+      "hypothesis_words": 1671,
+      "substitutions": 30,
+      "deletions": 41,
+      "insertions": 24,
+      "transcription_duration": 17.168776512145996
+    },
+    {
+      "file": "day1_consultation08_conversation_transcript.txt",
+      "wer": 0.07738607050730868,
+      "reference_words": 1163,
+      "hypothesis_words": 1154,
+      "substitutions": 33,
+      "deletions": 33,
+      "insertions": 24,
+      "transcription_duration": 16.246180772781372
+    },
+    {
+      "file": "day4_consultation06_conversation_transcript.txt",
+      "wer": 0.07393939393939394,
+      "reference_words": 1650,
+      "hypothesis_words": 1650,
+      "substitutions": 48,
+      "deletions": 37,
+      "insertions": 37,
+      "transcription_duration": 18.0717875957489
+    },
+    {
+      "file": "day1_consultation05_conversation_transcript.txt",
+      "wer": 0.0856269113149847,
+      "reference_words": 1635,
+      "hypothesis_words": 1637,
+      "substitutions": 62,
+      "deletions": 38,
+      "insertions": 40,
+      "transcription_duration": 17.95667266845703
+    },
+    {
+      "file": "day5_consultation04_conversation_transcript.txt",
+      "wer": 0.16233254531126873,
+      "reference_words": 1269,
+      "hypothesis_words": 1293,
+      "substitutions": 74,
+      "deletions": 54,
+      "insertions": 78,
+      "transcription_duration": 12.706429481506348
+    },
+    {
+      "file": "day1_consultation06_conversation_transcript.txt",
+      "wer": 0.10342950462710941,
+      "reference_words": 1837,
+      "hypothesis_words": 1814,
+      "substitutions": 79,
+      "deletions": 67,
+      "insertions": 44,
+      "transcription_duration": 18.191277265548706
+    },
+    {
+      "file": "day5_consultation01_conversation_transcript.txt",
+      "wer": 0.07246376811594203,
+      "reference_words": 1242,
+      "hypothesis_words": 1242,
+      "substitutions": 38,
+      "deletions": 26,
+      "insertions": 26,
+      "transcription_duration": 16.2148277759552
+    },
+    {
+      "file": "day5_consultation12_conversation_transcript.txt",
+      "wer": 0.045627376425855515,
+      "reference_words": 789,
+      "hypothesis_words": 772,
+      "substitutions": 7,
+      "deletions": 23,
+      "insertions": 6,
+      "transcription_duration": 13.912564277648926
+    },
+    {
+      "file": "day1_consultation01_conversation_transcript.txt",
+      "wer": 0.1197954711468225,
+      "reference_words": 1369,
+      "hypothesis_words": 1350,
+      "substitutions": 55,
+      "deletions": 64,
+      "insertions": 45,
+      "transcription_duration": 13.344308614730835
+    },
+    {
+      "file": "day5_consultation07_conversation_transcript.txt",
+      "wer": 0.06067961165048544,
+      "reference_words": 1236,
+      "hypothesis_words": 1239,
+      "substitutions": 26,
+      "deletions": 23,
+      "insertions": 26,
+      "transcription_duration": 13.813807487487793
+    },
+    {
+      "file": "day5_consultation02_conversation_transcript.txt",
+      "wer": 0.06088560885608856,
+      "reference_words": 1084,
+      "hypothesis_words": 1080,
+      "substitutions": 28,
+      "deletions": 21,
+      "insertions": 17,
+      "transcription_duration": 12.032477378845215
+    },
+    {
+      "file": "day2_consultation06_conversation_transcript.txt",
+      "wer": 0.07275541795665634,
+      "reference_words": 1938,
+      "hypothesis_words": 1905,
+      "substitutions": 42,
+      "deletions": 66,
+      "insertions": 33,
+      "transcription_duration": 19.87039875984192
+    },
+    {
+      "file": "day3_consultation01_conversation_transcript.txt",
+      "wer": 0.09076682316118936,
+      "reference_words": 1278,
+      "hypothesis_words": 1257,
+      "substitutions": 37,
+      "deletions": 50,
+      "insertions": 29,
+      "transcription_duration": 17.09167790412903
+    },
+    {
+      "file": "day2_consultation01_conversation_transcript.txt",
+      "wer": 0.09230769230769231,
+      "reference_words": 1170,
+      "hypothesis_words": 1198,
+      "substitutions": 30,
+      "deletions": 25,
+      "insertions": 53,
+      "transcription_duration": 17.5564284324646
+    },
+    {
+      "file": "day4_consultation02_conversation_transcript.txt",
+      "wer": 0.053858520900321546,
+      "reference_words": 1244,
+      "hypothesis_words": 1256,
+      "substitutions": 27,
+      "deletions": 14,
+      "insertions": 26,
+      "transcription_duration": 28.235368251800537
+    },
+    {
+      "file": "day1_consultation14_conversation_transcript.txt",
+      "wer": 0.11076923076923077,
+      "reference_words": 1950,
+      "hypothesis_words": 1905,
+      "substitutions": 77,
+      "deletions": 92,
+      "insertions": 47,
+      "transcription_duration": 20.212017059326172
+    },
+    {
+      "file": "day4_consultation09_conversation_transcript.txt",
+      "wer": 0.07832744405182568,
+      "reference_words": 1698,
+      "hypothesis_words": 1676,
+      "substitutions": 51,
+      "deletions": 52,
+      "insertions": 30,
+      "transcription_duration": 17.47212243080139
+    },
+    {
+      "file": "day3_consultation10_conversation_transcript.txt",
+      "wer": 0.05604719764011799,
+      "reference_words": 1356,
+      "hypothesis_words": 1356,
+      "substitutions": 26,
+      "deletions": 25,
+      "insertions": 25,
+      "transcription_duration": 18.11739730834961
+    },
+    {
+      "file": "day2_consultation08_conversation_transcript.txt",
+      "wer": 0.07493112947658402,
+      "reference_words": 1815,
+      "hypothesis_words": 1820,
+      "substitutions": 45,
+      "deletions": 43,
+      "insertions": 48,
+      "transcription_duration": 20.835155725479126
+    },
+    {
+      "file": "day3_consultation08_conversation_transcript.txt",
+      "wer": 0.10772578890097932,
+      "reference_words": 919,
+      "hypothesis_words": 925,
+      "substitutions": 29,
+      "deletions": 32,
+      "insertions": 38,
+      "transcription_duration": 16.645320415496826
+    },
+    {
+      "file": "day3_consultation06_conversation_transcript.txt",
+      "wer": 0.09045226130653267,
+      "reference_words": 597,
+      "hypothesis_words": 615,
+      "substitutions": 22,
+      "deletions": 7,
+      "insertions": 25,
+      "transcription_duration": 21.577550649642944
+    },
+    {
+      "file": "day5_consultation08_conversation_transcript.txt",
+      "wer": 0.04878048780487805,
+      "reference_words": 1271,
+      "hypothesis_words": 1288,
+      "substitutions": 19,
+      "deletions": 13,
+      "insertions": 30,
+      "transcription_duration": 13.444998741149902
+    },
+    {
+      "file": "day5_consultation11_conversation_transcript.txt",
+      "wer": 0.057,
+      "reference_words": 2000,
+      "hypothesis_words": 1974,
+      "substitutions": 32,
+      "deletions": 54,
+      "insertions": 28,
+      "transcription_duration": 15.900851249694824
+    },
+    {
+      "file": "day1_consultation02_conversation_transcript.txt",
+      "wer": 0.1111111111111111,
+      "reference_words": 1674,
+      "hypothesis_words": 1671,
+      "substitutions": 67,
+      "deletions": 61,
+      "insertions": 58,
+      "transcription_duration": 19.921510219573975
+    },
+    {
+      "file": "day1_consultation15_conversation_transcript.txt",
+      "wer": 0.1125984251968504,
+      "reference_words": 1270,
+      "hypothesis_words": 1303,
+      "substitutions": 52,
+      "deletions": 29,
+      "insertions": 62,
+      "transcription_duration": 17.3584942817688
+    },
+    {
+      "file": "day3_consultation05_conversation_transcript.txt",
+      "wer": 0.06589492430988424,
+      "reference_words": 1123,
+      "hypothesis_words": 1129,
+      "substitutions": 28,
+      "deletions": 20,
+      "insertions": 26,
+      "transcription_duration": 19.734178066253662
+    },
+    {
+      "file": "day5_consultation06_conversation_transcript.txt",
+      "wer": 0.08099281515349445,
+      "reference_words": 1531,
+      "hypothesis_words": 1539,
+      "substitutions": 36,
+      "deletions": 40,
+      "insertions": 48,
+      "transcription_duration": 14.48280930519104
+    },
+    {
+      "file": "day2_consultation05_conversation_transcript.txt",
+      "wer": 0.05112154407929056,
+      "reference_words": 1917,
+      "hypothesis_words": 1907,
+      "substitutions": 32,
+      "deletions": 38,
+      "insertions": 28,
+      "transcription_duration": 20.291695833206177
+    },
+    {
+      "file": "day3_consultation07_conversation_transcript.txt",
+      "wer": 0.11610169491525424,
+      "reference_words": 1180,
+      "hypothesis_words": 1207,
+      "substitutions": 50,
+      "deletions": 30,
+      "insertions": 57,
+      "transcription_duration": 21.360777854919434
+    },
+    {
+      "file": "day5_consultation05_conversation_transcript.txt",
+      "wer": 0.10643015521064302,
+      "reference_words": 902,
+      "hypothesis_words": 913,
+      "substitutions": 35,
+      "deletions": 25,
+      "insertions": 36,
+      "transcription_duration": 13.712173700332642
+    },
+    {
+      "file": "day2_consultation03_conversation_transcript.txt",
+      "wer": 0.11587078651685394,
+      "reference_words": 1424,
+      "hypothesis_words": 1411,
+      "substitutions": 60,
+      "deletions": 59,
+      "insertions": 46,
+      "transcription_duration": 21.91466760635376
+    },
+    {
+      "file": "day5_consultation03_conversation_transcript.txt",
+      "wer": 0.0635048231511254,
+      "reference_words": 2488,
+      "hypothesis_words": 2455,
+      "substitutions": 49,
+      "deletions": 71,
+      "insertions": 38,
+      "transcription_duration": 17.446510076522827
+    },
+    {
+      "file": "day1_consultation09_conversation_transcript.txt",
+      "wer": 0.10025706940874037,
+      "reference_words": 1556,
+      "hypothesis_words": 1538,
+      "substitutions": 40,
+      "deletions": 67,
+      "insertions": 49,
+      "transcription_duration": 17.12336540222168
+    },
+    {
+      "file": "day5_consultation09_conversation_transcript.txt",
+      "wer": 0.10557184750733138,
+      "reference_words": 1364,
+      "hypothesis_words": 1384,
+      "substitutions": 42,
+      "deletions": 41,
+      "insertions": 61,
+      "transcription_duration": 14.288048505783081
+    },
+    {
+      "file": "day4_consultation04_conversation_transcript.txt",
+      "wer": 0.04964539007092199,
+      "reference_words": 987,
+      "hypothesis_words": 988,
+      "substitutions": 26,
+      "deletions": 11,
+      "insertions": 12,
+      "transcription_duration": 16.799693822860718
+    },
+    {
+      "file": "day2_consultation10_conversation_transcript.txt",
+      "wer": 0.06030150753768844,
+      "reference_words": 1791,
+      "hypothesis_words": 1759,
+      "substitutions": 34,
+      "deletions": 53,
+      "insertions": 21,
+      "transcription_duration": 19.04507827758789
+    },
+    {
+      "file": "day4_consultation08_conversation_transcript.txt",
+      "wer": 0.07733175914994096,
+      "reference_words": 1694,
+      "hypothesis_words": 1667,
+      "substitutions": 50,
+      "deletions": 54,
+      "insertions": 27,
+      "transcription_duration": 17.35970950126648
+    },
+    {
+      "file": "day3_consultation09_conversation_transcript.txt",
+      "wer": 0.0759493670886076,
+      "reference_words": 2133,
+      "hypothesis_words": 2160,
+      "substitutions": 43,
+      "deletions": 46,
+      "insertions": 73,
+      "transcription_duration": 19.593122959136963
+    },
+    {
+      "file": "day1_consultation04_conversation_transcript.txt",
+      "wer": 0.11070780399274047,
+      "reference_words": 1653,
+      "hypothesis_words": 1672,
+      "substitutions": 50,
+      "deletions": 57,
+      "insertions": 76,
+      "transcription_duration": 17.740331172943115
+    },
+    {
+      "file": "day1_consultation11_conversation_transcript.txt",
+      "wer": 0.08133561643835617,
+      "reference_words": 2336,
+      "hypothesis_words": 2336,
+      "substitutions": 66,
+      "deletions": 62,
+      "insertions": 62,
+      "transcription_duration": 19.41886878013611
+    },
+    {
+      "file": "day2_consultation07_conversation_transcript.txt",
+      "wer": 0.1035007610350076,
+      "reference_words": 1314,
+      "hypothesis_words": 1310,
+      "substitutions": 36,
+      "deletions": 52,
+      "insertions": 48,
+      "transcription_duration": 19.338215112686157
+    },
+    {
+      "file": "day4_consultation05_conversation_transcript.txt",
+      "wer": 0.10485933503836317,
+      "reference_words": 1564,
+      "hypothesis_words": 1542,
+      "substitutions": 54,
+      "deletions": 66,
+      "insertions": 44,
+      "transcription_duration": 17.347560167312622
+    },
+    {
+      "file": "day2_consultation09_conversation_transcript.txt",
+      "wer": 0.07684729064039408,
+      "reference_words": 1015,
+      "hypothesis_words": 1013,
+      "substitutions": 28,
+      "deletions": 26,
+      "insertions": 24,
+      "transcription_duration": 16.630391836166382
+    },
+    {
+      "file": "day4_consultation07_conversation_transcript.txt",
+      "wer": 0.08939828080229226,
+      "reference_words": 1745,
+      "hypothesis_words": 1742,
+      "substitutions": 41,
+      "deletions": 59,
+      "insertions": 56,
+      "transcription_duration": 17.38791799545288
+    },
+    {
+      "file": "day4_consultation10_conversation_transcript.txt",
+      "wer": 0.06530856800479329,
+      "reference_words": 1669,
+      "hypothesis_words": 1653,
+      "substitutions": 35,
+      "deletions": 45,
+      "insertions": 29,
+      "transcription_duration": 15.737054586410522
+    },
+    {
+      "file": "day4_consultation03_conversation_transcript.txt",
+      "wer": 0.04105571847507331,
+      "reference_words": 1023,
+      "hypothesis_words": 1013,
+      "substitutions": 14,
+      "deletions": 19,
+      "insertions": 9,
+      "transcription_duration": 16.304064512252808
+    },
+    {
+      "file": "day2_consultation04_conversation_transcript.txt",
+      "wer": 0.07178082191780821,
+      "reference_words": 1825,
+      "hypothesis_words": 1800,
+      "substitutions": 48,
+      "deletions": 54,
+      "insertions": 29,
+      "transcription_duration": 19.00126004219055
+    },
+    {
+      "file": "day3_consultation02_conversation_transcript.txt",
+      "wer": 0.09912280701754386,
+      "reference_words": 1140,
+      "hypothesis_words": 1167,
+      "substitutions": 30,
+      "deletions": 28,
+      "insertions": 55,
+      "transcription_duration": 18.03609299659729
+    },
+    {
+      "file": "day2_consultation02_conversation_transcript.txt",
+      "wer": 0.09360189573459715,
+      "reference_words": 1688,
+      "hypothesis_words": 1661,
+      "substitutions": 47,
+      "deletions": 69,
+      "insertions": 42,
+      "transcription_duration": 21.908213138580322
+    },
+    {
+      "file": "day1_consultation12_conversation_transcript.txt",
+      "wer": 0.08398268398268398,
+      "reference_words": 1155,
+      "hypothesis_words": 1158,
+      "substitutions": 22,
+      "deletions": 36,
+      "insertions": 39,
+      "transcription_duration": 16.522023916244507
+    },
+    {
+      "file": "day4_consultation01_conversation_transcript.txt",
+      "wer": 0.08241758241758242,
+      "reference_words": 1274,
+      "hypothesis_words": 1263,
+      "substitutions": 34,
+      "deletions": 41,
+      "insertions": 30,
+      "transcription_duration": 17.06786584854126
+    }
+  ]
+}
