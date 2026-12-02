@@ -56,3 +56,5 @@ Report paired counts against the same reference and scorer hashes. Word error ra
 The prepared board contains the full transcript, reference facts and any supplied targets. Keep private boards, prediction files and detailed explanations local. You can share the software, agreed input digest and suitable aggregates independently. Reference hashes attest to content identity. They do not certify the medical completeness or correctness of a human transcript.
 
 Profile `omi-medical-asr-en-reference-v1` extends RC2. It adds manifest preparation, auditable drug-bound decisions, contextual U and frequency shorthand, and a boundary between two named drugs when attaching a dose. Its scores carry a new fingerprint. Run every system under the same version. [Vocabulary sources and licences](PROVENANCE.md)
+
+Use the supplementary listening edition to replay exact reference corrections, exclude uncertain identities and build a blind queue from all participants. [Listening decisions and commands](listening/README.md)

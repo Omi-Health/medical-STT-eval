@@ -1,0 +1,47 @@
+{
+  "records": [
+    {
+      "audio_identifier": "multimed/test-00001-of-00002/1938",
+      "dataset": "multimed-en",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            0,
+            9.6
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 96,
+          "quote": "Arteriosclerosis",
+          "start": 80
+        }
+      ],
+      "id": "multimed/test-00001-of-00002/1938",
+      "reference_sha256": "29eae0241a1e46aa8b0cc88e29f1447e564c144711250f01f11a32ec3b865296",
+      "source_revision": "459d0ab6db332904f9d7b76a8baabf3333958fa8"
+    },
+    {
+      "audio_identifier": "multimed/test-00001-of-00002/657",
+      "dataset": "multimed-en",
+      "edits": [
+        {
+          "action": "exclude",
+          "audio_interval_s": [
+            0,
+            7.9
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 109,
+          "quote": "curious",
+          "start": 102
+        }
+      ],
+      "id": "multimed/test-00001-of-00002/657",
+      "reference_sha256": "30f5a527737661190dc1c71ecf880827d5842e3895a319bc57425e8c8ee5e136",
+      "source_revision": "459d0ab6db332904f9d7b76a8baabf3333958fa8"
+    }
+  ],
+  "schema": "medical-listening/1",
+  "selection": "Targeted historical challenges. Comparison systems were visible during case finding. Review coverage is partial.",
+  "version": "2026-12-03.1"
+}
