@@ -1,0 +1,2 @@
+huggingface-hub==1.19.0
+pyarrow==19.0.1

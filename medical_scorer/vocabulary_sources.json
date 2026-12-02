@@ -1,0 +1,2645 @@
+{
+  "clinical_vocabulary": {
+    "Advil": [
+      "rxnorm:153010:BN"
+    ],
+    "Bactroban": [
+      "rxnorm:227591:BN"
+    ],
+    "Claritin": [
+      "rxnorm:203576:BN"
+    ],
+    "Clenil": [
+      "omi_public_primock"
+    ],
+    "Crestor": [
+      "rxnorm:320864:BN"
+    ],
+    "Eczema": [
+      "omi_public_primock"
+    ],
+    "Epipen": [
+      "rxnorm:727341:BN"
+    ],
+    "Gelusil": [
+      "rxnorm:25689:BN"
+    ],
+    "Halls": [
+      "rxnorm:802710:BN"
+    ],
+    "Hyperthyroidism": [
+      "omi_public_primock"
+    ],
+    "Hypothyroidism": [
+      "omi_public_primock"
+    ],
+    "Implanon": [
+      "omi_public_primock"
+    ],
+    "Paracetamol": [
+      "omi_public_primock"
+    ],
+    "RNA": [
+      "rxnorm:9394:IN"
+    ],
+    "Salbutamol": [
+      "omi_public_primock"
+    ],
+    "Ventolin": [
+      "omi_public_primock"
+    ],
+    "a c joint": [
+      "omi_reviewed_term"
+    ],
+    "abdomen": [
+      "omi_public_primock"
+    ],
+    "abdominal": [
+      "omi_public_primock"
+    ],
+    "abnormal": [
+      "omi_public_primock"
+    ],
+    "ac joint": [
+      "omi_reviewed_term"
+    ],
+    "acetaminophen": [
+      "omi_named_drug_rules"
+    ],
+    "ache": [
+      "omi_public_primock"
+    ],
+    "aches": [
+      "omi_reviewed_term"
+    ],
+    "aching": [
+      "omi_public_primock"
+    ],
+    "acromioclavicular": [
+      "omi_reviewed_term"
+    ],
+    "acute": [
+      "omi_public_primock"
+    ],
+    "acutely": [
+      "omi_public_primock"
+    ],
+    "addiction": [
+      "omi_reviewed_term"
+    ],
+    "addictions": [
+      "omi_reviewed_term"
+    ],
+    "adipose": [
+      "omi_reviewed_term"
+    ],
+    "adjunctive": [
+      "omi_reviewed_term"
+    ],
+    "admissions": [
+      "omi_reviewed_term"
+    ],
+    "adolescent": [
+      "omi_reviewed_term"
+    ],
+    "advil": [
+      "omi_named_drug_rules"
+    ],
+    "afb": [
+      "omi_reviewed_term"
+    ],
+    "aggression": [
+      "omi_reviewed_term"
+    ],
+    "agitation": [
+      "omi_reviewed_term"
+    ],
+    "airways": [
+      "omi_reviewed_term"
+    ],
+    "alcoholism": [
+      "omi_reviewed_term"
+    ],
+    "aleve": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "allergic": [
+      "omi_public_primock"
+    ],
+    "allergies": [
+      "omi_public_primock"
+    ],
+    "allergy": [
+      "omi_public_primock"
+    ],
+    "alparazole": [
+      "omi_named_drug_rules"
+    ],
+    "ambulance": [
+      "omi_reviewed_term"
+    ],
+    "aml": [
+      "omi_reviewed_term"
+    ],
+    "amlodac": [
+      "omi_named_drug_rules"
+    ],
+    "amoxicillin": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "ampicillin": [
+      "omi_named_drug_rules"
+    ],
+    "anaemia": [
+      "omi_public_primock"
+    ],
+    "anaesthesia": [
+      "omi_reviewed_term"
+    ],
+    "analgesic": [
+      "omi_reviewed_term"
+    ],
+    "analgesics": [
+      "omi_reviewed_term"
+    ],
+    "anaphylactic": [
+      "omi_public_primock"
+    ],
+    "anaphylaxis": [
+      "omi_reviewed_term"
+    ],
+    "anca": [
+      "omi_reviewed_term"
+    ],
+    "androgenic": [
+      "omi_reviewed_term"
+    ],
+    "anemia": [
+      "omi_reviewed_term"
+    ],
+    "aneurysmal": [
+      "omi_reviewed_term"
+    ],
+    "angina": [
+      "omi_public_primock"
+    ],
+    "ankle": [
+      "omi_reviewed_term"
+    ],
+    "ankles": [
+      "omi_public_primock"
+    ],
+    "antibiotic": [
+      "omi_public_primock"
+    ],
+    "antibiotics": [
+      "omi_public_primock"
+    ],
+    "antibodies": [
+      "omi_reviewed_term"
+    ],
+    "antihistamine": [
+      "omi_public_primock"
+    ],
+    "antihistamines": [
+      "omi_public_primock"
+    ],
+    "antiinflammatories": [
+      "omi_public_primock"
+    ],
+    "antiinflammatory": [
+      "omi_public_primock"
+    ],
+    "antipsychotic": [
+      "omi_reviewed_term"
+    ],
+    "antipsychotics": [
+      "omi_reviewed_term"
+    ],
+    "antiviral": [
+      "omi_reviewed_term"
+    ],
+    "antivirals": [
+      "omi_reviewed_term"
+    ],
+    "antrum": [
+      "omi_reviewed_term"
+    ],
+    "anxiety": [
+      "omi_public_primock"
+    ],
+    "anxious": [
+      "omi_public_primock"
+    ],
+    "aortic": [
+      "omi_reviewed_term"
+    ],
+    "appetite": [
+      "omi_reviewed_term"
+    ],
+    "arident": [
+      "omi_named_drug_rules"
+    ],
+    "arsenic": [
+      "rxnorm:1111:IN"
+    ],
+    "arthritis": [
+      "omi_public_primock"
+    ],
+    "asbestos": [
+      "omi_reviewed_term"
+    ],
+    "aspirin": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "asthma": [
+      "omi_public_primock"
+    ],
+    "asthmatic": [
+      "omi_public_primock"
+    ],
+    "atherogenic": [
+      "omi_reviewed_term"
+    ],
+    "atherosclerosis": [
+      "omi_reviewed_term"
+    ],
+    "autism": [
+      "omi_reviewed_term"
+    ],
+    "autoimmune": [
+      "omi_reviewed_term"
+    ],
+    "avrax": [
+      "omi_named_drug_rules"
+    ],
+    "azoran": [
+      "omi_named_drug_rules"
+    ],
+    "bacterial": [
+      "omi_reviewed_term"
+    ],
+    "bactroban": [
+      "omi_named_drug_rules"
+    ],
+    "bariatric": [
+      "omi_reviewed_term"
+    ],
+    "basal": [
+      "omi_reviewed_term"
+    ],
+    "basilar": [
+      "omi_reviewed_term"
+    ],
+    "beclomethasone": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "benzodiazepines": [
+      "omi_reviewed_term"
+    ],
+    "bibasilar": [
+      "omi_reviewed_term"
+    ],
+    "biceps": [
+      "omi_reviewed_term"
+    ],
+    "bilateral": [
+      "omi_reviewed_term"
+    ],
+    "bisoprolol": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "bisphosphonate": [
+      "omi_reviewed_term"
+    ],
+    "bladder": [
+      "omi_public_primock"
+    ],
+    "bleeding": [
+      "omi_public_primock"
+    ],
+    "bloating": [
+      "omi_reviewed_term"
+    ],
+    "blood": [
+      "omi_public_primock"
+    ],
+    "bowel": [
+      "omi_public_primock"
+    ],
+    "bowels": [
+      "omi_public_primock"
+    ],
+    "brain": [
+      "omi_public_primock"
+    ],
+    "breath": [
+      "omi_public_primock"
+    ],
+    "breathing": [
+      "omi_public_primock"
+    ],
+    "breathless": [
+      "omi_public_primock"
+    ],
+    "breathlessness": [
+      "omi_public_primock"
+    ],
+    "bruising": [
+      "omi_reviewed_term"
+    ],
+    "buttock": [
+      "omi_reviewed_term"
+    ],
+    "caffeine": [
+      "omi_named_drug_rules"
+    ],
+    "calcifications": [
+      "omi_reviewed_term"
+    ],
+    "calcium": [
+      "rxnorm:1895:IN"
+    ],
+    "calf": [
+      "omi_reviewed_term"
+    ],
+    "cancer": [
+      "omi_public_primock"
+    ],
+    "cancers": [
+      "omi_reviewed_term"
+    ],
+    "cannula": [
+      "omi_reviewed_term"
+    ],
+    "cannulated": [
+      "omi_reviewed_term"
+    ],
+    "capsule": [
+      "omi_reviewed_term"
+    ],
+    "carbohydrate": [
+      "omi_reviewed_term"
+    ],
+    "carcinomas": [
+      "omi_reviewed_term"
+    ],
+    "cardiac": [
+      "omi_reviewed_term"
+    ],
+    "cardiomediastinal": [
+      "omi_reviewed_term"
+    ],
+    "cardiomegaly": [
+      "omi_reviewed_term"
+    ],
+    "cardiovascular": [
+      "omi_reviewed_term"
+    ],
+    "ceftriaxone": [
+      "omi_named_drug_rules"
+    ],
+    "cellular": [
+      "omi_reviewed_term"
+    ],
+    "checkup": [
+      "omi_reviewed_term"
+    ],
+    "checkups": [
+      "omi_reviewed_term"
+    ],
+    "chemist": [
+      "omi_reviewed_term"
+    ],
+    "chemo": [
+      "omi_reviewed_term"
+    ],
+    "chest": [
+      "omi_public_primock"
+    ],
+    "childbirth": [
+      "omi_reviewed_term"
+    ],
+    "chills": [
+      "omi_reviewed_term"
+    ],
+    "chlorphenamine": [
+      "omi_named_drug_rules"
+    ],
+    "cholesterol": [
+      "omi_public_primock"
+    ],
+    "chylomicron": [
+      "omi_reviewed_term"
+    ],
+    "citalopram": [
+      "omi_named_drug_rules"
+    ],
+    "claritin": [
+      "omi_named_drug_rules"
+    ],
+    "clenal": [
+      "omi_public_primock"
+    ],
+    "clenel": [
+      "omi_public_primock"
+    ],
+    "clenil": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "clenol": [
+      "omi_public_primock"
+    ],
+    "clinal": [
+      "omi_public_primock"
+    ],
+    "clindamycin": [
+      "omi_named_drug_rules"
+    ],
+    "clinic": [
+      "omi_reviewed_term"
+    ],
+    "clinician": [
+      "omi_reviewed_term"
+    ],
+    "clinol": [
+      "omi_public_primock"
+    ],
+    "clot": [
+      "omi_reviewed_term"
+    ],
+    "clots": [
+      "omi_reviewed_term"
+    ],
+    "co-codamol": [
+      "omi_named_drug_rules"
+    ],
+    "cocaine": [
+      "omi_named_drug_rules"
+    ],
+    "codeine": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "cognitive": [
+      "omi_reviewed_term"
+    ],
+    "colds": [
+      "omi_reviewed_term"
+    ],
+    "colon": [
+      "omi_public_primock"
+    ],
+    "colostomy": [
+      "omi_reviewed_term"
+    ],
+    "compression": [
+      "omi_reviewed_term"
+    ],
+    "computed tomography": [
+      "omi_reviewed_term"
+    ],
+    "condoms": [
+      "omi_reviewed_term"
+    ],
+    "conductive": [
+      "omi_reviewed_term"
+    ],
+    "confusion": [
+      "omi_reviewed_term"
+    ],
+    "congested": [
+      "omi_reviewed_term"
+    ],
+    "congestion": [
+      "omi_reviewed_term"
+    ],
+    "constipated": [
+      "omi_public_primock"
+    ],
+    "constipation": [
+      "omi_public_primock"
+    ],
+    "consultation": [
+      "omi_reviewed_term"
+    ],
+    "contraception": [
+      "omi_reviewed_term"
+    ],
+    "cord": [
+      "omi_reviewed_term"
+    ],
+    "coronavirus": [
+      "omi_reviewed_term"
+    ],
+    "costophrenic": [
+      "omi_reviewed_term"
+    ],
+    "cough": [
+      "omi_public_primock"
+    ],
+    "coughed": [
+      "omi_reviewed_term"
+    ],
+    "coughing": [
+      "omi_public_primock"
+    ],
+    "coughs": [
+      "omi_public_primock"
+    ],
+    "covid": [
+      "omi_reviewed_term"
+    ],
+    "cramp": [
+      "omi_public_primock"
+    ],
+    "cramping": [
+      "omi_public_primock"
+    ],
+    "cramps": [
+      "omi_public_primock"
+    ],
+    "crampy": [
+      "omi_public_primock"
+    ],
+    "cranberry juice": [
+      "rxnorm:1358977:IN"
+    ],
+    "creatinine": [
+      "rxnorm:2913:IN"
+    ],
+    "crestor": [
+      "omi_named_drug_rules"
+    ],
+    "cystic": [
+      "omi_reviewed_term"
+    ],
+    "cytokines": [
+      "omi_reviewed_term"
+    ],
+    "cytometry": [
+      "omi_reviewed_term"
+    ],
+    "cytoplasm": [
+      "omi_reviewed_term"
+    ],
+    "defibrillator": [
+      "omi_reviewed_term"
+    ],
+    "degeneration": [
+      "omi_reviewed_term"
+    ],
+    "delusions": [
+      "omi_reviewed_term"
+    ],
+    "dental": [
+      "omi_reviewed_term"
+    ],
+    "depression": [
+      "omi_public_primock"
+    ],
+    "depressive": [
+      "omi_reviewed_term"
+    ],
+    "dermatitis": [
+      "omi_reviewed_term"
+    ],
+    "dermis": [
+      "omi_reviewed_term"
+    ],
+    "dextrocardia": [
+      "omi_reviewed_term"
+    ],
+    "diabetes": [
+      "omi_public_primock"
+    ],
+    "diabetic": [
+      "omi_public_primock"
+    ],
+    "diagnosed": [
+      "omi_reviewed_term"
+    ],
+    "diagnoses": [
+      "omi_reviewed_term"
+    ],
+    "diagnosing": [
+      "omi_reviewed_term"
+    ],
+    "diagnosis": [
+      "omi_reviewed_term"
+    ],
+    "diagnostic": [
+      "omi_reviewed_term"
+    ],
+    "diarrhea": [
+      "omi_public_primock"
+    ],
+    "diarrhoea": [
+      "omi_public_primock"
+    ],
+    "diastolic": [
+      "omi_reviewed_term"
+    ],
+    "disc": [
+      "omi_reviewed_term"
+    ],
+    "discharge": [
+      "omi_public_primock"
+    ],
+    "discomfort": [
+      "omi_reviewed_term"
+    ],
+    "disorders": [
+      "omi_reviewed_term"
+    ],
+    "disseminated": [
+      "omi_reviewed_term"
+    ],
+    "distal": [
+      "omi_reviewed_term"
+    ],
+    "distress": [
+      "omi_reviewed_term"
+    ],
+    "dizziness": [
+      "omi_public_primock"
+    ],
+    "dizzy": [
+      "omi_public_primock"
+    ],
+    "dolo": [
+      "omi_named_drug_rules"
+    ],
+    "donor": [
+      "omi_reviewed_term"
+    ],
+    "dorsal": [
+      "omi_reviewed_term"
+    ],
+    "dorsiflex": [
+      "omi_reviewed_term"
+    ],
+    "dosage": [
+      "omi_reviewed_term"
+    ],
+    "dose": [
+      "omi_public_primock"
+    ],
+    "doses": [
+      "omi_public_primock"
+    ],
+    "drug": [
+      "omi_public_primock"
+    ],
+    "drugs": [
+      "omi_public_primock"
+    ],
+    "duct": [
+      "omi_reviewed_term"
+    ],
+    "ebola": [
+      "omi_reviewed_term"
+    ],
+    "echoic": [
+      "omi_reviewed_term"
+    ],
+    "eczema": [
+      "omi_public_primock"
+    ],
+    "edema": [
+      "omi_reviewed_term"
+    ],
+    "efficacy": [
+      "omi_reviewed_term"
+    ],
+    "effusions": [
+      "omi_reviewed_term"
+    ],
+    "elbow": [
+      "omi_reviewed_term"
+    ],
+    "elbows": [
+      "omi_reviewed_term"
+    ],
+    "electrophoresis": [
+      "omi_reviewed_term"
+    ],
+    "emergency": [
+      "omi_public_primock"
+    ],
+    "emollients": [
+      "omi_public_primock"
+    ],
+    "empagliflozin": [
+      "omi_named_drug_rules"
+    ],
+    "encapsulated": [
+      "omi_reviewed_term"
+    ],
+    "eno": [
+      "omi_named_drug_rules"
+    ],
+    "epilepsy": [
+      "omi_public_primock"
+    ],
+    "epileptic": [
+      "omi_reviewed_term"
+    ],
+    "epipen": [
+      "omi_named_drug_rules"
+    ],
+    "epithelial": [
+      "omi_reviewed_term"
+    ],
+    "examining": [
+      "omi_reviewed_term"
+    ],
+    "extremities": [
+      "omi_reviewed_term"
+    ],
+    "fainted": [
+      "omi_reviewed_term"
+    ],
+    "fainting": [
+      "omi_reviewed_term"
+    ],
+    "fasting": [
+      "omi_reviewed_term"
+    ],
+    "fatigue": [
+      "omi_public_primock"
+    ],
+    "fentanyl": [
+      "omi_named_drug_rules"
+    ],
+    "fetal": [
+      "omi_reviewed_term"
+    ],
+    "fever": [
+      "omi_public_primock"
+    ],
+    "feverish": [
+      "omi_public_primock"
+    ],
+    "fevers": [
+      "omi_public_primock"
+    ],
+    "fissure": [
+      "omi_reviewed_term"
+    ],
+    "flatulence": [
+      "omi_reviewed_term"
+    ],
+    "flatulex": [
+      "omi_named_drug_rules"
+    ],
+    "flem": [
+      "omi_public_primock"
+    ],
+    "flexion": [
+      "omi_reviewed_term"
+    ],
+    "flu": [
+      "omi_reviewed_term"
+    ],
+    "fluid": [
+      "omi_public_primock"
+    ],
+    "fluids": [
+      "omi_public_primock"
+    ],
+    "foci": [
+      "omi_reviewed_term"
+    ],
+    "forearm": [
+      "omi_reviewed_term"
+    ],
+    "fractures": [
+      "omi_reviewed_term"
+    ],
+    "gaba": [
+      "omi_reviewed_term"
+    ],
+    "gas": [
+      "omi_reviewed_term"
+    ],
+    "gastric": [
+      "omi_reviewed_term"
+    ],
+    "gastroenteritis": [
+      "omi_public_primock"
+    ],
+    "gastrointestinal": [
+      "omi_reviewed_term"
+    ],
+    "gelusil": [
+      "omi_named_drug_rules"
+    ],
+    "generalized": [
+      "omi_reviewed_term"
+    ],
+    "genital": [
+      "omi_reviewed_term"
+    ],
+    "glands": [
+      "omi_public_primock"
+    ],
+    "glenohumeral": [
+      "omi_reviewed_term"
+    ],
+    "glicotar": [
+      "omi_named_drug_rules"
+    ],
+    "glimepiride": [
+      "omi_named_drug_rules"
+    ],
+    "glucose": [
+      "rxnorm:4850:IN"
+    ],
+    "gluten": [
+      "omi_reviewed_term"
+    ],
+    "glycaemia": [
+      "omi_reviewed_term"
+    ],
+    "gut": [
+      "omi_reviewed_term"
+    ],
+    "hallucinations": [
+      "omi_reviewed_term"
+    ],
+    "hayfever": [
+      "omi_public_primock"
+    ],
+    "hdl": [
+      "omi_reviewed_term"
+    ],
+    "headache": [
+      "omi_public_primock"
+    ],
+    "headaches": [
+      "omi_public_primock"
+    ],
+    "heart": [
+      "omi_public_primock"
+    ],
+    "heartbeat": [
+      "omi_public_primock"
+    ],
+    "heartburn": [
+      "omi_public_primock"
+    ],
+    "hemoglobin": [
+      "omi_reviewed_term"
+    ],
+    "hemostatic": [
+      "omi_reviewed_term"
+    ],
+    "hepatic": [
+      "omi_reviewed_term"
+    ],
+    "hilar": [
+      "omi_reviewed_term"
+    ],
+    "hives": [
+      "omi_reviewed_term"
+    ],
+    "hla": [
+      "omi_reviewed_term"
+    ],
+    "hoarse": [
+      "omi_reviewed_term"
+    ],
+    "homeopathic": [
+      "omi_reviewed_term"
+    ],
+    "hormonal": [
+      "omi_reviewed_term"
+    ],
+    "hormones": [
+      "omi_reviewed_term"
+    ],
+    "hospitalizations": [
+      "omi_reviewed_term"
+    ],
+    "hospitalized": [
+      "omi_reviewed_term"
+    ],
+    "hsv": [
+      "omi_reviewed_term"
+    ],
+    "hydrated": [
+      "omi_reviewed_term"
+    ],
+    "hydrocortisone": [
+      "omi_named_drug_rules"
+    ],
+    "hydrogen": [
+      "rxnorm:5497:IN"
+    ],
+    "hyperglycemia": [
+      "omi_reviewed_term"
+    ],
+    "hyperlipidemia": [
+      "omi_reviewed_term"
+    ],
+    "hypertension": [
+      "omi_public_primock"
+    ],
+    "hyperthyroid": [
+      "omi_public_primock"
+    ],
+    "hyperthyroidism": [
+      "omi_public_primock"
+    ],
+    "hypothyroidism": [
+      "omi_public_primock"
+    ],
+    "ibuprofen": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "igg": [
+      "omi_reviewed_term"
+    ],
+    "imaging": [
+      "omi_reviewed_term"
+    ],
+    "immunity": [
+      "omi_reviewed_term"
+    ],
+    "immunizations": [
+      "omi_reviewed_term"
+    ],
+    "implanon": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "implant": [
+      "omi_reviewed_term"
+    ],
+    "implanton": [
+      "omi_public_primock"
+    ],
+    "infection": [
+      "omi_public_primock"
+    ],
+    "infections": [
+      "omi_public_primock"
+    ],
+    "infectious": [
+      "omi_reviewed_term"
+    ],
+    "infertility": [
+      "omi_reviewed_term"
+    ],
+    "inflammation": [
+      "omi_public_primock"
+    ],
+    "inflammatory": [
+      "omi_public_primock"
+    ],
+    "influenza": [
+      "omi_reviewed_term"
+    ],
+    "infrahilar": [
+      "omi_reviewed_term"
+    ],
+    "inhaler": [
+      "omi_public_primock"
+    ],
+    "inhalers": [
+      "omi_public_primock"
+    ],
+    "inhales": [
+      "omi_reviewed_term"
+    ],
+    "insulin": [
+      "omi_named_drug_rules"
+    ],
+    "interstitial": [
+      "omi_reviewed_term"
+    ],
+    "intestines": [
+      "omi_reviewed_term"
+    ],
+    "intolerance": [
+      "omi_reviewed_term"
+    ],
+    "intolerant": [
+      "omi_reviewed_term"
+    ],
+    "intraoperatively": [
+      "omi_reviewed_term"
+    ],
+    "intraspinal": [
+      "omi_reviewed_term"
+    ],
+    "investigations": [
+      "omi_reviewed_term"
+    ],
+    "itchiness": [
+      "omi_public_primock"
+    ],
+    "itching": [
+      "omi_public_primock"
+    ],
+    "itchy": [
+      "omi_public_primock"
+    ],
+    "joint": [
+      "omi_public_primock"
+    ],
+    "joints": [
+      "omi_public_primock"
+    ],
+    "keratoplasty": [
+      "omi_reviewed_term"
+    ],
+    "kerley b lines": [
+      "omi_reviewed_term"
+    ],
+    "kidney": [
+      "omi_public_primock"
+    ],
+    "kidneys": [
+      "omi_public_primock"
+    ],
+    "labialis": [
+      "omi_reviewed_term"
+    ],
+    "labs": [
+      "omi_reviewed_term"
+    ],
+    "lamellar": [
+      "omi_reviewed_term"
+    ],
+    "ldl": [
+      "omi_reviewed_term"
+    ],
+    "lesions": [
+      "omi_reviewed_term"
+    ],
+    "lethargic": [
+      "omi_public_primock"
+    ],
+    "levothyroxine": [
+      "omi_named_drug_rules"
+    ],
+    "lightheaded": [
+      "omi_public_primock"
+    ],
+    "limb": [
+      "omi_reviewed_term"
+    ],
+    "limping": [
+      "omi_reviewed_term"
+    ],
+    "lingular": [
+      "omi_reviewed_term"
+    ],
+    "lisinopril": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "lobotomy": [
+      "omi_reviewed_term"
+    ],
+    "loratadine": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "loratidine": [
+      "omi_public_primock"
+    ],
+    "lordotic": [
+      "omi_reviewed_term"
+    ],
+    "losartan": [
+      "omi_named_drug_rules"
+    ],
+    "lung": [
+      "omi_public_primock"
+    ],
+    "lungs": [
+      "omi_public_primock"
+    ],
+    "lyme": [
+      "omi_reviewed_term"
+    ],
+    "lymph": [
+      "omi_reviewed_term"
+    ],
+    "lymphatics": [
+      "omi_reviewed_term"
+    ],
+    "magnetic resonance": [
+      "omi_reviewed_term"
+    ],
+    "malaria": [
+      "omi_reviewed_term"
+    ],
+    "malarial": [
+      "omi_reviewed_term"
+    ],
+    "malignancy": [
+      "omi_reviewed_term"
+    ],
+    "mania": [
+      "omi_reviewed_term"
+    ],
+    "mcrotel": [
+      "omi_named_drug_rules"
+    ],
+    "mcv": [
+      "omi_reviewed_term"
+    ],
+    "medical": [
+      "omi_public_primock"
+    ],
+    "medication": [
+      "omi_public_primock"
+    ],
+    "medications": [
+      "omi_public_primock"
+    ],
+    "medicine": [
+      "omi_public_primock"
+    ],
+    "medicines": [
+      "omi_public_primock"
+    ],
+    "medulloblastoma": [
+      "omi_reviewed_term"
+    ],
+    "melatonin": [
+      "omi_named_drug_rules"
+    ],
+    "membrane": [
+      "omi_reviewed_term"
+    ],
+    "menopause": [
+      "omi_reviewed_term"
+    ],
+    "meropenem": [
+      "omi_named_drug_rules"
+    ],
+    "mesenchymal": [
+      "omi_reviewed_term"
+    ],
+    "metabolism": [
+      "omi_reviewed_term"
+    ],
+    "metastases": [
+      "omi_reviewed_term"
+    ],
+    "metastatic": [
+      "omi_reviewed_term"
+    ],
+    "metformin": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "methotrexate": [
+      "omi_named_drug_rules"
+    ],
+    "microbes": [
+      "omi_reviewed_term"
+    ],
+    "microbiological": [
+      "omi_reviewed_term"
+    ],
+    "microbiome": [
+      "omi_reviewed_term"
+    ],
+    "microbiota": [
+      "omi_reviewed_term"
+    ],
+    "microgynon": [
+      "omi_named_drug_rules"
+    ],
+    "micronutrients": [
+      "omi_reviewed_term"
+    ],
+    "midclavicular": [
+      "omi_reviewed_term"
+    ],
+    "midesophagus": [
+      "omi_reviewed_term"
+    ],
+    "midline": [
+      "omi_reviewed_term"
+    ],
+    "midwifery": [
+      "omi_reviewed_term"
+    ],
+    "migraine": [
+      "omi_public_primock"
+    ],
+    "migraines": [
+      "omi_public_primock"
+    ],
+    "mmr": [
+      "omi_reviewed_term"
+    ],
+    "modulite": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "moisturize": [
+      "omi_reviewed_term"
+    ],
+    "molecular": [
+      "omi_reviewed_term"
+    ],
+    "motility": [
+      "omi_reviewed_term"
+    ],
+    "mrd": [
+      "omi_reviewed_term"
+    ],
+    "mrin m": [
+      "omi_named_drug_rules"
+    ],
+    "mucus": [
+      "omi_reviewed_term"
+    ],
+    "multivitamin": [
+      "omi_reviewed_term"
+    ],
+    "muscle": [
+      "omi_public_primock"
+    ],
+    "muscles": [
+      "omi_public_primock"
+    ],
+    "myelofibrosis": [
+      "omi_reviewed_term"
+    ],
+    "naproxen": [
+      "omi_named_drug_rules"
+    ],
+    "nasal": [
+      "omi_reviewed_term"
+    ],
+    "nausea": [
+      "omi_public_primock"
+    ],
+    "nauseous": [
+      "omi_public_primock"
+    ],
+    "nebicip": [
+      "omi_named_drug_rules"
+    ],
+    "necrotic": [
+      "omi_reviewed_term"
+    ],
+    "nerve": [
+      "omi_reviewed_term"
+    ],
+    "neural": [
+      "omi_reviewed_term"
+    ],
+    "neuroendocrine": [
+      "omi_reviewed_term"
+    ],
+    "neuroinflammation": [
+      "omi_reviewed_term"
+    ],
+    "neurological": [
+      "omi_reviewed_term"
+    ],
+    "neurons": [
+      "omi_reviewed_term"
+    ],
+    "neutropenia": [
+      "omi_reviewed_term"
+    ],
+    "nightly": [
+      "omi_reviewed_term"
+    ],
+    "nitrofurantoin": [
+      "omi_named_drug_rules"
+    ],
+    "nmr": [
+      "omi_reviewed_term"
+    ],
+    "node": [
+      "omi_reviewed_term"
+    ],
+    "nonspecific": [
+      "omi_reviewed_term"
+    ],
+    "nontender": [
+      "omi_reviewed_term"
+    ],
+    "numb": [
+      "omi_public_primock"
+    ],
+    "numbness": [
+      "omi_public_primock"
+    ],
+    "obese": [
+      "omi_reviewed_term"
+    ],
+    "ocular": [
+      "omi_reviewed_term"
+    ],
+    "oestrogen": [
+      "omi_reviewed_term"
+    ],
+    "olmesartan": [
+      "omi_named_drug_rules"
+    ],
+    "omentum": [
+      "omi_reviewed_term"
+    ],
+    "omeprazole": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "oncologist": [
+      "omi_reviewed_term"
+    ],
+    "opacities": [
+      "omi_reviewed_term"
+    ],
+    "operative": [
+      "omi_reviewed_term"
+    ],
+    "ophthalmologist": [
+      "omi_reviewed_term"
+    ],
+    "opioid": [
+      "omi_reviewed_term"
+    ],
+    "opioids": [
+      "omi_reviewed_term"
+    ],
+    "organs": [
+      "omi_reviewed_term"
+    ],
+    "orthopedic": [
+      "omi_reviewed_term"
+    ],
+    "otosclerosis": [
+      "omi_reviewed_term"
+    ],
+    "ovarian": [
+      "omi_reviewed_term"
+    ],
+    "pacer": [
+      "omi_reviewed_term"
+    ],
+    "pain": [
+      "omi_public_primock"
+    ],
+    "painful": [
+      "omi_public_primock"
+    ],
+    "painkiller": [
+      "omi_public_primock"
+    ],
+    "painkillers": [
+      "omi_public_primock"
+    ],
+    "pains": [
+      "omi_public_primock"
+    ],
+    "palpable": [
+      "omi_reviewed_term"
+    ],
+    "palpitations": [
+      "omi_public_primock"
+    ],
+    "pantop dsr": [
+      "omi_named_drug_rules"
+    ],
+    "pantoprazole": [
+      "omi_named_drug_rules"
+    ],
+    "panuveitis": [
+      "omi_reviewed_term"
+    ],
+    "paracetamol": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "paracetemol": [
+      "omi_public_primock"
+    ],
+    "parasite": [
+      "omi_reviewed_term"
+    ],
+    "paratracheal": [
+      "omi_reviewed_term"
+    ],
+    "parenchyma": [
+      "omi_reviewed_term"
+    ],
+    "pathogen": [
+      "omi_reviewed_term"
+    ],
+    "pcr": [
+      "omi_reviewed_term"
+    ],
+    "pee": [
+      "omi_reviewed_term"
+    ],
+    "peeing": [
+      "omi_reviewed_term"
+    ],
+    "pelvic": [
+      "omi_reviewed_term"
+    ],
+    "penicillin": [
+      "omi_named_drug_rules"
+    ],
+    "penicillin G": [
+      "rxnorm:7980:IN"
+    ],
+    "penicillin g": [
+      "omi_named_drug_rules"
+    ],
+    "perihilar": [
+      "omi_reviewed_term"
+    ],
+    "peripheral": [
+      "omi_reviewed_term"
+    ],
+    "pharmacist": [
+      "omi_public_primock"
+    ],
+    "pharmacists": [
+      "omi_reviewed_term"
+    ],
+    "pharmacy": [
+      "omi_public_primock"
+    ],
+    "phlegm": [
+      "omi_public_primock"
+    ],
+    "physician": [
+      "omi_reviewed_term"
+    ],
+    "physicians": [
+      "omi_reviewed_term"
+    ],
+    "physiology": [
+      "omi_reviewed_term"
+    ],
+    "pill": [
+      "omi_reviewed_term"
+    ],
+    "pills": [
+      "omi_reviewed_term"
+    ],
+    "pimples": [
+      "omi_reviewed_term"
+    ],
+    "pins and needles": [
+      "omi_reviewed_term"
+    ],
+    "piriton": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "plasma": [
+      "omi_reviewed_term"
+    ],
+    "plateletcrit": [
+      "omi_reviewed_term"
+    ],
+    "pneumocystis": [
+      "omi_reviewed_term"
+    ],
+    "pollen": [
+      "omi_reviewed_term"
+    ],
+    "postoperative": [
+      "omi_reviewed_term"
+    ],
+    "postural": [
+      "omi_reviewed_term"
+    ],
+    "potency": [
+      "omi_reviewed_term"
+    ],
+    "practitioner": [
+      "omi_reviewed_term"
+    ],
+    "prednisolone": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "prescribe": [
+      "omi_public_primock"
+    ],
+    "prescribed": [
+      "omi_public_primock"
+    ],
+    "prescriber": [
+      "omi_reviewed_term"
+    ],
+    "prescription": [
+      "omi_public_primock"
+    ],
+    "prescriptions": [
+      "omi_reviewed_term"
+    ],
+    "preventive": [
+      "omi_reviewed_term"
+    ],
+    "progenitor": [
+      "omi_reviewed_term"
+    ],
+    "progestin": [
+      "omi_reviewed_term"
+    ],
+    "prognosis": [
+      "omi_reviewed_term"
+    ],
+    "prophylactic": [
+      "omi_reviewed_term"
+    ],
+    "prosthetic": [
+      "omi_reviewed_term"
+    ],
+    "proteins": [
+      "omi_reviewed_term"
+    ],
+    "protoporphyrin": [
+      "omi_reviewed_term"
+    ],
+    "psychiatrist": [
+      "omi_reviewed_term"
+    ],
+    "psychologist": [
+      "omi_reviewed_term"
+    ],
+    "puffers": [
+      "omi_reviewed_term"
+    ],
+    "puffs": [
+      "omi_reviewed_term"
+    ],
+    "pulmonary": [
+      "omi_reviewed_term"
+    ],
+    "pulmonary function test": [
+      "omi_reviewed_term"
+    ],
+    "pulse": [
+      "omi_reviewed_term"
+    ],
+    "quarantine": [
+      "omi_reviewed_term"
+    ],
+    "radial": [
+      "omi_reviewed_term"
+    ],
+    "radiography": [
+      "omi_reviewed_term"
+    ],
+    "ramipril": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "rash": [
+      "omi_public_primock"
+    ],
+    "rashes": [
+      "omi_public_primock"
+    ],
+    "reactine": [
+      "omi_named_drug_rules"
+    ],
+    "receptor": [
+      "omi_reviewed_term"
+    ],
+    "recurrent": [
+      "omi_reviewed_term"
+    ],
+    "redness": [
+      "omi_reviewed_term"
+    ],
+    "referral": [
+      "omi_reviewed_term"
+    ],
+    "regimen": [
+      "omi_reviewed_term"
+    ],
+    "regimens": [
+      "omi_reviewed_term"
+    ],
+    "renal": [
+      "omi_reviewed_term"
+    ],
+    "resection": [
+      "omi_reviewed_term"
+    ],
+    "respiratory": [
+      "omi_reviewed_term"
+    ],
+    "retina": [
+      "omi_reviewed_term"
+    ],
+    "retinal": [
+      "omi_reviewed_term"
+    ],
+    "rhinitis": [
+      "omi_reviewed_term"
+    ],
+    "rib": [
+      "omi_reviewed_term"
+    ],
+    "rifampin": [
+      "omi_named_drug_rules"
+    ],
+    "rockcef": [
+      "omi_named_drug_rules"
+    ],
+    "romilas": [
+      "omi_named_drug_rules"
+    ],
+    "romilast": [
+      "omi_named_drug_rules"
+    ],
+    "rosuvastatin": [
+      "omi_named_drug_rules"
+    ],
+    "runny nose": [
+      "omi_reviewed_term"
+    ],
+    "sagittal": [
+      "omi_reviewed_term"
+    ],
+    "salbutamol": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "satiety": [
+      "omi_reviewed_term"
+    ],
+    "saturation": [
+      "omi_reviewed_term"
+    ],
+    "scaphoid": [
+      "omi_reviewed_term"
+    ],
+    "scar": [
+      "omi_reviewed_term"
+    ],
+    "scarification": [
+      "omi_reviewed_term"
+    ],
+    "scarring": [
+      "omi_reviewed_term"
+    ],
+    "seizure": [
+      "omi_reviewed_term"
+    ],
+    "seizures": [
+      "omi_reviewed_term"
+    ],
+    "serology": [
+      "omi_reviewed_term"
+    ],
+    "serum": [
+      "omi_reviewed_term"
+    ],
+    "sglt 2": [
+      "omi_reviewed_term"
+    ],
+    "shakiness": [
+      "omi_reviewed_term"
+    ],
+    "shortness of breath": [
+      "omi_reviewed_term"
+    ],
+    "sinus": [
+      "omi_reviewed_term"
+    ],
+    "sinuses": [
+      "omi_public_primock"
+    ],
+    "situs inversus totalis": [
+      "omi_reviewed_term"
+    ],
+    "skin": [
+      "omi_public_primock"
+    ],
+    "slit lamp": [
+      "omi_reviewed_term"
+    ],
+    "smear": [
+      "omi_reviewed_term"
+    ],
+    "smears": [
+      "omi_reviewed_term"
+    ],
+    "smoked": [
+      "omi_reviewed_term"
+    ],
+    "sneeze": [
+      "omi_public_primock"
+    ],
+    "sneezing": [
+      "omi_reviewed_term"
+    ],
+    "sodium": [
+      "rxnorm:9853:IN"
+    ],
+    "sore": [
+      "omi_public_primock"
+    ],
+    "soreness": [
+      "omi_reviewed_term"
+    ],
+    "spacer": [
+      "omi_reviewed_term"
+    ],
+    "specialists": [
+      "omi_reviewed_term"
+    ],
+    "spinal": [
+      "omi_reviewed_term"
+    ],
+    "spleen": [
+      "omi_public_primock"
+    ],
+    "spotting": [
+      "omi_reviewed_term"
+    ],
+    "sputum": [
+      "omi_reviewed_term"
+    ],
+    "statins": [
+      "omi_reviewed_term"
+    ],
+    "std": [
+      "omi_reviewed_term"
+    ],
+    "sternotomy": [
+      "omi_reviewed_term"
+    ],
+    "sternotomy wires": [
+      "omi_reviewed_term"
+    ],
+    "steroid": [
+      "omi_public_primock"
+    ],
+    "steroids": [
+      "omi_public_primock"
+    ],
+    "stiffness": [
+      "omi_reviewed_term"
+    ],
+    "stinging": [
+      "omi_reviewed_term"
+    ],
+    "stomach": [
+      "omi_public_primock"
+    ],
+    "stool": [
+      "omi_reviewed_term"
+    ],
+    "stools": [
+      "omi_reviewed_term"
+    ],
+    "straightaway": [
+      "omi_public_primock"
+    ],
+    "strep": [
+      "omi_reviewed_term"
+    ],
+    "stroke": [
+      "omi_reviewed_term"
+    ],
+    "strokes": [
+      "omi_reviewed_term"
+    ],
+    "stugeron": [
+      "omi_named_drug_rules"
+    ],
+    "stugeron plus": [
+      "omi_named_drug_rules"
+    ],
+    "sulfhemoglobin": [
+      "omi_reviewed_term"
+    ],
+    "sulfur": [
+      "rxnorm:10223:IN"
+    ],
+    "superficial": [
+      "omi_reviewed_term"
+    ],
+    "supplement": [
+      "omi_reviewed_term"
+    ],
+    "supplements": [
+      "omi_reviewed_term"
+    ],
+    "suppressant": [
+      "omi_reviewed_term"
+    ],
+    "surgeries": [
+      "omi_reviewed_term"
+    ],
+    "surgical": [
+      "omi_reviewed_term"
+    ],
+    "swab": [
+      "omi_reviewed_term"
+    ],
+    "swallowing": [
+      "omi_reviewed_term"
+    ],
+    "sweating": [
+      "omi_reviewed_term"
+    ],
+    "sweats": [
+      "omi_reviewed_term"
+    ],
+    "sweaty": [
+      "omi_reviewed_term"
+    ],
+    "swelling": [
+      "omi_public_primock"
+    ],
+    "swollen": [
+      "omi_public_primock"
+    ],
+    "symptom": [
+      "omi_public_primock"
+    ],
+    "symptoms": [
+      "omi_public_primock"
+    ],
+    "syphilis": [
+      "omi_reviewed_term"
+    ],
+    "syrup": [
+      "omi_reviewed_term"
+    ],
+    "systolic": [
+      "omi_reviewed_term"
+    ],
+    "tablet": [
+      "omi_public_primock"
+    ],
+    "tablets": [
+      "omi_public_primock"
+    ],
+    "telma": [
+      "omi_named_drug_rules"
+    ],
+    "temp": [
+      "omi_reviewed_term"
+    ],
+    "temperature": [
+      "omi_reviewed_term"
+    ],
+    "tender": [
+      "omi_reviewed_term"
+    ],
+    "test": [
+      "omi_public_primock"
+    ],
+    "tests": [
+      "omi_public_primock"
+    ],
+    "therapist": [
+      "omi_reviewed_term"
+    ],
+    "therapy": [
+      "omi_public_primock"
+    ],
+    "thermometer": [
+      "omi_reviewed_term"
+    ],
+    "thoracotomy": [
+      "omi_reviewed_term"
+    ],
+    "throat": [
+      "omi_public_primock"
+    ],
+    "throbbing": [
+      "omi_reviewed_term"
+    ],
+    "thumb": [
+      "omi_reviewed_term"
+    ],
+    "thyrocsin": [
+      "omi_public_primock"
+    ],
+    "thyroid": [
+      "omi_public_primock"
+    ],
+    "thyroxine": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "tingling": [
+      "omi_reviewed_term"
+    ],
+    "tiredness": [
+      "omi_reviewed_term"
+    ],
+    "tissues": [
+      "omi_reviewed_term"
+    ],
+    "titres": [
+      "omi_reviewed_term"
+    ],
+    "toe": [
+      "omi_reviewed_term"
+    ],
+    "toes": [
+      "omi_reviewed_term"
+    ],
+    "tonsils": [
+      "omi_reviewed_term"
+    ],
+    "trauma": [
+      "omi_reviewed_term"
+    ],
+    "tremors": [
+      "omi_reviewed_term"
+    ],
+    "trimethaprin": [
+      "omi_public_primock"
+    ],
+    "trimethoprim": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "trimethoprine": [
+      "omi_public_primock"
+    ],
+    "tummy": [
+      "omi_public_primock"
+    ],
+    "tumor": [
+      "omi_reviewed_term"
+    ],
+    "tumors": [
+      "omi_reviewed_term"
+    ],
+    "tumour": [
+      "omi_reviewed_term"
+    ],
+    "typhi": [
+      "omi_reviewed_term"
+    ],
+    "ultrasonic": [
+      "omi_reviewed_term"
+    ],
+    "underactive": [
+      "omi_reviewed_term"
+    ],
+    "underweight": [
+      "omi_reviewed_term"
+    ],
+    "unprotected": [
+      "omi_reviewed_term"
+    ],
+    "unresectable": [
+      "omi_reviewed_term"
+    ],
+    "unwell": [
+      "omi_public_primock"
+    ],
+    "urgent": [
+      "omi_reviewed_term"
+    ],
+    "urinary": [
+      "omi_reviewed_term"
+    ],
+    "urinating": [
+      "omi_public_primock"
+    ],
+    "urine": [
+      "omi_public_primock"
+    ],
+    "utis": [
+      "omi_reviewed_term"
+    ],
+    "vaccinations": [
+      "omi_reviewed_term"
+    ],
+    "vaccine": [
+      "omi_reviewed_term"
+    ],
+    "vaccines": [
+      "omi_reviewed_term"
+    ],
+    "valcivir": [
+      "omi_named_drug_rules"
+    ],
+    "valsartan": [
+      "omi_named_drug_rules"
+    ],
+    "vape": [
+      "omi_reviewed_term"
+    ],
+    "vaping": [
+      "omi_reviewed_term"
+    ],
+    "vasculature": [
+      "omi_reviewed_term"
+    ],
+    "veins": [
+      "omi_reviewed_term"
+    ],
+    "venous": [
+      "omi_reviewed_term"
+    ],
+    "ventalin": [
+      "omi_public_primock"
+    ],
+    "ventilin": [
+      "omi_public_primock"
+    ],
+    "ventolin": [
+      "omi_public_primock",
+      "omi_named_drug_rules"
+    ],
+    "vertebral": [
+      "omi_reviewed_term"
+    ],
+    "vertebroplasty": [
+      "omi_reviewed_term"
+    ],
+    "viral": [
+      "omi_reviewed_term"
+    ],
+    "viruses": [
+      "omi_reviewed_term"
+    ],
+    "vitals": [
+      "omi_reviewed_term"
+    ],
+    "vitamin D": [
+      "rxnorm:11253:IN"
+    ],
+    "vitamin d": [
+      "omi_named_drug_rules"
+    ],
+    "volini": [
+      "omi_named_drug_rules"
+    ],
+    "vomit": [
+      "omi_public_primock"
+    ],
+    "vomited": [
+      "omi_public_primock"
+    ],
+    "vomiting": [
+      "omi_public_primock"
+    ],
+    "waterworks": [
+      "omi_public_primock"
+    ],
+    "wbc": [
+      "omi_reviewed_term"
+    ],
+    "weakness": [
+      "omi_reviewed_term"
+    ],
+    "weezy": [
+      "omi_public_primock"
+    ],
+    "wheeze": [
+      "omi_public_primock"
+    ],
+    "wheezes": [
+      "omi_reviewed_term"
+    ],
+    "wheezing": [
+      "omi_public_primock"
+    ],
+    "wheezy": [
+      "omi_public_primock"
+    ],
+    "wrist": [
+      "omi_reviewed_term"
+    ],
+    "xencox th": [
+      "omi_named_drug_rules"
+    ],
+    "xray": [
+      "omi_reviewed_term"
+    ],
+    "xylometazoline": [
+      "omi_named_drug_rules"
+    ],
+    "zinc": [
+      "rxnorm:11416:IN"
+    ]
+  },
+  "reviewed_drugs": {
+    "abacavir": {
+      "rxcui": "190521",
+      "tty": "IN"
+    },
+    "afatinib": {
+      "rxcui": "1430438",
+      "tty": "IN"
+    },
+    "amphotericin b": {
+      "rxcui": "732",
+      "tty": "IN"
+    },
+    "anagrelide": {
+      "rxcui": "596724",
+      "tty": "IN"
+    },
+    "apixaban": {
+      "rxcui": "1364430",
+      "tty": "IN"
+    },
+    "arava": {
+      "rxcui": "215393",
+      "tty": "BN"
+    },
+    "atorvastatin": {
+      "rxcui": "83367",
+      "tty": "IN"
+    },
+    "atovaquone": {
+      "rxcui": "60212",
+      "tty": "IN"
+    },
+    "bactrim": {
+      "rxcui": "151399",
+      "tty": "BN"
+    },
+    "betamethasone": {
+      "rxcui": "1514",
+      "tty": "IN"
+    },
+    "bleomycin": {
+      "rxcui": "1622",
+      "tty": "IN"
+    },
+    "bromocriptine": {
+      "rxcui": "1760",
+      "tty": "IN"
+    },
+    "bumex": {
+      "rxcui": "203538",
+      "tty": "BN"
+    },
+    "caladryl": {
+      "rxcui": "215811",
+      "tty": "BN"
+    },
+    "calcitonin": {
+      "rxcui": "1311287",
+      "tty": "IN"
+    },
+    "capecitabine": {
+      "rxcui": "194000",
+      "tty": "IN"
+    },
+    "captopril": {
+      "rxcui": "1998",
+      "tty": "IN"
+    },
+    "carbimazole": {
+      "rxcui": "2020",
+      "tty": "IN"
+    },
+    "carboplatin": {
+      "rxcui": "40048",
+      "tty": "IN"
+    },
+    "cefaclor": {
+      "rxcui": "2176",
+      "tty": "IN"
+    },
+    "cefazolin": {
+      "rxcui": "2180",
+      "tty": "IN"
+    },
+    "cefuroxime": {
+      "rxcui": "2194",
+      "tty": "IN"
+    },
+    "chloroquine": {
+      "rxcui": "2393",
+      "tty": "IN"
+    },
+    "clomiphene": {
+      "rxcui": "2596",
+      "tty": "IN"
+    },
+    "cyclosporine": {
+      "rxcui": "3008",
+      "tty": "IN"
+    },
+    "dapagliflozin": {
+      "rxcui": "1488564",
+      "tty": "IN"
+    },
+    "desflurane": {
+      "rxcui": "27340",
+      "tty": "IN"
+    },
+    "dilantin": {
+      "rxcui": "202740",
+      "tty": "BN"
+    },
+    "diphenhydramine": {
+      "rxcui": "3498",
+      "tty": "IN"
+    },
+    "dobutamine": {
+      "rxcui": "3616",
+      "tty": "IN"
+    },
+    "dolutegravir": {
+      "rxcui": "1433868",
+      "tty": "IN"
+    },
+    "duloxetine": {
+      "rxcui": "72625",
+      "tty": "IN"
+    },
+    "emtricitabine": {
+      "rxcui": "276237",
+      "tty": "IN"
+    },
+    "enoxaparin": {
+      "rxcui": "67108",
+      "tty": "IN"
+    },
+    "erythromycin": {
+      "rxcui": "4053",
+      "tty": "IN"
+    },
+    "eslicarbazepine": {
+      "rxcui": "1482502",
+      "tty": "IN"
+    },
+    "esmolol": {
+      "rxcui": "49737",
+      "tty": "IN"
+    },
+    "eugenol": {
+      "rxcui": "4186",
+      "tty": "IN"
+    },
+    "famotidine": {
+      "rxcui": "4278",
+      "tty": "IN"
+    },
+    "flagyl": {
+      "rxcui": "202866",
+      "tty": "BN"
+    },
+    "fluconazole": {
+      "rxcui": "4450",
+      "tty": "IN"
+    },
+    "fluticasone": {
+      "rxcui": "41126",
+      "tty": "IN"
+    },
+    "fluvoxamine": {
+      "rxcui": "42355",
+      "tty": "IN"
+    },
+    "folic acid": {
+      "rxcui": "4511",
+      "tty": "IN"
+    },
+    "furosemide": {
+      "rxcui": "4603",
+      "tty": "IN"
+    },
+    "gefitinib": {
+      "rxcui": "328134",
+      "tty": "IN"
+    },
+    "gemcitabine": {
+      "rxcui": "12574",
+      "tty": "IN"
+    },
+    "gentamicin": {
+      "rxcui": "1596450",
+      "tty": "IN"
+    },
+    "golimumab": {
+      "rxcui": "819300",
+      "tty": "IN"
+    },
+    "haldol": {
+      "rxcui": "151839",
+      "tty": "BN"
+    },
+    "heparin": {
+      "rxcui": "5224",
+      "tty": "IN"
+    },
+    "hydromorphone": {
+      "rxcui": "3423",
+      "tty": "IN"
+    },
+    "hydroxyurea": {
+      "rxcui": "5552",
+      "tty": "IN"
+    },
+    "hydroxyzine": {
+      "rxcui": "5553",
+      "tty": "IN"
+    },
+    "imatinib": {
+      "rxcui": "282388",
+      "tty": "IN"
+    },
+    "indocyanine green": {
+      "rxcui": "5775",
+      "tty": "IN"
+    },
+    "iodoform": {
+      "rxcui": "27748",
+      "tty": "IN"
+    },
+    "ipratropium": {
+      "rxcui": "7213",
+      "tty": "IN"
+    },
+    "isoniazid": {
+      "rxcui": "6038",
+      "tty": "IN"
+    },
+    "isoproterenol": {
+      "rxcui": "6054",
+      "tty": "IN"
+    },
+    "keppra": {
+      "rxcui": "261547",
+      "tty": "BN"
+    },
+    "ketorolac": {
+      "rxcui": "35827",
+      "tty": "IN"
+    },
+    "labetalol": {
+      "rxcui": "6185",
+      "tty": "IN"
+    },
+    "lamivudine": {
+      "rxcui": "68244",
+      "tty": "IN"
+    },
+    "lantus": {
+      "rxcui": "261551",
+      "tty": "BN"
+    },
+    "lasix": {
+      "rxcui": "202991",
+      "tty": "BN"
+    },
+    "latanoprost": {
+      "rxcui": "43611",
+      "tty": "IN"
+    },
+    "lenvatinib": {
+      "rxcui": "1603296",
+      "tty": "IN"
+    },
+    "levocarnitine": {
+      "rxcui": "42955",
+      "tty": "IN"
+    },
+    "levodopa": {
+      "rxcui": "6375",
+      "tty": "IN"
+    },
+    "magnesium sulfate": {
+      "rxcui": "6585",
+      "tty": "IN"
+    },
+    "methylprednisolone": {
+      "rxcui": "6902",
+      "tty": "IN"
+    },
+    "misoprostol": {
+      "rxcui": "42331",
+      "tty": "IN"
+    },
+    "morphine": {
+      "rxcui": "7052",
+      "tty": "IN"
+    },
+    "mycophenolate": {
+      "rxcui": "265323",
+      "tty": "IN"
+    },
+    "mycophenolic acid": {
+      "rxcui": "7145",
+      "tty": "IN"
+    },
+    "nadolol": {
+      "rxcui": "7226",
+      "tty": "IN"
+    },
+    "nepafenac": {
+      "rxcui": "298665",
+      "tty": "IN"
+    },
+    "neurontin": {
+      "rxcui": "196498",
+      "tty": "BN"
+    },
+    "nicardipine": {
+      "rxcui": "7396",
+      "tty": "IN"
+    },
+    "norepinephrine": {
+      "rxcui": "7512",
+      "tty": "IN"
+    },
+    "octreotide": {
+      "rxcui": "7617",
+      "tty": "IN"
+    },
+    "ondansetron": {
+      "rxcui": "26225",
+      "tty": "IN"
+    },
+    "oseltamivir": {
+      "rxcui": "260101",
+      "tty": "IN"
+    },
+    "osimertinib": {
+      "rxcui": "1721560",
+      "tty": "IN"
+    },
+    "oxaliplatin": {
+      "rxcui": "32592",
+      "tty": "IN"
+    },
+    "pembrolizumab": {
+      "rxcui": "1547545",
+      "tty": "IN"
+    },
+    "pentobarbital": {
+      "rxcui": "8004",
+      "tty": "IN"
+    },
+    "plavix": {
+      "rxcui": "174742",
+      "tty": "BN"
+    },
+    "povidone-iodine": {
+      "rxcui": "8611",
+      "tty": "IN"
+    },
+    "prednisone": {
+      "rxcui": "8640",
+      "tty": "IN"
+    },
+    "pregabalin": {
+      "rxcui": "187832",
+      "tty": "IN"
+    },
+    "procainamide": {
+      "rxcui": "8700",
+      "tty": "IN"
+    },
+    "propranolol": {
+      "rxcui": "8787",
+      "tty": "IN"
+    },
+    "pyridoxine": {
+      "rxcui": "684879",
+      "tty": "IN"
+    },
+    "quetiapine": {
+      "rxcui": "51272",
+      "tty": "IN"
+    },
+    "quinine": {
+      "rxcui": "9071",
+      "tty": "IN"
+    },
+    "ranitidine": {
+      "rxcui": "9143",
+      "tty": "IN"
+    },
+    "rituximab": {
+      "rxcui": "121191",
+      "tty": "IN"
+    },
+    "rivaroxaban": {
+      "rxcui": "1114195",
+      "tty": "IN"
+    },
+    "scopolamine": {
+      "rxcui": "9601",
+      "tty": "IN"
+    },
+    "semaglutide": {
+      "rxcui": "1991302",
+      "tty": "IN"
+    },
+    "sevelamer": {
+      "rxcui": "214824",
+      "tty": "IN"
+    },
+    "simvastatin": {
+      "rxcui": "36567",
+      "tty": "IN"
+    },
+    "sisomicin": {
+      "rxcui": "9806",
+      "tty": "IN"
+    },
+    "sodium zirconium cyclosilicate": {
+      "rxcui": "2047628",
+      "tty": "IN"
+    },
+    "somatostatin": {
+      "rxcui": "9939",
+      "tty": "IN"
+    },
+    "sorafenib": {
+      "rxcui": "495881",
+      "tty": "IN"
+    },
+    "sucralfate": {
+      "rxcui": "10156",
+      "tty": "IN"
+    },
+    "synthroid": {
+      "rxcui": "224920",
+      "tty": "BN"
+    },
+    "tacrolimus": {
+      "rxcui": "42316",
+      "tty": "IN"
+    },
+    "tenofovir": {
+      "rxcui": "117466",
+      "tty": "IN"
+    },
+    "ticagrelor": {
+      "rxcui": "1116632",
+      "tty": "IN"
+    },
+    "tranexamic acid": {
+      "rxcui": "10691",
+      "tty": "IN"
+    },
+    "treosulfan": {
+      "rxcui": "38508",
+      "tty": "IN"
+    },
+    "tums": {
+      "rxcui": "220508",
+      "tty": "BN"
+    },
+    "tylenol": {
+      "rxcui": "202433",
+      "tty": "BN"
+    },
+    "valproate": {
+      "rxcui": "40254",
+      "tty": "IN"
+    },
+    "vancomycin": {
+      "rxcui": "11124",
+      "tty": "IN"
+    },
+    "venlafaxine": {
+      "rxcui": "39786",
+      "tty": "IN"
+    },
+    "vitamin a": {
+      "rxcui": "11246",
+      "tty": "IN"
+    },
+    "vonoprazan": {
+      "rxcui": "2604577",
+      "tty": "IN"
+    },
+    "warfarin": {
+      "rxcui": "11289",
+      "tty": "IN"
+    },
+    "zantac": {
+      "rxcui": "152523",
+      "tty": "BN"
+    }
+  }
+}

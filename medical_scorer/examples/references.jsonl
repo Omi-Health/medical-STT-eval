@@ -1,0 +1,4 @@
+{"id":"visit-1","dataset":"worked-examples","language":"en","reference":"Any chest pain? No.","targets":[{"start":4,"end":14,"text":"chest pain","category":"symptom"}]}
+{"id":"visit-2","dataset":"worked-examples","language":"en","reference":"Take metformin five milligrams."}
+{"id":"visit-3","dataset":"worked-examples","language":"en","dictated_punctuation":true,"reference":"Assessment colon blood pressure 120/80 comma heart rate 72."}
+{"id":"visit-4","dataset":"worked-examples","language":"en","reference":"Metformin 50 Tablet"}

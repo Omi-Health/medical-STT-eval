@@ -1,0 +1,23 @@
+name: Medical scorer
+on:
+  push:
+    paths: ["medical_scorer/**", ".github/workflows/medical-scorer.yml"]
+  pull_request:
+    paths: ["medical_scorer/**", ".github/workflows/medical-scorer.yml"]
+permissions:
+  contents: read
+jobs:
+  scorer:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: medical_scorer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover
+      - run: python reference_board.py prepare examples/references.jsonl examples/my-references.jsonl --out /tmp/example-board.json
+      - run: python reference_board.py leaderboard /tmp/example-board.json identity=examples/combined-identity.jsonl demo=examples/combined-predictions.jsonl

@@ -1,0 +1,141 @@
+{
+  "%": [
+    "%",
+    "per cent",
+    "percent"
+  ],
+  "IU": [
+    "international unit",
+    "international units",
+    "iu"
+  ],
+  "IU/kg/dose": [
+    "international unit per kilogram per dose",
+    "international unit/kg/dose",
+    "international units per kilogram per dose",
+    "international units/kg/dose",
+    "iu/kg/dose"
+  ],
+  "L": [
+    "l",
+    "liter",
+    "liters",
+    "litre",
+    "litres"
+  ],
+  "L/min": [
+    "l/min",
+    "liter per minute",
+    "liters per minute",
+    "litre per minute",
+    "litres per minute"
+  ],
+  "bpm": [
+    "beat per minute",
+    "beats per minute",
+    "bpm"
+  ],
+  "g": [
+    "g",
+    "gram",
+    "grams"
+  ],
+  "g/dL": [
+    "g dl",
+    "g/dl",
+    "grams per deciliter",
+    "grams per decilitre"
+  ],
+  "kg": [
+    "kg",
+    "kilogram",
+    "kilograms"
+  ],
+  "mEq/L": [
+    "meq/l",
+    "milliequivalent per liter",
+    "milliequivalent per litre",
+    "milliequivalents per liter",
+    "milliequivalents per litre"
+  ],
+  "mL": [
+    "milliliter",
+    "milliliters",
+    "millilitre",
+    "millilitres",
+    "ml"
+  ],
+  "mL/min": [
+    "milliliter per minute",
+    "milliliters per minute",
+    "millilitre per minute",
+    "millilitres per minute",
+    "ml/min"
+  ],
+  "mcg": [
+    "mcg",
+    "microgram",
+    "micrograms",
+    "ug",
+    "\u00b5g"
+  ],
+  "mcg/L": [
+    "mcg l",
+    "mcg/l",
+    "micrograms per liter",
+    "micrograms per litre",
+    "ug l",
+    "ug/l",
+    "\u00b5g l",
+    "\u00b5g/l"
+  ],
+  "mcg/kg/min": [
+    "mcg/kg/min",
+    "microgram per kilogram per minute",
+    "micrograms per kilogram per minute",
+    "\u00b5g/kg/min"
+  ],
+  "mg": [
+    "mg",
+    "milligram",
+    "milligrams"
+  ],
+  "mg/dL": [
+    "mg dl",
+    "mg/dl",
+    "milligrams per deciliter",
+    "milligrams per decilitre"
+  ],
+  "mg/kg": [
+    "mg/kg",
+    "milligram per kilogram",
+    "milligrams per kilogram"
+  ],
+  "mg/mL": [
+    "mg/ml",
+    "milligram per milliliter",
+    "milligram per millilitre",
+    "milligrams per milliliter",
+    "milligrams per millilitre"
+  ],
+  "mmHg": [
+    "millimeter of mercury",
+    "millimeters of mercury",
+    "millimetre of mercury",
+    "millimetres of mercury",
+    "mmhg"
+  ],
+  "mmol/L": [
+    "millimole per liter",
+    "millimole per litre",
+    "millimoles per liter",
+    "millimoles per litre",
+    "mmol/l"
+  ],
+  "ng/dL": [
+    "nanograms per deciliter",
+    "nanograms per decilitre",
+    "ng dl",
+    "ng/dl"
+  ]
+}

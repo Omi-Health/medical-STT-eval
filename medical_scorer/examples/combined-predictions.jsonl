@@ -1,0 +1,5 @@
+{"id": "visit-1", "prediction": "Any chest pain? Yes.", "dataset": "worked-examples", "status": "ok"}
+{"id": "visit-2", "prediction": "Take metformin 50 mg.", "dataset": "worked-examples", "status": "ok"}
+{"id": "visit-3", "prediction": "Assessment: BP 120/80, HR 72.", "dataset": "worked-examples", "status": "ok"}
+{"id": "visit-4", "prediction": "Metformin 50 Tablet", "dataset": "worked-examples", "status": "ok"}
+{"dataset": "my-clinic", "id": "visit-1", "prediction": "Give insulin 15 units twice daily.", "status": "ok"}

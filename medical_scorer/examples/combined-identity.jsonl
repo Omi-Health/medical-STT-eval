@@ -1,0 +1,5 @@
+{"dataset": "worked-examples", "id": "visit-1", "prediction": "Any chest pain? No.", "status": "ok"}
+{"dataset": "worked-examples", "id": "visit-2", "prediction": "Take metformin five milligrams.", "status": "ok"}
+{"dataset": "worked-examples", "id": "visit-3", "prediction": "Assessment colon blood pressure 120/80 comma heart rate 72.", "status": "ok"}
+{"dataset": "worked-examples", "id": "visit-4", "prediction": "Metformin 50 Tablet", "status": "ok"}
+{"dataset": "my-clinic", "id": "visit-1", "prediction": "Give insulin 5 U 2x daily.", "status": "ok"}
