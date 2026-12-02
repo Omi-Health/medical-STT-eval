@@ -1,0 +1,33 @@
+{
+  "editions": {
+    "five-corpus": {
+      "board_sha256": "3d84b096e15003ddb944055d22edcd6e92616e593f1d1cf1e045717fc373e793",
+      "corpus_row_counts": {
+        "eka-en": 3619,
+        "fareez-osce": 272,
+        "med-term-en": 200,
+        "multimed-en": 4751,
+        "primock57": 57
+      },
+      "identity_clinical_edits": 0,
+      "identity_word_errors": 0,
+      "rows": 8899
+    },
+    "with-med-dictate": {
+      "board_sha256": "cddb70202ab7d2eec721b9a0346e202976aacb6270d6d897975d6f021f57038b",
+      "corpus_row_counts": {
+        "eka-en": 3619,
+        "fareez-osce": 272,
+        "med-dictate-en-formatted": 24,
+        "med-term-en": 200,
+        "multimed-en": 4751,
+        "primock57": 57
+      },
+      "identity_clinical_edits": 0,
+      "identity_word_errors": 0,
+      "rows": 8923
+    }
+  },
+  "profile_sha256": "a990cee93fc4fadc5890b21017b35f5a86bb8707f714f768fc0ba47c2c76f2b4",
+  "schema": "medical-reference-board/1"
+}

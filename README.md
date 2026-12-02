@@ -5,6 +5,10 @@ Evaluation framework for speech-to-text models on medical conversation data.
 **Full write-up & leaderboard:** [omi.health/research/stt-benchmark](https://omi.health/research/stt-benchmark)
 Built by [Omi Health](https://omi.health) · [All research](https://omi.health/research) · [Omi Scribe](https://omi.health/scribe)
 
+## Score your own medical ASR dataset
+
+Build a reference file, inspect the clinical terms and doses it contains, and compare saved transcripts locally. Combine your own English recordings with the public corpora in one leaderboard. The April table below uses its original scoring convention. [Scorer, examples and methodology](medical_scorer/) · [Rebuild the public reference datasets](medical_scorer/sources/)
+
 ## Leaderboard
 
 **Dataset**: PriMock57 (55 files, ~80,500 words) | **Models**: 42 comparable single-stream models | **Updated**: 2026-04-29
