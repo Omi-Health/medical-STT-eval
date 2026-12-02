@@ -1,0 +1,360 @@
+{
+  "records": [
+    {
+      "audio_identifier": "primock/day1_consultation03",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "exclude",
+          "audio_interval_s": [
+            97,
+            106
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 1474,
+          "quote": "cancer",
+          "start": 1468
+        }
+      ],
+      "id": "primock/day1_consultation03",
+      "reference_sha256": "6b427cd4fea026cd2cfc6e8b5459ed1f473ad99b88243abf5324bd371a76f79a",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation05",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            314,
+            325
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 4892,
+          "quote": "Implanon",
+          "replacement": "implant",
+          "start": 4884
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            221.3,
+            225.5
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 3102,
+          "quote": "Implanon",
+          "start": 3094
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            221.3,
+            225.5
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 3122,
+          "quote": "Implanon",
+          "start": 3114
+        }
+      ],
+      "id": "primock/day1_consultation05",
+      "reference_sha256": "c81081f96b17a32175f1b056991795d598f8b967de9fe844d3ed13cc0b41dc27",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation06",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            315.8,
+            317.8
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 4426,
+          "quote": "Bisoprolol",
+          "replacement": "Metoprolol",
+          "start": 4416
+        },
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            321.7,
+            323.2
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 4470,
+          "quote": "Bisoprolol",
+          "replacement": "Metoprolol",
+          "start": 4460
+        }
+      ],
+      "id": "primock/day1_consultation06",
+      "reference_sha256": "9a9ac2f29ac1749cdd2cde6cb53ea8340c04eb73caea9ffcc3e96c22e5a2d130",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation07",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "basis": "owner-listening-2026-11-27",
+          "end": 9412,
+          "quote": "Lisinopril",
+          "start": 9402
+        }
+      ],
+      "id": "primock/day1_consultation07",
+      "reference_sha256": "b73dc16f9441928a85609550e3dfc35bab1accf86a10c299ab748829539371a8",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation10",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            574,
+            588
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 8972,
+          "quote": "Is it through the app",
+          "start": 8951
+        }
+      ],
+      "id": "primock/day1_consultation10",
+      "reference_sha256": "9f0619187af053b271c76ba0159b5dc38b110402d9fbd25e78a334cf53905953",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation11",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            299,
+            307
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 4404,
+          "quote": "hoarse",
+          "start": 4398
+        }
+      ],
+      "id": "primock/day1_consultation11",
+      "reference_sha256": "de90f5eccb45cdb59a6bd498c166c95711d566792ad827544595ba18d04f5e39",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day1_consultation15",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            260.4,
+            266
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 3477,
+          "quote": "Metformin",
+          "start": 3468
+        }
+      ],
+      "id": "primock/day1_consultation15",
+      "reference_sha256": "c4652c193697919a48a0966cf133265c5f8ce0d595b120de07b992990f055c73",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day3_consultation04",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            94,
+            105.1
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 1504,
+          "quote": "Flanel",
+          "replacement": "Clenil",
+          "start": 1498
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            94,
+            105.1
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 1514,
+          "quote": "Bactroban",
+          "start": 1505
+        },
+        {
+          "action": "exclude",
+          "basis": "unresolved; recognizer agreement only",
+          "end": 4865,
+          "quote": "sneeze",
+          "start": 4859
+        },
+        {
+          "action": "exclude",
+          "basis": "unresolved; recognizer agreement only",
+          "end": 5570,
+          "quote": "puffs",
+          "start": 5565
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            280,
+            291
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 3541,
+          "quote": "a fever",
+          "start": 3534
+        }
+      ],
+      "id": "primock/day3_consultation04",
+      "reference_sha256": "4a4060891a98a9ed3f55381b8cb79faa304c64410bc5cecf1fe1dcfffe124b4e",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day3_consultation07",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            257.4,
+            259.8
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 3264,
+          "quote": "cetirizine",
+          "start": 3254
+        }
+      ],
+      "id": "primock/day3_consultation07",
+      "reference_sha256": "faad8509a4ccc0a14d6d879e7c6796b11c6061bc9d2267740b66a6d51f3e5cfd",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day4_consultation02",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            395,
+            403
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 4935,
+          "quote": "hyperthyroidism",
+          "replacement": "hypothyroidism",
+          "start": 4920
+        }
+      ],
+      "id": "primock/day4_consultation02",
+      "reference_sha256": "b6b9026aa0870a1a841ed0b32dda9fff03e5fd9a8a93aa9eb50882f797498cd9",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day5_consultation02",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            204.7,
+            209.8
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 2479,
+          "quote": "Mebeverine",
+          "start": 2469
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            204.7,
+            209.8
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 2491,
+          "quote": "Mebeverine",
+          "start": 2481
+        },
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            204.7,
+            209.8
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 2512,
+          "quote": "Mebeverine",
+          "start": 2502
+        }
+      ],
+      "id": "primock/day5_consultation02",
+      "reference_sha256": "762ed1d3766464d98093286875557478ce3ee56f21b8bd06e080ff638ee8bdbb",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day5_consultation06",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "exclude",
+          "audio_interval_s": [
+            305,
+            314.6
+          ],
+          "basis": "owner-listening-2026-11-30",
+          "end": 3999,
+          "quote": "ibuprofen",
+          "start": 3990
+        }
+      ],
+      "id": "primock/day5_consultation06",
+      "reference_sha256": "491263847c83ced65f37f9908867077a3ab35a68c1bb1a369962e1421253433d",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    },
+    {
+      "audio_identifier": "primock/day5_consultation10",
+      "dataset": "primock57",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            229,
+            240
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 3029,
+          "quote": "cough",
+          "replacement": "",
+          "start": 3024
+        }
+      ],
+      "id": "primock/day5_consultation10",
+      "reference_sha256": "6a3f275908039590385d999fe1599ab3c01a698ebb7650eb2b561b7ace887a52",
+      "source_revision": "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
+    }
+  ],
+  "schema": "medical-listening/1",
+  "selection": "Targeted historical challenges. Comparison systems were visible during case finding. Review coverage is partial.",
+  "version": "2026-12-03.1"
+}

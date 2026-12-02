@@ -1,0 +1,48 @@
+{
+  "records": [
+    {
+      "audio_identifier": "fareez/RES0070",
+      "dataset": "fareez-osce",
+      "edits": [
+        {
+          "action": "keep",
+          "audio_interval_s": [
+            535,
+            548
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 4774,
+          "quote": "Yeah that sounds right",
+          "start": 4752
+        }
+      ],
+      "id": "fareez/RES0070",
+      "reference_sha256": "007ac49a93674486d466cff68b7ef671c7d40c6df3771124e763fd37f62c3eb4",
+      "source_revision": "10.6084/m9.figshare.16550013.v1"
+    },
+    {
+      "audio_identifier": "fareez/RES0186",
+      "dataset": "fareez-osce",
+      "edits": [
+        {
+          "action": "replace",
+          "audio_interval_s": [
+            55,
+            66
+          ],
+          "basis": "owner-listening-2026-11-27",
+          "end": 745,
+          "quote": "within the last day within the last day. Within the last day",
+          "replacement": "within the last day. Within the last day",
+          "start": 685
+        }
+      ],
+      "id": "fareez/RES0186",
+      "reference_sha256": "84d2978cdcbc71b94eb7270841405a0f1c17e1d388b028ce7574a928895223b1",
+      "source_revision": "10.6084/m9.figshare.16550013.v1"
+    }
+  ],
+  "schema": "medical-listening/1",
+  "selection": "Targeted historical challenges. Comparison systems were visible during case finding. Review coverage is partial.",
+  "version": "2026-12-03.1"
+}
