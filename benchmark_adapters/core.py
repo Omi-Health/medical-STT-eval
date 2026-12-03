@@ -180,10 +180,25 @@ class Archive:
         return json.loads(gzip.decompress(self.get(label + ".body.gz")))
 
 
+def bind_file_transport(config, wire):
+    """Include changes to multipart metadata in the identity of a paid request."""
+    if config["vendor"] == "openai" and config["mode"] == "batch":
+        from .providers.openai import audio_format
+
+        suffix, mime = audio_format(wire)
+        if suffix != "wav":
+            return {
+                **config,
+                "upload": {"filename": "audio." + suffix, "content_type": mime},
+            }
+    return config
+
+
 def capture(name, config, wire, store, epoch, env):
     """Epoch pins the comparison window when a provider exposes only a mutable alias."""
     from . import stream
 
+    config = bind_file_transport(config, wire)
     module = provider(name)
     claim = {"wire_sha256": digest(wire), "recipe": config, "model_edition": epoch}
     directory = Path(store) / digest(canonical(claim))
