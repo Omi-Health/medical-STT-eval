@@ -24,6 +24,7 @@ def protocol(config):
         "elevenlabs": "agent_auto",
         "google": "grpc_eof",
         "microsoft": "commit",
+        "omi": "stop_then_canonical_record",
         "openai": "commit",
         "soniox": "empty_message",
         "speechmatics": "end_of_stream",
@@ -192,6 +193,16 @@ def socket_config(module, cfg, env):
         else:
             headers = {"Authorization": env["ASSEMBLYAI_API_KEY"]}
             ready, end = "Begin", {"type": "Terminate"}
+    elif vendor == "omi":
+        from uuid import uuid4
+
+        start = {
+            **params,
+            "type": "start",
+            "api_key": env["OMI_API_KEY"],
+            "session_id": uuid4().hex,
+        }
+        ready, end = "ready", {"type": "stop"}
     elif vendor == "speechmatics":
         headers = {"Authorization": "Bearer " + env["SPEECHMATICS_API_KEY"]}
         start, ready = params, "RecognitionStarted"
@@ -251,9 +262,10 @@ def terminal(vendor, event):
             "deepgram": "Metadata",
             "assemblyai": "Termination",
             "speechmatics": "EndOfTranscript",
+            "omi": "canonical_record",
         }.get(vendor)
         == kind
-        if vendor in {"deepgram", "assemblyai", "speechmatics"}
+        if vendor in {"deepgram", "assemblyai", "speechmatics", "omi"}
         else vendor == "soniox" and event.get("finished") is True
     )
 
@@ -311,6 +323,11 @@ async def websocket(module, cfg, wire, journal, env):
                     event = journal.from_wire(await ws.recv())
                     validate_event(event)
                     if event_kind(event) == ready:
+                        if (
+                            vendor == "omi"
+                            and event.get("model", {}).get("served") != cfg["model"]
+                        ):
+                            raise ValueError("unexpected Omi served model")
                         if vendor == "elevenlabs":
                             conversation = event[
                                 "conversation_initiation_metadata_event"
@@ -452,6 +469,10 @@ def extract(module, cfg, archive):
     if not (archive.root / "stream-complete.json").exists():
         raise ValueError("cannot score an unfinished stream")
     vendor = cfg["vendor"]
+    if vendor == "omi":
+        texts, identity = module.streaming_outputs(cfg, events(archive))
+        archive.put("stream-outputs.json", canonical(texts))
+        return texts["confirmed_turns"], identity
     if vendor == "google":
         return module.stream_extract(cfg, events(archive))
     parts, pending, committed, sessions, ids = {}, set(), [], [], []

@@ -79,3 +79,49 @@ def run(cfg, wire, arc, env):
 def extract(cfg, arc):
     data = arc.body("result")
     return text_field(data), model_identity(data, cfg["model"])
+
+
+def streaming_outputs(cfg, events):
+    """Keep what the application heard during calls separate from the closing record."""
+    from ..core import event_text
+    from ..stream import validate_event
+
+    turns = {}
+    model = None
+    closing = None
+    for row in events:
+        if row.get("transport") != "received":
+            continue
+        event = row["data"]
+        validate_event(event)
+        kind = event.get("type")
+        if kind == "ready":
+            model = event["model"]["served"]
+            if model != cfg["model"]:
+                raise ValueError("unexpected Omi served model")
+        elif kind == "turn_final":
+            turn_id = event["turn_id"]
+            text = event_text(event["text"])
+            if not turn_id or (turn_id in turns and turns[turn_id] != text):
+                raise ValueError("invalid or conflicting Omi turn final")
+            turns[turn_id] = text
+        elif kind == "canonical_record":
+            if closing is not None:
+                raise ValueError("duplicate Omi closing record")
+            closing = event
+    if model != cfg["model"] or closing is None:
+        raise ValueError("missing Omi ready or closing record")
+    record = closing["record"]
+    canonical_text = event_text(closing["final_transcript"])
+    if record["status"] not in {"complete", "empty"}:
+        raise ValueError("incomplete Omi closing record")
+    return {
+        "confirmed_turns": " ".join(t for t in turns.values() if t).strip(),
+        "closing_record": canonical_text,
+    }, {
+        **model_identity({"model": model}, cfg["model"]),
+        "closing_record_source": record.get("source"),
+        "closing_record_status": record["status"],
+        "closing_review_required": bool(record.get("review_required")),
+        "turn_count": len(turns),
+    }

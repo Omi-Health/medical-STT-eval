@@ -10,7 +10,14 @@ import wave
 from unittest.mock import patch
 
 from benchmark_adapters import core, stream
-from benchmark_adapters.providers import deepgram, elevenlabs, google, openai, soniox
+from benchmark_adapters.providers import (
+    deepgram,
+    elevenlabs,
+    google,
+    omi,
+    openai,
+    soniox,
+)
 
 
 def wav():
@@ -102,6 +109,47 @@ class TestTransport(unittest.TestCase):
             hashlib.sha256(audio).hexdigest(),
         )
         self.assertEqual(stream.extract(deepgram, cfg, self.arc)[0], "five")
+
+    def test_omi_live_and_after_stop_outputs_are_distinct(self):
+        cfg = core.recipe("omi", "live", None, {})
+        self.complete(
+            [
+                {"type": "ready", "model": {"served": "omi-medical-1"}},
+                {"type": "partial", "text": "extra draft"},
+                {"type": "turn_final", "turn_id": "a", "text": "five"},
+                {"type": "turn_final", "turn_id": "a", "text": "five"},
+                {
+                    "type": "canonical_record",
+                    "final_transcript": "fifty",
+                    "record": {"status": "complete", "source": "batch_record"},
+                },
+            ]
+        )
+        live, meta = stream.extract(omi, cfg, self.arc)
+        self.assertEqual(live, "five")
+        self.assertEqual(meta["closing_record_source"], "batch_record")
+        self.assertEqual(
+            json.loads(self.arc.get("stream-outputs.json"))["closing_record"], "fifty"
+        )
+
+    def test_omi_missing_model_record_or_changed_immutable_turn_is_an_error(self):
+        cfg = omi.settings("live", {})
+        ready = {"type": "ready", "model": {"served": cfg["model"]}}
+        record = {
+            "type": "canonical_record",
+            "final_transcript": "",
+            "record": {"status": "empty"},
+        }
+        turn = {"type": "turn_final", "turn_id": "a", "text": "one"}
+        for items in (
+            [record],
+            [ready],
+            [ready, turn, {**turn, "text": "two"}, record],
+        ):
+            with self.subTest(items=items), self.assertRaises(ValueError):
+                omi.streaming_outputs(
+                    cfg, ({"transport": "received", "data": x} for x in items)
+                )
 
     def test_early_socket_close_preserves_event_and_stops_repurchase(self):
         cfg = deepgram.settings("live", {})

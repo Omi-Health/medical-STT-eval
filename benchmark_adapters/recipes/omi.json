@@ -2,7 +2,8 @@
   "vendor": "omi",
   "sources": [
     "https://docs.omi.health/transcription",
-    "https://docs.omi.health/async"
+    "https://docs.omi.health/async",
+    "https://docs.omi.health/realtime"
   ],
   "modes": {
     "batch": {
@@ -12,14 +13,18 @@
         "note": "Ordinary regional Medical batch request with the project dictionary disabled."
       },
       "literal": {
-        "status": "unsupported",
-        "override": {},
-        "note": "This exact public production switch has not been qualified. Reuse the standard saved capture and report its condition."
+        "status": "native",
+        "override": {
+          "dictation": "literal"
+        },
+        "note": "Public Medical batch supports this condition on the same regional endpoint."
       },
       "formatted": {
-        "status": "unsupported",
-        "override": {},
-        "note": "This exact public production switch has not been qualified. Reuse the standard saved capture and report its condition."
+        "status": "native",
+        "override": {
+          "dictation": "formatted"
+        },
+        "note": "Public Medical batch supports this condition on the same regional endpoint."
       },
       "natural": {
         "status": "baseline",
@@ -29,24 +34,24 @@
     },
     "live": {
       "standard": {
-        "status": "unsupported",
+        "status": "baseline",
         "override": {},
-        "note": "The shared Omi adapter currently supports batch only."
+        "note": "Score the immutable turn finals. Preserve the separate closing record from the same connection."
       },
       "literal": {
         "status": "unsupported",
         "override": {},
-        "note": "The shared Omi adapter currently supports batch only."
+        "note": "Explicit dictation profiles apply to the batch API."
       },
       "formatted": {
         "status": "unsupported",
         "override": {},
-        "note": "The shared Omi adapter currently supports batch only."
+        "note": "Explicit dictation profiles apply to the batch API."
       },
       "natural": {
-        "status": "unsupported",
+        "status": "baseline",
         "override": {},
-        "note": "The shared Omi adapter currently supports batch only."
+        "note": "Score the immutable turn finals. Preserve the separate closing record from the same connection."
       }
     }
   },
@@ -61,6 +66,24 @@
         "language": "en",
         "dictionary": "false",
         "response_format": "verbose_json"
+      }
+    },
+    "live": {
+      "vendor": "omi",
+      "mode": "live",
+      "endpoint": "wss://{omi_host}/v1/stream",
+      "model": "omi-medical-1",
+      "parameters": {
+        "model": "omi-medical-1",
+        "language": "en",
+        "streaming_mode": "realtime",
+        "event_schema": "omi-agent-v1",
+        "audio_format": "pcm_s16le",
+        "channels": 1,
+        "sample_rate_hz": 16000,
+        "diarization": {
+          "enabled": false
+        }
       }
     }
   }

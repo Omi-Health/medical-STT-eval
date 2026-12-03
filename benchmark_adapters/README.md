@@ -2,6 +2,8 @@
 
 The default is the provider's standard English request for the chosen model. Use the same code for a public dataset or your own local files. The capture sends audio to the provider you choose. Reference texts stay on your machine. Provider credentials come from environment variables; keep the receipt directory private because the returned bodies contain transcripts and may contain provider file URLs.
 
+For Omi Medical realtime, set `OMI_API_KEY` and use `--vendor omi --mode live`. The adapter sends 20 ms microphone-paced PCM packets to the regional WebSocket and checks the served model at connection time. The prediction contains the immutable turn finals a client received during the call. Each receipt also contains `stream-outputs.json` with those turns and the closing transcript. Score these fields separately. The closing transcript may use a second read after stop. The receipt records the source reported by the server. For file transcription, Omi supports literal and formatted dictation through its batch recipe.
+
 From the repository root, install the scorer and adapters:
 
 ```sh
