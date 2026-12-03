@@ -1,15 +1,19 @@
-# Medical STT Benchmark
+# Medical ASR benchmark
 
-Evaluation framework for speech-to-text models on medical conversation data.
+Compare medical transcription systems on the same audio and inspect word errors, named-drug edits and missed doses. The five-corpus English edition covers 8,899 recordings. The extended edition adds 24 English Med-Dictate notes. Bring your own English dataset with the same JSONL format and run the scorer locally.
 
-**Full write-up & leaderboard:** [omi.health/research/stt-benchmark](https://omi.health/research/stt-benchmark)
-Built by [Omi Health](https://omi.health) · [All research](https://omi.health/research) · [Omi Scribe](https://omi.health/scribe)
+## Start here
 
-## Score your own medical ASR dataset
+1. [Score the two-dataset example](medical_scorer/README.md#try-a-two-dataset-leaderboard). It includes a dose error you can inspect word by word.
+2. [Fetch recordings and build a reference board](medical_scorer/sources/). The manifest identifies each original source and the SHA-256 of the exact WAV used for a vendor file request. Conversation, read speech and command dictation have separate labels. Corti provides spoken and formatted references for the same recording.
+3. [Choose a vendor recipe](benchmark_adapters/) or import predictions. Use [coverage_report.py](medical_scorer/coverage_report.py) for a compact table with coverage, WER, drug edits and missed doses. A missing capture stays visible.
+4. [Freeze a new dataset or reviewed edition](METHODOLOGY.md). [Contribute a dataset, adapter or model](CONTRIBUTING.md).
 
-Build a reference file, inspect the clinical terms and doses it contains, and compare saved transcripts locally. Combine your own English recordings with the public corpora in one leaderboard. The April table below uses its original scoring convention. [Scorer, examples and methodology](medical_scorer/) · [Rebuild the public reference datasets](medical_scorer/sources/)
+<a id="leaderboard"></a>
 
-## Leaderboard
+## Historical PriMock results
+
+The April leaderboard below compares 42 models on its original 55 recordings and scoring convention. Its scripts and files remain available to reproduce those results. The multi-corpus edition above has a separate scorer and reference fingerprint. [April write-up](https://omi.health/research/stt-benchmark)
 
 **Dataset**: PriMock57 (55 files, ~80,500 words) | **Models**: 42 comparable single-stream models | **Updated**: 2026-04-29
 
