@@ -4,7 +4,6 @@ import argparse
 import hashlib
 import json
 import re
-import subprocess
 from pathlib import Path
 
 PRI = "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
@@ -24,29 +23,24 @@ HUB = {
 
 
 def primock(repo):
-    def git(*args):
-        return subprocess.check_output(["git", "-C", str(repo), *args]).decode()
-
-    files = git(
-        "ls-tree", "-r", "--name-only", PRI, "data/cleaned_transcripts"
-    ).splitlines()
-    audio = set(git("ls-tree", "-r", "--name-only", PRI, "data/raw_audio").splitlines())
-    for file in files:
-        if not file.endswith("_pure_text.txt"):
+    from audio import catalog
+    import urllib.request
+    for item in catalog().values():
+        if item["dataset"] != "primock57":
             continue
-        session = Path(file).name.removesuffix("_pure_text.txt")
-        path = f"data/raw_audio/{session}_conversation.wav"
-        if path not in audio:
-            raise ValueError(f"Missing mixed recording for {session}")
-        yield dict(
-            id="primock/" + session,
-            dataset="primock57",
-            session=session,
-            reference=git("show", f"{PRI}:{file}").strip(),
-            source_revision=PRI,
-            audio_path=path,
-            historical_55=session not in {"day1_consultation07", "day3_consultation03"},
-        )
+        session = item["id"].split("/")[1]
+        file = f"data/cleaned_transcripts/{session}_pure_text.txt"
+        if not (repo / file).exists():
+            # ZIP and shallow clones need no old Git objects.
+            url = f"https://raw.githubusercontent.com/Omi-Health/medical-STT-eval/{PRI}/{file}"
+            with urllib.request.urlopen(url, timeout=60) as response:
+                text = response.read().decode().strip()
+        else:
+            text = (repo / file).read_text().strip()
+        if hashlib.sha256(text.encode()).hexdigest() != item["reference_sha256"]:
+            raise ValueError(f"reference differs from the pinned PriMock edition for {session}")
+        yield dict(id=item["id"], dataset="primock57", session=session, reference=text,
+                   source_revision=PRI, audio_path=item["path"], historical_55=item["historical_55"])
 
 
 def fareez(root):
@@ -95,6 +89,7 @@ def hub_rows(name):
             "transcription",
             "formatting_terms",
             "medical_terms_formatted",
+            "medical_terms",
         ]
         if name == "med-term"
         else [
@@ -126,6 +121,7 @@ def hub_rows(name):
                     reference=row["transcription_formatted"],
                     speaker=row["speaker_id"],
                     reference_spoken=row["transcription"],
+                    target_terms_spoken=row["medical_terms"],
                     formatting_terms=row["formatting_terms"],
                     target_terms=row["medical_terms_formatted"],
                 )
@@ -146,7 +142,14 @@ def manifest(args):
     if args.dataset == "primock":
         rows = list(primock(args.root))
     elif args.dataset == "fareez":
-        rows = list(fareez(args.root))
+        if args.root:
+            rows = list(fareez(args.root))
+        else:
+            import zipfile
+            import fsspec
+            from audio import FAREEZ_FILE
+            with fsspec.open(FAREEZ_FILE, "rb", block_size=262144) as fh, zipfile.ZipFile(fh) as archive:
+                rows = list(fareez(zipfile.Path(archive, "Data/")))
     else:
         rows = list(hub_rows(args.dataset))
     expected = {"primock": 57, "fareez": 272, "med-term": 200, "eka": 3619}[
@@ -173,7 +176,7 @@ if __name__ == "__main__":
         help="public Git checkout for PriMock or extracted original Fareez Data directory",
     )
     args = parser.parse_args()
-    if args.dataset in ("primock", "fareez") and args.root is None:
-        parser.error("this source requires --root")
+    if args.dataset == "primock" and args.root is None:
+        args.root = Path(__file__).resolve().parents[2]
     for record in manifest(args):
         print(json.dumps(record, ensure_ascii=False, sort_keys=True))

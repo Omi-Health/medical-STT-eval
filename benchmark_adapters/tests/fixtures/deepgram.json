@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "model_info": {
+      "redacted-0": {
+        "name": "entity-detector",
+        "version": "2026-10-16.69379"
+      },
+      "redacted-1": {
+        "name": "medical-nova-3",
+        "version": "2026-09-30.28661",
+        "arch": "nova-3"
+      }
+    }
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Example text."
+          }
+        ]
+      }
+    ]
+  }
+}

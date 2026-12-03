@@ -1,0 +1,80 @@
+{
+  "vendor": "elevenlabs",
+  "sources": [
+    "https://elevenlabs.io/docs/overview/models",
+    "https://elevenlabs.io/docs/overview/capabilities/speech-to-text",
+    "https://elevenlabs.io/docs/eleven-api/guides/how-to/speech-to-text/batch/transcript-editing"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use regular Scribe v3. Scribe v3 Live Medical is a separate ElevenAgents-only model."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Score the original text. no_verbatim changes fillers and disfluencies, with no dedicated command-preservation option documented."
+      },
+      "formatted": {
+        "status": "prompted",
+        "override": {
+          "transcript_edit": "Convert only explicitly spoken punctuation and layout commands into punctuation and line breaks. Preserve every other word, medication name, quantity, unit, and negation."
+        },
+        "note": "Scribe v3 experimental post-transcription editing, billed separately and unavailable in data-residency environments. Score edited_transcript.text only when edited_transcript.kind is transcript. Preserve the original text separately."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Score committed user transcripts from the ElevenAgents-only Scribe v3 Live Medical model."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Reuse the committed user transcript. Agent system prompts guide the responding agent."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "No ASR command-rendering or transcript-edit parameter documented for ElevenAgents Scribe v3 Live Medical."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "elevenlabs",
+      "mode": "batch",
+      "model": "scribe_v3",
+      "endpoint": "https://api.elevenlabs.io/v1/speech-to-text",
+      "parameters": {
+        "model_id": "scribe_v3",
+        "language_code": "en",
+        "diarize": "false",
+        "tag_audio_events": "false",
+        "timestamps_granularity": "none"
+      }
+    },
+    "live": {
+      "vendor": "elevenlabs",
+      "mode": "live",
+      "model": "scribe_v3_live_medical",
+      "endpoint": "https://api.elevenlabs.io/v1/convai/conversation/get-signed-url",
+      "parameters": {
+        "agent_id": "{agent_id}"
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "vendor": "mistral",
+  "sources": [
+    "https://docs.mistral.ai/models/voxtral-small-transcribe-3-0",
+    "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files",
+    "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary",
+    "https://docs.mistral.ai/studio/audio"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "context_bias": [
+            "A clinician is dictating a medical note."
+          ]
+        },
+        "note": "Send each context_bias entry as a separate multipart form field. The recording-level description contains no vocabulary or reference content."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the original Small 3 file transcript. The API documents context biasing for recognition and spelling."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Mistral explicitly excludes formatting instructions from context_bias. No command renderer is documented on this file model."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Voxtral Small Transcribe 3 is a file model. Mistral offers realtime through a separate Mini model."
+      },
+      "natural": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Voxtral Small Transcribe 3 is a file model. Mistral offers realtime through a separate Mini model."
+      },
+      "literal": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Voxtral Small Transcribe 3 is a file model. Mistral offers realtime through a separate Mini model."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Voxtral Small Transcribe 3 is a file model. Mistral offers realtime through a separate Mini model."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "mistral",
+      "mode": "batch",
+      "model": "voxtral-small-transcribe-3-0",
+      "endpoint": "https://api.mistral.ai/v1/audio/transcriptions",
+      "parameters": {
+        "model": "voxtral-small-transcribe-3-0",
+        "language": "en"
+      }
+    }
+  }
+}

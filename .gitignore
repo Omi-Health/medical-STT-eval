@@ -96,3 +96,10 @@ private_analysis/
 *.bak
 *.orig
 .claude/
+
+# Local evaluation inputs, outputs and raw provider responses from the quickstart
+/local-receipts/
+/audio/
+/files.jsonl
+/standard.jsonl
+/dictation.jsonl

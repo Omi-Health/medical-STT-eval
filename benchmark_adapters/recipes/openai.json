@@ -1,0 +1,129 @@
+{
+  "vendor": "openai",
+  "sources": [
+    "https://developers.openai.com/api/docs/models/gpt-transcribe",
+    "https://developers.openai.com/api/docs/guides/speech-to-text",
+    "https://developers.openai.com/api/docs/guides/realtime-transcription"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "English GPT-Transcribe without additional context."
+      },
+      "literal": {
+        "status": "prompted",
+        "override": {
+          "prompt": "English clinical dictation transcribed word for word, including spoken punctuation and layout commands as words. Preserve medication names, quantities, units, and negations."
+        },
+        "note": "Context-only experiment. The provider does not promise literal output."
+      },
+      "formatted": {
+        "status": "prompted",
+        "override": {
+          "prompt": "English clinical dictation with explicitly spoken punctuation and paragraph commands rendered as punctuation and paragraph breaks. Preserve other words, medication names, quantities, units, and negations."
+        },
+        "note": "Context-only experiment. The provider does not guarantee command conversion."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "prompt": "English clinical dictation. A single clinician is dictating a medical note."
+        },
+        "note": "Experimental recording-level context. No answer words or formatting commands are supplied."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "English GPT-Transcribe without additional context. The realtime route transcribes committed turns."
+      },
+      "literal": {
+        "status": "prompted",
+        "override": {
+          "session": {
+            "audio": {
+              "input": {
+                "transcription": {
+                  "prompt": "English clinical dictation transcribed word for word, including spoken punctuation and layout commands as words. Preserve medication names, quantities, units, and negations."
+                }
+              }
+            }
+          }
+        },
+        "note": "Context-only experiment. The provider does not promise literal output."
+      },
+      "formatted": {
+        "status": "prompted",
+        "override": {
+          "session": {
+            "audio": {
+              "input": {
+                "transcription": {
+                  "prompt": "English clinical dictation with explicitly spoken punctuation and paragraph commands rendered as punctuation and paragraph breaks. Preserve other words, medication names, quantities, units, and negations."
+                }
+              }
+            }
+          }
+        },
+        "note": "Context-only experiment. The provider does not guarantee command conversion."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "session": {
+            "audio": {
+              "input": {
+                "transcription": {
+                  "prompt": "English clinical dictation. A single clinician is dictating a medical note."
+                }
+              }
+            }
+          }
+        },
+        "note": "Experimental recording-level context. No answer words or formatting commands are supplied."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "openai",
+      "mode": "batch",
+      "model": "gpt-transcribe",
+      "endpoint": "https://api.openai.com/v1/audio/transcriptions",
+      "parameters": {
+        "model": "gpt-transcribe",
+        "languages[]": "en",
+        "response_format": "json"
+      }
+    },
+    "live": {
+      "vendor": "openai",
+      "mode": "live",
+      "model": "gpt-transcribe",
+      "endpoint": "wss://api.openai.com/v1/realtime?intent=transcription",
+      "parameters": {
+        "session": {
+          "type": "transcription",
+          "audio": {
+            "input": {
+              "format": {
+                "type": "audio/pcm",
+                "rate": 24000
+              },
+              "transcription": {
+                "model": "gpt-transcribe",
+                "languages": [
+                  "en"
+                ]
+              },
+              "turn_detection": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

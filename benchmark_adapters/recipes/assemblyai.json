@@ -1,0 +1,90 @@
+{
+  "vendor": "assemblyai",
+  "sources": [
+    "https://www.assemblyai.com/blog/build-clinical-dictation-assemblyai",
+    "https://www.assemblyai.com/blog/speech-to-text-prompting-assemblyai-universal-3-pro",
+    "https://www.assemblyai.com/blog/verbatim-transcription-api",
+    "https://www.assemblyai.com/docs/speech-understanding/custom-formatting",
+    "https://www.assemblyai.com/blog/prompt-engineering-universal-3-pro-practical-guide",
+    "https://www.assemblyai.com/docs/streaming/prompting-and-keyterms",
+    "https://www.assemblyai.com/blog/multilingual-speech-to-text-api"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "prompt": "A clinician is dictating a medical note."
+        },
+        "note": "Supply the known dictation scenario as context. Preserve medical-v1 and the standard formatting settings."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Keep the original 3.7 Medical output. format_text controls number and date representation. Its scope does not include spoken layout commands."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The separate Dictation API supports rewritten output and cannot accept the medical-v1 domain. It needs its own product row."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "prompt": "A clinician is dictating a medical note."
+        },
+        "note": "Pass the neutral scenario in the prompt query parameter at session creation. Keep the realtime medical domain and language codes."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Keep the original 3.7 Medical output. format_text controls number and date representation. Its scope does not include spoken layout commands."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The separate Dictation API supports rewritten output and cannot accept the medical-v1 domain. It needs its own product row."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "assemblyai",
+      "mode": "batch",
+      "model": "assemblyai-stt-3-7",
+      "endpoint": "https://api.assemblyai.com/v2/transcript",
+      "parameters": {
+        "speech_models": [
+          "assemblyai-stt-3-7"
+        ],
+        "domain": "medical-v1",
+        "language_code": "en",
+        "speaker_labels": false
+      }
+    },
+    "live": {
+      "vendor": "assemblyai",
+      "mode": "live",
+      "model": "assemblyai-stt-3-7-realtime",
+      "endpoint": "wss://streaming.assemblyai.com/v3/ws",
+      "parameters": {
+        "sample_rate": 16000,
+        "speech_model": "assemblyai-stt-3-7-realtime",
+        "language_codes": "[\"en\"]",
+        "domain": "medical-v1"
+      }
+    }
+  }
+}

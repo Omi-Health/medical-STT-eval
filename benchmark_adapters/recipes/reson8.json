@@ -1,0 +1,66 @@
+{
+  "vendor": "reson8",
+  "sources": [
+    "https://docs.reson8.dev/speech-to-text/models/",
+    "https://docs.reson8.dev/api/speech-to-text/prerecorded/",
+    "https://docs.reson8.dev/api/speech-to-text/realtime/"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Rumble-2 transcribes English, with digits and natural filler handling by default."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Reuse the standard result. The verbatim filler option retains disfluencies and does not control dictated commands."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "No general command-rendering option is documented. Number formatting handles numeric words and digits only."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Rumble-2 streaming is a separate transport. Its adapter is not qualified in this edition."
+      },
+      "literal": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Rumble-2 streaming is a separate transport. Its adapter is not qualified in this edition."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Rumble-2 streaming is a separate transport. Its adapter is not qualified in this edition."
+      },
+      "natural": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Rumble-2 streaming is a separate transport. Its adapter is not qualified in this edition."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "reson8",
+      "mode": "batch",
+      "model": "rumble-2",
+      "endpoint": "https://api.reson8.dev/v1/speech-to-text/prerecorded",
+      "parameters": {
+        "language": "en",
+        "model": "rumble-2"
+      }
+    }
+  }
+}

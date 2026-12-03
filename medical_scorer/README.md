@@ -58,3 +58,5 @@ The prepared board contains the full transcript, reference facts and any supplie
 Profile `omi-medical-asr-en-reference-v1` extends RC2. It adds manifest preparation, auditable drug-bound decisions, contextual U and frequency shorthand, and a boundary between two named drugs when attaching a dose. Its scores carry a new fingerprint. Run every system under the same version. [Vocabulary sources and licences](PROVENANCE.md)
 
 Use the supplementary listening edition to replay exact reference corrections, exclude uncertain identities and build a blind queue from all participants. [Listening decisions and commands](listening/README.md)
+
+To show a partially complete system, run `python coverage_report.py board.json recognizer=predictions.jsonl`. The table shows coverage, missing and failed recordings, WER, named-drug errors and missed doses. Only complete results rank. [Reference scenarios and optional span proposals](../METHODOLOGY.md)

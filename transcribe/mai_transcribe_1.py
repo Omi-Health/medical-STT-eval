@@ -22,7 +22,6 @@ from base_transcriber import BaseTranscriber, TranscriptionResult
 class MAITranscribe1(BaseTranscriber):
     """Microsoft MAI-Transcribe-1 (Azure Speech enhancedMode) transcriber."""
 
-    DEFAULT_ENDPOINT = "https://farhang-9102-resource.cognitiveservices.azure.com/"
     API_VERSION = "2025-10-15"
     EXCLUDED_FILES = ['day1_consultation07', 'day3_consultation03']
 
@@ -36,7 +35,10 @@ class MAITranscribe1(BaseTranscriber):
         self.api_key = api_key or os.getenv('AZURE_FOUNDRY_API_KEY')
         if not self.api_key:
             raise ValueError("Azure API key required. Set AZURE_FOUNDRY_API_KEY.")
-        self.endpoint = (endpoint or os.getenv('AZURE_SPEECH_ENDPOINT') or self.DEFAULT_ENDPOINT).rstrip('/')
+        address = endpoint or os.getenv('AZURE_SPEECH_ENDPOINT')
+        if not address:
+            raise ValueError('Set AZURE_SPEECH_ENDPOINT to your Azure Speech resource endpoint.')
+        self.endpoint = address.rstrip('/')
         self.max_workers = max_workers
 
     def transcribe_file(self, audio_file: str) -> TranscriptionResult:
