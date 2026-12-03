@@ -3,6 +3,8 @@ import argparse
 import json
 from pathlib import Path
 import tempfile
+from collections import Counter, defaultdict
+import targets
 
 import reference_board as rb
 
@@ -20,6 +22,15 @@ def score_coverage(board, path):
             successful[key] = row
         elif row.get("status") not in ("failed", "error", "timeout"):
             raise ValueError(f"unknown capture status for {key}")
+    annotated=defaultdict(Counter)
+    for key,pred in successful.items():
+        ref=reference[key]
+        if ref.get("targets"):
+            _,spans=targets.score(ref["reference"],pred["prediction"],ref["targets"])
+            for span in spans:
+                bucket=annotated[span["category"]]
+                bucket["reference"]+=1
+                bucket["edited"]+=int(not span["verbatim_retained"])
     by_dataset = {}
     for dataset in sorted({k[0] for k in reference}):
         refs = {k for k in reference if k[0] == dataset}
@@ -28,7 +39,7 @@ def score_coverage(board, path):
     totals = {field:sum(counts[field] for counts in by_dataset.values())
               for field in ("scored", "expected", "missing", "failed")}
     result = {"board_sha256":board["board_sha256"], "profile_sha256":board["profile_sha256"],
-              "coverage":totals, "coverage_by_dataset":by_dataset, "rank_eligible":len(successful)==len(reference)}
+              "coverage":totals, "coverage_by_dataset":by_dataset, "annotated_spans_by_category":dict(annotated), "rank_eligible":len(successful)==len(reference)}
     if successful:
         subset = {k:v for k,v in board.items() if k not in ("rows","board_sha256")}
         subset["rows"] = [reference[key] for key in sorted(successful)]

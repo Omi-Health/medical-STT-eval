@@ -36,6 +36,17 @@ class WorkflowTests(unittest.TestCase):
         with self.assertRaises(ValueError): task_for({"dataset":"new","id":"a"})
         with self.assertRaises(ValueError): reference_view({**row,"reference_spoken":None},"spoken")
 
+    def test_accepted_out_of_vocabulary_drug_has_a_visible_denominator(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            ref={"id":"example","dataset":"new","language":"en","reference":"Tirzepatide daily.",
+                 "targets":[{"start":0,"end":11,"category":"drug","text":"Tirzepatide"}]}
+            (root/"refs").write_text(json.dumps(ref)+"\n")
+            pred={"id":"example","dataset":"new","status":"ok","prediction":"Tears appetite daily."}
+            (root/"pred").write_text(json.dumps(pred)+"\n")
+            score=score_coverage(prepare([root/"refs"]),root/"pred")
+            self.assertEqual(score["annotated_spans_by_category"]["drug"], {"reference":1,"edited":1})
+
     def test_partial_and_failed_dont_rank(self):
         examples = Path(__file__).with_name("examples")
         board = prepare([examples / "references.jsonl", examples / "my-references.jsonl"])

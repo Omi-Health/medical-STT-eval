@@ -32,3 +32,5 @@ python propose_spans.py check refs.jsonl receipts > candidates.jsonl
 ```
 
 The checker anchors quotes to unique positions on the frozen reference, rejects partial numeric tokens, and retains ambiguous, unsupported and malformed results for inspection. A model can miss facts. Independently review accepted targets, add a human `origin`, keep a decision log and prepare a new board with `--annotations`. The leaderboard reads the accepted annotations offline. Each local receipt contains the raw model response, requested model, endpoint and prompt fingerprint. Keep each run in its own directory. [Annotation format and review process](medical_scorer/README.md)
+
+The coverage JSON reports each reviewed category under `annotated_spans_by_category`. A reference-anchored medication outside the fixed vocabulary counts there. Its denominator is the number of accepted occurrences in scored recordings. Report this measure separately from the versioned vocabulary-based drug error rate.

@@ -1,0 +1,101 @@
+{
+  "vendor": "microsoft",
+  "sources": [
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe",
+    "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming-realtime"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the requested verbatim MAI-Transcribe-2 output for dictated speech."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "The existing transcribeStyle=verbatim retains fillers and false starts. The guide does not guarantee literal spoken punctuation."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The clean style removes fillers. Microsoft does not document a spoken layout command feature for MAI-Transcribe-2."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Retain the streaming model and language on the transcription session."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "The streaming transcription options document model and language. Reuse the existing transcript."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The streaming API does not document a spoken layout command option or a transcribeStyle option."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "microsoft",
+      "mode": "batch",
+      "model": "MAI-Transcribe-2",
+      "endpoint": "https://{azure_file_host}/speechtotext/transcriptions:transcribe?api-version=2025-10-15",
+      "parameters": {
+        "locales": [
+          "en"
+        ],
+        "enhancedMode": {
+          "enabled": true,
+          "model": "MAI-Transcribe-2",
+          "modelOptions": {
+            "transcribeStyle": "verbatim",
+            "timestamps": "none"
+          }
+        },
+        "diarization": {
+          "enabled": false
+        }
+      }
+    },
+    "live": {
+      "vendor": "microsoft",
+      "mode": "live",
+      "model": "MAI-Transcribe-2-Streaming",
+      "endpoint": "wss://{azure_live_host}/mai/v1/realtime?intent=transcription",
+      "parameters": {
+        "session": {
+          "type": "transcription",
+          "audio": {
+            "input": {
+              "format": {
+                "type": "audio/pcm",
+                "rate": 16000
+              },
+              "transcription": {
+                "model": "MAI-Transcribe-2-Streaming",
+                "language": "en"
+              },
+              "turn_detection": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

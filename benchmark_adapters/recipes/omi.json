@@ -1,0 +1,67 @@
+{
+  "vendor": "omi",
+  "sources": [
+    "https://docs.omi.health/transcription",
+    "https://docs.omi.health/async"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Ordinary regional Medical batch request with the project dictionary disabled."
+      },
+      "literal": {
+        "status": "unsupported",
+        "override": {},
+        "note": "This exact public production switch has not been qualified. Reuse the standard saved capture and report its condition."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "This exact public production switch has not been qualified. Reuse the standard saved capture and report its condition."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The shared Omi adapter currently supports batch only."
+      },
+      "literal": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The shared Omi adapter currently supports batch only."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The shared Omi adapter currently supports batch only."
+      },
+      "natural": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The shared Omi adapter currently supports batch only."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "omi",
+      "mode": "batch",
+      "endpoint": "https://{omi_host}/v1/audio/transcriptions",
+      "model": "omi-medical-1",
+      "parameters": {
+        "model": "omi-medical-1",
+        "language": "en",
+        "dictionary": "false",
+        "response_format": "verbose_json"
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "vendor": "deepgram",
+  "sources": [
+    "https://developers.deepgram.com/docs/dictation",
+    "https://developers.deepgram.com/docs/smart-format",
+    "https://developers.deepgram.com/docs/models-languages-overview"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the medical model with ordinary smart formatting for clinician dictation without spoken commands."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "The baseline omits dictation, whose default is off. Ordinary punctuation and number formatting stay enabled."
+      },
+      "formatted": {
+        "status": "native",
+        "override": {
+          "dictation": "true",
+          "punctuate": "true"
+        },
+        "note": "Convert supported English spoken commands to punctuation and paragraph breaks. Keep the existing smart_format setting."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the medical model with ordinary smart formatting for clinician dictation without spoken commands."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "The baseline omits dictation, whose default is off. Ordinary punctuation and number formatting stay enabled."
+      },
+      "formatted": {
+        "status": "native",
+        "override": {
+          "dictation": "true",
+          "punctuate": "true"
+        },
+        "note": "Convert supported English spoken commands to punctuation and paragraph breaks. Keep the existing smart_format setting."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "deepgram",
+      "mode": "batch",
+      "model": "nova-3-medical",
+      "endpoint": "https://api.deepgram.com/v1/listen",
+      "parameters": {
+        "model": "nova-3-medical",
+        "language": "en",
+        "smart_format": "true",
+        "diarize": "false"
+      }
+    },
+    "live": {
+      "vendor": "deepgram",
+      "mode": "live",
+      "model": "nova-3-medical",
+      "endpoint": "wss://api.deepgram.com/v1/listen",
+      "parameters": {
+        "model": "nova-3-medical",
+        "language": "en",
+        "smart_format": "true",
+        "encoding": "linear16",
+        "sample_rate": 16000,
+        "channels": 1,
+        "interim_results": "true"
+      }
+    }
+  }
+}
