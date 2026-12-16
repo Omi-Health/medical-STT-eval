@@ -1,0 +1,142 @@
+{
+  "mistral": {
+    "config": {
+      "model": "voxtral-small-transcribe-3-0",
+      "parameters": {}
+    },
+    "bodies": {
+      "result": {
+        "text": "Example text.",
+        "model": "voxtral-small-transcribe-3-0"
+      }
+    }
+  },
+  "reson8": {
+    "config": {
+      "model": "rumble-2",
+      "parameters": {}
+    },
+    "bodies": {
+      "result": {
+        "text": "Example text."
+      }
+    }
+  },
+  "openai": {
+    "config": {
+      "model": "gpt-transcribe",
+      "parameters": {}
+    },
+    "bodies": {
+      "result": {
+        "text": "Example text."
+      }
+    }
+  },
+  "microsoft": {
+    "config": {
+      "model": "MAI-Transcribe-2",
+      "parameters": {}
+    },
+    "bodies": {
+      "result": {
+        "combinedPhrases": [
+          {
+            "text": "Example text."
+          }
+        ]
+      }
+    }
+  },
+  "assemblyai": {
+    "config": {
+      "model": "assemblyai-stt-3-7",
+      "parameters": {
+        "domain": "medical-v1"
+      }
+    },
+    "bodies": {
+      "finished": {
+        "speech_model_used": "assemblyai-stt-3-7",
+        "domain": "medical-v1",
+        "text": "Example text."
+      }
+    }
+  },
+  "speechmatics": {
+    "config": {
+      "model": "enhanced-medical",
+      "parameters": {}
+    },
+    "bodies": {
+      "finished": {
+        "job": {
+          "config": {
+            "transcription_config": {
+              "domain": "medical",
+              "operating_point": "enhanced"
+            }
+          }
+        }
+      },
+      "result": {
+        "metadata": {},
+        "results": [
+          {
+            "alternatives": [
+              {
+                "content": "Example"
+              }
+            ]
+          },
+          {
+            "alternatives": [
+              {
+                "content": "text"
+              }
+            ]
+          },
+          {
+            "attaches_to": "previous",
+            "alternatives": [
+              {
+                "content": "."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "soniox": {
+    "config": {
+      "model": "stt-async-v6",
+      "parameters": {}
+    },
+    "bodies": {
+      "result": {
+        "text": "Example text."
+      },
+      "finished": {
+        "model": "stt-async-v6"
+      }
+    }
+  },
+  "elevenlabs": {
+    "config": {
+      "model": "scribe_v3",
+      "parameters": {
+        "transcript_edit": "example"
+      }
+    },
+    "bodies": {
+      "result": {
+        "text": "Example text period",
+        "edited_transcript": {
+          "kind": "transcript",
+          "text": "Example text."
+        }
+      }
+    }
+  }
+}

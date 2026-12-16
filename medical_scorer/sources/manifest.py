@@ -1,10 +1,9 @@
-"""Build an English reference manifest from original public sources."""
+"""Build an English reference manifest from Hugging Face or a local source."""
 
 import argparse
 import hashlib
 import json
 import re
-import subprocess
 from pathlib import Path
 
 PRI = "c0e6c11528ec150f5ff98627f8e86c2d6e731c33"
@@ -23,30 +22,42 @@ HUB = {
 }
 
 
-def primock(repo):
-    def git(*args):
-        return subprocess.check_output(["git", "-C", str(repo), *args]).decode()
+def omi_rows(dataset):
+    """Read text at the same Hub revision as the audio, keeping the original source IDs."""
+    from audio import catalog
+    from huggingface_hub import hf_hub_download
 
-    files = git(
-        "ls-tree", "-r", "--name-only", PRI, "data/cleaned_transcripts"
-    ).splitlines()
-    audio = set(git("ls-tree", "-r", "--name-only", PRI, "data/raw_audio").splitlines())
-    for file in files:
-        if not file.endswith("_pure_text.txt"):
+    items = [item for item in catalog().values() if item["dataset"] == dataset]
+    source = items[0]
+    path = hf_hub_download(source["repo"], "metadata/references.jsonl",
+                           revision=source["revision"], repo_type="dataset")
+    with open(path, encoding="utf-8") as records:
+        for item, row in zip(items, map(json.loads, records), strict=True):
+            if (row["id"] != item["id"] or row["dataset"] != dataset
+                    or row["source_revision"] != item["source_revision"]
+                    or hashlib.sha256(row["reference"].encode()).hexdigest() != item["reference_sha256"]):
+                raise ValueError(f"reference differs from the pinned edition for {item['id']}")
+            yield row
+
+
+def primock(repo):
+    from audio import catalog
+    fallback = None
+    for item in catalog().values():
+        if item["dataset"] != "primock57":
             continue
-        session = Path(file).name.removesuffix("_pure_text.txt")
-        path = f"data/raw_audio/{session}_conversation.wav"
-        if path not in audio:
-            raise ValueError(f"Missing mixed recording for {session}")
-        yield dict(
-            id="primock/" + session,
-            dataset="primock57",
-            session=session,
-            reference=git("show", f"{PRI}:{file}").strip(),
-            source_revision=PRI,
-            audio_path=path,
-            historical_55=session not in {"day1_consultation07", "day3_consultation03"},
-        )
+        session = item["id"].split("/")[1]
+        file = repo / f"data/cleaned_transcripts/{session}_pure_text.txt"
+        if not file.exists():
+            if fallback is None:
+                fallback = {row["id"]: row for row in omi_rows("primock57")}
+            yield fallback[item["id"]]
+            continue
+        text = file.read_text(encoding="utf-8").strip()
+        if hashlib.sha256(text.encode()).hexdigest() != item["reference_sha256"]:
+            raise ValueError(f"reference differs from the pinned PriMock edition for {session}")
+        yield dict(id=item["id"], dataset="primock57", session=session, reference=text,
+                   source_revision=PRI, audio_path=item["path"], historical_55=item["historical_55"])
 
 
 def fareez(root):
@@ -95,6 +106,7 @@ def hub_rows(name):
             "transcription",
             "formatting_terms",
             "medical_terms_formatted",
+            "medical_terms",
         ]
         if name == "med-term"
         else [
@@ -126,6 +138,7 @@ def hub_rows(name):
                     reference=row["transcription_formatted"],
                     speaker=row["speaker_id"],
                     reference_spoken=row["transcription"],
+                    target_terms_spoken=row["medical_terms"],
                     formatting_terms=row["formatting_terms"],
                     target_terms=row["medical_terms_formatted"],
                 )
@@ -144,9 +157,9 @@ def hub_rows(name):
 
 def manifest(args):
     if args.dataset == "primock":
-        rows = list(primock(args.root))
+        rows = list(primock(args.root) if args.root else omi_rows("primock57"))
     elif args.dataset == "fareez":
-        rows = list(fareez(args.root))
+        rows = list(fareez(args.root) if args.root else omi_rows("fareez-osce"))
     else:
         rows = list(hub_rows(args.dataset))
     expected = {"primock": 57, "fareez": 272, "med-term": 200, "eka": 3619}[
@@ -173,7 +186,5 @@ if __name__ == "__main__":
         help="public Git checkout for PriMock or extracted original Fareez Data directory",
     )
     args = parser.parse_args()
-    if args.dataset in ("primock", "fareez") and args.root is None:
-        parser.error("this source requires --root")
     for record in manifest(args):
         print(json.dumps(record, ensure_ascii=False, sort_keys=True))

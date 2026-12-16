@@ -1,0 +1,88 @@
+{
+  "vendor": "google",
+  "sources": [
+    "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3",
+    "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages",
+    "https://docs.cloud.google.com/speech-to-text/docs/spoken-punctuation"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Google Speech V2 Chirp 3 en-US with automatic punctuation."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Reuse the standard transcript. No verified literal-command switch for Chirp 3 en-US."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The US en-US feature table omits spoken punctuation for Chirp 3. A preview formatting prompt is illustrated for synchronous Recognize. Its effect for BatchRecognize needs a separate qualification."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Google Speech V2 Chirp 3 en-US with automatic punctuation."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Reuse the standard transcript. No verified literal-command switch for Chirp 3 en-US."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "The US en-US feature table omits spoken punctuation for Chirp 3. A preview formatting prompt is illustrated for synchronous Recognize. Its effect for StreamingRecognize needs a separate qualification."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "google",
+      "mode": "batch",
+      "model": "chirp_3",
+      "endpoint": "{region}-speech.googleapis.com",
+      "location": "{region}",
+      "parameters": {
+        "model": "chirp_3",
+        "language_codes": [
+          "en-US"
+        ],
+        "features": {
+          "enable_automatic_punctuation": true
+        }
+      }
+    },
+    "live": {
+      "vendor": "google",
+      "mode": "live",
+      "model": "chirp_3",
+      "endpoint": "{region}-speech.googleapis.com",
+      "location": "{region}",
+      "parameters": {
+        "model": "chirp_3",
+        "language_codes": [
+          "en-US"
+        ],
+        "features": {
+          "enable_automatic_punctuation": true
+        }
+      }
+    }
+  }
+}

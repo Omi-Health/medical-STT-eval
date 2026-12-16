@@ -1,0 +1,72 @@
+{
+  "vendor": "gemini",
+  "sources": [
+    "https://cloud.google.com/vertex-ai/generative-ai/docs/multimodal/audio-understanding",
+    "https://ai.google.dev/api/models",
+    "https://openrouter.ai/google/gemini-4-neon"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "note": "File audio on Google Vertex using a fixed transcription instruction.",
+        "override": {}
+      },
+      "literal": {
+        "status": "unsupported",
+        "note": "No qualified Gemini Neon dictation variant.",
+        "override": {}
+      },
+      "formatted": {
+        "status": "unsupported",
+        "note": "No qualified Gemini Neon dictation variant.",
+        "override": {}
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "unsupported",
+        "note": "Neon does not advertise bidirectional audio streaming.",
+        "override": {}
+      },
+      "literal": {
+        "status": "unsupported",
+        "note": "Neon does not advertise bidirectional audio streaming.",
+        "override": {}
+      },
+      "formatted": {
+        "status": "unsupported",
+        "note": "Neon does not advertise bidirectional audio streaming.",
+        "override": {}
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "gemini",
+      "mode": "batch",
+      "publisher_model": "google/gemini-4-neon",
+      "model": "gemini-4-neon",
+      "endpoint": "https://aiplatform.googleapis.com/v1/projects/{project}/locations/global/publishers/google/models/gemini-4-neon:generateContent",
+      "parameters": {
+        "instruction": "Transcribe the English speech as spoken, including repetitions and corrections. Return the transcript in the transcript field. Use an empty string if there is no speech.",
+        "mimeType": "audio/flac",
+        "generationConfig": {
+          "temperature": 0,
+          "responseMimeType": "application/json",
+          "responseSchema": {
+            "type": "OBJECT",
+            "properties": {
+              "transcript": {
+                "type": "STRING"
+              }
+            },
+            "required": [
+              "transcript"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

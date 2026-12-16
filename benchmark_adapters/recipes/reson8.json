@@ -1,0 +1,83 @@
+{
+  "vendor": "reson8",
+  "sources": [
+    "https://docs.reson8.dev/speech-to-text/models/",
+    "https://docs.reson8.dev/api/speech-to-text/prerecorded/",
+    "https://docs.reson8.dev/api/speech-to-text/realtime/",
+    "https://docs.reson8.dev/speech-to-text/realtime/"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Rumble-2 transcribes English, with digits and natural filler handling by default."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Reuse the standard result. The verbatim filler option retains disfluencies and does not control dictated commands."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "No general command-rendering option is documented. Number formatting handles numeric words and digits only."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use normal transcription on natural clinical dictation."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Paced English realtime transcription. Save confirmed full-session results."
+      },
+      "literal": {
+        "status": "unsupported",
+        "override": {},
+        "note": "This realtime dictation condition has no qualified recipe."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "This realtime dictation condition has no qualified recipe."
+      },
+      "natural": {
+        "status": "unsupported",
+        "override": {},
+        "note": "This realtime dictation condition has no qualified recipe."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "reson8",
+      "mode": "batch",
+      "model": "rumble-2",
+      "endpoint": "https://api.reson8.dev/v1/speech-to-text/prerecorded",
+      "parameters": {
+        "language": "en",
+        "model": "rumble-2"
+      }
+    },
+    "live": {
+      "vendor": "reson8",
+      "mode": "live",
+      "model": "rumble-2",
+      "endpoint": "wss://api.reson8.dev/v1/speech-to-text/realtime",
+      "parameters": {
+        "model": "rumble-2",
+        "encoding": "pcm_s16le",
+        "sample_rate": 16000,
+        "channels": 1,
+        "language": "en",
+        "include_interim": true,
+        "include_timestamps": true,
+        "diarize": false
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "vendor": "speechmatics",
+  "sources": [
+    "https://docs.speechmatics.com/speech-to-text/models",
+    "https://docs.speechmatics.com/speech-to-text/formatting"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Enhanced Medical is documented for dictation and ambient clinical audio. Keep the existing medical domain."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the captured medical transcript. No separate spoken-command preservation control is documented for this model."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Enhanced Medical formats numbers and units. enable_entities adds JSON annotations. The documented punctuation controls do not implement spoken layout commands."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the documented benchmark capture for this route."
+      },
+      "natural": {
+        "status": "baseline",
+        "override": {},
+        "note": "Enhanced Medical is documented for dictation and ambient clinical audio. Keep the existing medical domain."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Use the captured medical transcript. No separate spoken-command preservation control is documented for this model."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Enhanced Medical formats numbers and units. enable_entities adds JSON annotations. The documented punctuation controls do not implement spoken layout commands."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "speechmatics",
+      "mode": "batch",
+      "model": "enhanced-medical",
+      "endpoint": "https://us1.asr.api.speechmatics.com/v2/jobs",
+      "parameters": {
+        "type": "transcription",
+        "transcription_config": {
+          "operating_point": "enhanced",
+          "domain": "medical",
+          "language": "en"
+        }
+      }
+    },
+    "live": {
+      "vendor": "speechmatics",
+      "mode": "live",
+      "model": "enhanced-medical",
+      "endpoint": "wss://us.rt.speechmatics.com/v2",
+      "parameters": {
+        "message": "StartRecognition",
+        "audio_format": {
+          "type": "raw",
+          "encoding": "pcm_s16le",
+          "sample_rate": 16000
+        },
+        "transcription_config": {
+          "operating_point": "enhanced",
+          "domain": "medical",
+          "language": "en",
+          "enable_partials": true
+        }
+      }
+    }
+  }
+}

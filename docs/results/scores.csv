@@ -1,0 +1,127 @@
+dataset,mode,model,setting,expected,returned,review_flagged,missing,status,word_reference,word_edits,medical_reference,medical_edits,drug_reference,drug_edits,amount_reference,amount_missing,ordered_reference,ordered_wrong_missing,ordered_unverifiable
+Eka,Batch,AssemblyAI 3.7,Standard,3619,3619,0,0,complete,55430,4881,8961,484,193,154,1396,76,1182,61,24
+Eka,Batch,Deepgram Nova-3 Medical,Standard,3619,3619,0,0,complete,55430,5079,8961,380,193,31,1396,118,1182,84,180
+Eka,Batch,ElevenLabs Scribe v3,Standard,3619,3619,0,0,complete,55430,4313,8961,353,193,48,1396,37,1182,30,16
+Eka,Batch,Google Chirp 3,Standard,3619,3611,0,8,gaps,55430,4196,8961,347,193,46,1396,42,1182,21,16
+Eka,Batch,Microsoft MAI-2.5,Standard,3619,3619,0,0,complete,55430,4129,8961,342,193,46,1396,36,1182,44,15
+Eka,Batch,Omi Medical 2,Standard,3619,3616,0,3,gaps,55430,2448,8961,228,193,23,1396,21,1182,11,2
+Eka,Batch,OpenAI GPT Transcribe,Standard,3619,3619,0,0,complete,55430,4465,8961,388,193,74,1396,58,1182,41,6
+Eka,Batch,Reson8 Rumble-2,Standard,3619,3619,0,0,complete,55430,5143,8961,459,193,122,1396,93,1182,78,10
+Eka,Batch,Soniox v6,Standard,3619,3619,0,0,complete,55430,5629,8961,524,193,92,1396,76,1182,83,13
+Eka,Batch,Speechmatics Enhanced Medical,Standard,3619,3619,0,0,complete,55430,5380,8961,350,193,40,1396,123,1182,121,15
+Eka,Batch,Voxtral Small Transcribe 3,Standard,3619,3619,0,0,complete,55430,6306,8961,516,193,57,1396,172,1182,161,38
+Fareez OSCE,Batch,AssemblyAI 3.7,Standard,272,272,0,0,complete,363050,19866,24356,392,494,30,16,1,10,0,0
+Fareez OSCE,Batch,Deepgram Nova-3 Medical,Standard,272,272,0,0,complete,363050,23027,24356,456,494,29,16,1,10,0,0
+Fareez OSCE,Batch,ElevenLabs Scribe v3,Standard,272,272,0,0,complete,363050,21908,24356,406,494,31,16,1,10,0,0
+Fareez OSCE,Batch,Google Chirp 3,Standard,272,271,0,1,gaps,363050,28452,24356,693,494,37,16,1,10,0,0
+Fareez OSCE,Batch,Microsoft MAI-2.5,Standard,272,272,0,0,complete,363050,23574,24356,408,494,40,16,1,10,0,0
+Fareez OSCE,Batch,Omi Medical 2,Standard,272,272,0,0,complete,363050,17937,24356,390,494,30,16,1,10,0,0
+Fareez OSCE,Batch,OpenAI GPT Transcribe,Standard,272,272,0,0,complete,363050,23680,24356,441,494,31,16,2,10,0,0
+Fareez OSCE,Batch,Reson8 Rumble-2,Standard,272,272,0,0,complete,363050,19699,24356,444,494,49,16,1,10,0,0
+Fareez OSCE,Batch,Soniox v6,Standard,272,272,0,0,complete,363050,23381,24356,433,494,36,16,1,10,0,0
+Fareez OSCE,Batch,Speechmatics Enhanced Medical,Standard,272,272,0,0,complete,363050,20738,24356,482,494,35,16,1,10,0,0
+Fareez OSCE,Batch,Voxtral Small Transcribe 3,Standard,272,272,0,0,complete,363050,24585,24356,502,494,48,16,1,10,0,0
+MultiMed,Batch,AssemblyAI 3.7,Standard,4751,4751,0,0,complete,135443,18758,5071,689,77,10,158,19,21,1,0
+MultiMed,Batch,Deepgram Nova-3 Medical,Standard,4751,4751,0,0,complete,135443,19965,5071,666,77,12,158,23,21,1,0
+MultiMed,Batch,ElevenLabs Scribe v3,Standard,4751,4751,0,0,complete,135443,18947,5071,648,77,10,158,20,21,2,0
+MultiMed,Batch,Google Chirp 3,Standard,4751,4744,0,7,gaps,135443,19656,5071,686,77,9,158,21,21,1,0
+MultiMed,Batch,Microsoft MAI-2.5,Standard,4751,4751,0,0,complete,135443,17938,5071,637,77,11,158,20,21,1,0
+MultiMed,Batch,Omi Medical 2,Standard,4751,4749,0,2,gaps,135443,18638,5071,675,77,9,158,19,21,1,0
+MultiMed,Batch,OpenAI GPT Transcribe,Standard,4751,4751,0,0,complete,135443,18146,5071,657,77,9,158,21,21,1,0
+MultiMed,Batch,Reson8 Rumble-2,Standard,4751,4751,0,0,complete,135443,18604,5071,688,77,10,158,20,21,2,0
+MultiMed,Batch,Soniox v6,Standard,4751,4751,0,0,complete,135443,19895,5071,714,77,13,158,22,21,2,0
+MultiMed,Batch,Speechmatics Enhanced Medical,Standard,4751,4751,0,0,complete,135443,19580,5071,672,77,9,158,22,21,1,0
+MultiMed,Batch,Voxtral Small Transcribe 3,Standard,4751,4751,0,0,complete,135443,18024,5071,663,77,8,158,20,21,1,0
+PriMock57,Batch,AssemblyAI 3.7,Standard,57,57,0,0,complete,85359,7107,4129,181,225,46,19,1,25,1,0
+PriMock57,Batch,Deepgram Nova-3 Medical,Standard,57,57,0,0,complete,85359,7749,4129,207,225,50,19,1,25,1,0
+PriMock57,Batch,ElevenLabs Scribe v3,Standard,57,57,0,0,complete,85359,7060,4129,163,225,32,19,1,25,1,0
+PriMock57,Batch,Google Chirp 3,Standard,57,57,0,0,complete,85359,7671,4129,191,225,41,19,3,25,2,0
+PriMock57,Batch,Microsoft MAI-2.5,Standard,57,57,0,0,complete,85359,7178,4129,171,225,47,19,1,25,1,0
+PriMock57,Batch,Omi Medical 2,Standard,57,57,0,0,complete,85359,6797,4129,172,225,39,19,1,25,1,1
+PriMock57,Batch,OpenAI GPT Transcribe,Standard,57,57,0,0,complete,85359,9508,4129,201,225,39,19,1,25,1,0
+PriMock57,Batch,Reson8 Rumble-2,Standard,57,57,0,0,complete,85359,7215,4129,199,225,46,19,1,25,1,0
+PriMock57,Batch,Soniox v6,Standard,57,57,0,0,complete,85359,7669,4129,198,225,55,19,1,25,1,0
+PriMock57,Batch,Speechmatics Enhanced Medical,Standard,57,57,0,0,complete,85359,7870,4129,204,225,41,19,1,25,2,0
+PriMock57,Batch,Voxtral Small Transcribe 3,Standard,57,57,0,0,complete,85359,9841,4129,179,225,37,19,1,25,1,0
+MED-Term,Dictation,Deepgram Nova-3 Medical,Dictation,200,200,0,0,complete,28844,1745,2494,21,9,0,38,10,17,5,0
+MED-Term,Dictation,Deepgram Nova-3 Medical,Standard,200,200,0,0,complete,28844,4537,2494,25,9,0,38,5,17,1,0
+MED-Term,Dictation,ElevenLabs Scribe v3,Standard,200,200,0,0,complete,28844,2973,2494,20,9,0,38,0,17,0,0
+MED-Term,Dictation,ElevenLabs Scribe v3,Transcript edit,200,196,0,4,gaps,28844,2667,2494,190,9,0,38,0,17,0,0
+MED-Term,Dictation,Omi Medical 2,Formatted,200,200,0,0,complete,28844,996,2494,26,9,1,38,0,17,2,0
+MED-Term,Dictation,Omi Medical 2,Standard,200,200,0,0,complete,28844,2394,2494,26,9,1,38,0,17,1,0
+MED-Term,Dictation,OpenAI GPT Transcribe,Formatting prompt,200,200,0,0,complete,28844,4227,2494,40,9,4,38,3,17,0,0
+MED-Term,Dictation,OpenAI GPT Transcribe,Standard,200,200,0,0,complete,28844,3932,2494,34,9,4,38,3,17,0,0
+Med-Dictate,Dictation,Deepgram Nova-3 Medical,Dictation,24,24,0,0,complete,6606,451,764,21,34,1,79,20,31,1,1
+Med-Dictate,Dictation,Deepgram Nova-3 Medical,Standard,24,24,0,0,complete,6606,2524,764,240,34,1,79,16,31,0,0
+Med-Dictate,Dictation,ElevenLabs Scribe v3,Standard,24,24,0,0,complete,6606,2134,764,205,34,0,79,12,31,0,0
+Med-Dictate,Dictation,ElevenLabs Scribe v3,Transcript edit,24,24,0,0,complete,6606,923,764,45,34,0,79,12,31,0,0
+Med-Dictate,Dictation,Omi Medical 2,Formatted,24,24,0,0,complete,6606,278,764,19,34,1,79,4,31,0,0
+Med-Dictate,Dictation,Omi Medical 2,Standard,24,24,0,0,complete,6606,791,764,34,34,1,79,7,31,0,0
+Med-Dictate,Dictation,OpenAI GPT Transcribe,Formatting prompt,24,24,0,0,complete,6606,1023,764,59,34,0,79,12,31,0,0
+Med-Dictate,Dictation,OpenAI GPT Transcribe,Standard,24,24,0,0,complete,6606,763,764,25,34,0,79,12,31,0,0
+Eka,Realtime,AssemblyAI 3.7,Standard,3619,3619,0,0,complete,55430,4769,8961,477,193,161,1396,55,1182,46,26
+Eka,Realtime,Deepgram Nova-3 Medical,Standard,3619,3619,0,0,complete,55430,5910,8961,477,193,34,1396,131,1182,83,194
+Eka,Realtime,ElevenLabs Scribe v3 Live,Standard,3619,3619,0,0,complete,55430,4933,8961,413,193,82,1396,63,1182,52,27
+Eka,Realtime,Google Chirp 3,Standard,3619,3619,0,0,complete,55430,4282,8961,355,193,47,1396,42,1182,22,15
+Eka,Realtime,Microsoft MAI-2 Streaming,Standard,3619,3619,0,0,complete,55430,4302,8961,346,193,47,1396,43,1182,65,2
+Eka,Realtime,Omi Medical 2,Closing transcript,3619,3619,0,0,complete,55430,2531,8961,228,193,23,1396,22,1182,11,2
+Eka,Realtime,OpenAI GPT Transcribe,Standard,3619,3619,0,0,complete,55430,4562,8961,392,193,81,1396,60,1182,48,6
+Eka,Realtime,Reson8 Rumble-2,Standard,3619,3619,0,0,complete,55430,5079,8961,472,193,139,1396,82,1182,70,6
+Eka,Realtime,Soniox v6,Standard,3619,3619,0,0,complete,55430,8537,8961,763,193,67,1396,135,1182,149,7
+Eka,Realtime,Speechmatics Enhanced Medical,Standard,3619,3619,0,0,complete,55430,5395,8961,370,193,44,1396,132,1182,137,10
+Eka,Realtime,Voxtral Mini Realtime 3,Standard,3619,3618,0,1,gaps,55430,5875,8961,408,193,43,1396,86,1182,150,8
+Fareez OSCE,Realtime,AssemblyAI 3.7,Standard,272,272,0,0,complete,363050,20322,24356,442,494,37,16,1,10,0,0
+Fareez OSCE,Realtime,Deepgram Nova-3 Medical,Standard,272,272,0,0,complete,363050,25373,24356,588,494,38,16,2,10,1,0
+Fareez OSCE,Realtime,ElevenLabs Scribe v3 Live,Standard,272,268,0,4,gaps,363050,29811,24356,902,494,43,16,1,10,2,0
+Fareez OSCE,Realtime,Google Chirp 3,Standard,272,272,0,0,complete,363050,27394,24356,839,494,63,16,1,10,0,0
+Fareez OSCE,Realtime,Microsoft MAI-2 Streaming,Standard,272,272,0,0,complete,363050,21876,24356,427,494,36,16,1,10,0,0
+Fareez OSCE,Realtime,Omi Medical 2,Closing transcript,272,272,224,0,flagged,363050,18717,24356,444,494,31,16,1,10,0,0
+Fareez OSCE,Realtime,OpenAI GPT Transcribe,Standard,272,272,0,0,complete,363050,37641,24356,3004,494,38,16,1,10,0,0
+Fareez OSCE,Realtime,Reson8 Rumble-2,Standard,272,272,0,0,complete,363050,19758,24356,445,494,52,16,1,10,0,0
+Fareez OSCE,Realtime,Soniox v6,Standard,272,272,0,0,complete,363050,23783,24356,443,494,36,16,1,10,0,0
+Fareez OSCE,Realtime,Speechmatics Enhanced Medical,Standard,272,272,0,0,complete,363050,21195,24356,454,494,32,16,1,10,1,0
+Fareez OSCE,Realtime,Voxtral Mini Realtime 3,Standard,272,261,0,11,gaps,363050,38188,24356,1348,494,67,16,1,10,0,0
+MED-Term,Realtime,AssemblyAI 3.7,Standard,200,200,0,0,complete,28844,3648,2494,31,9,4,38,0,17,0,0
+MED-Term,Realtime,Deepgram Nova-3 Medical,Dictation,200,200,0,0,complete,28844,1930,2494,40,9,1,38,13,17,6,0
+MED-Term,Realtime,ElevenLabs Scribe v3 Live,Standard,200,200,0,0,complete,28844,4788,2494,34,9,0,38,3,17,0,0
+MED-Term,Realtime,Google Chirp 3,Standard,200,200,0,0,complete,28844,4651,2494,40,9,0,38,3,17,3,0
+MED-Term,Realtime,Microsoft MAI-2 Streaming,Standard,200,200,0,0,complete,28844,3572,2494,29,9,0,38,2,17,0,0
+MED-Term,Realtime,Omi Medical 2,Formatted,200,200,2,0,flagged,28844,1036,2494,28,9,1,38,0,17,0,0
+MED-Term,Realtime,OpenAI GPT Transcribe,Standard,200,200,0,0,complete,28844,3933,2494,27,9,4,38,3,17,0,0
+MED-Term,Realtime,Reson8 Rumble-2,Standard,200,200,0,0,complete,28844,4659,2494,41,9,5,38,3,17,0,0
+MED-Term,Realtime,Soniox v6,Standard,200,200,0,0,complete,28844,4504,2494,32,9,3,38,0,17,0,0
+MED-Term,Realtime,Speechmatics Enhanced Medical,Standard,200,200,0,0,complete,28844,4670,2494,28,9,0,38,3,17,0,0
+MED-Term,Realtime,Voxtral Mini Realtime 3,Standard,200,200,0,0,complete,28844,4566,2494,26,9,0,38,3,17,0,0
+Med-Dictate,Realtime,AssemblyAI 3.7,Standard,24,24,0,0,complete,6606,928,764,14,34,0,79,10,31,0,0
+Med-Dictate,Realtime,Deepgram Nova-3 Medical,Dictation,24,24,0,0,complete,6606,606,764,30,34,1,79,20,31,1,1
+Med-Dictate,Realtime,ElevenLabs Scribe v3 Live,Standard,24,24,0,0,complete,6606,2387,764,191,34,0,79,15,31,0,0
+Med-Dictate,Realtime,Google Chirp 3,Standard,24,24,0,0,complete,6606,2255,764,226,34,0,79,12,31,0,0
+Med-Dictate,Realtime,Microsoft MAI-2 Streaming,Standard,24,24,0,0,complete,6606,1449,764,124,34,1,79,12,31,0,0
+Med-Dictate,Realtime,Omi Medical 2,Formatted,24,24,0,0,complete,6606,392,764,35,34,1,79,3,31,0,0
+Med-Dictate,Realtime,OpenAI GPT Transcribe,Standard,24,24,0,0,complete,6606,767,764,27,34,0,79,14,31,0,0
+Med-Dictate,Realtime,Reson8 Rumble-2,Standard,24,24,0,0,complete,6606,2371,764,227,34,2,79,12,31,0,0
+Med-Dictate,Realtime,Soniox v6,Standard,24,24,0,0,complete,6606,2288,764,234,34,1,79,3,31,0,0
+Med-Dictate,Realtime,Speechmatics Enhanced Medical,Standard,24,24,0,0,complete,6606,2306,764,231,34,0,79,13,31,0,0
+Med-Dictate,Realtime,Voxtral Mini Realtime 3,Standard,24,24,0,0,complete,6606,2350,764,242,34,2,79,12,31,0,0
+MultiMed,Realtime,AssemblyAI 3.7,Standard,4751,4751,0,0,complete,135443,17997,5071,680,77,11,158,20,21,2,0
+MultiMed,Realtime,Deepgram Nova-3 Medical,Standard,4751,4751,0,0,complete,135443,21136,5071,703,77,12,158,25,21,1,2
+MultiMed,Realtime,ElevenLabs Scribe v3 Live,Standard,4751,4750,0,1,gaps,135443,20156,5071,700,77,12,158,20,21,1,0
+MultiMed,Realtime,Google Chirp 3,Standard,4751,4751,0,0,complete,135443,20122,5071,697,77,14,158,21,21,1,0
+MultiMed,Realtime,Microsoft MAI-2 Streaming,Standard,4751,4751,0,0,complete,135443,17508,5071,655,77,10,158,21,21,2,0
+MultiMed,Realtime,Omi Medical 2,Closing transcript,4751,4751,0,0,complete,135443,18635,5071,673,77,8,158,19,21,1,0
+MultiMed,Realtime,OpenAI GPT Transcribe,Standard,4751,4751,0,0,complete,135443,18256,5071,656,77,11,158,21,21,1,0
+MultiMed,Realtime,Reson8 Rumble-2,Standard,4751,4751,0,0,complete,135443,19109,5071,717,77,10,158,20,21,2,0
+MultiMed,Realtime,Soniox v6,Standard,4751,4751,0,0,complete,135443,20148,5071,717,77,11,158,22,21,2,0
+MultiMed,Realtime,Speechmatics Enhanced Medical,Standard,4751,4751,0,0,complete,135443,19724,5071,667,77,8,158,22,21,5,0
+MultiMed,Realtime,Voxtral Mini Realtime 3,Standard,4751,4748,0,3,gaps,135443,19495,5071,723,77,16,158,20,21,1,0
+PriMock57,Realtime,AssemblyAI 3.7,Standard,57,57,0,0,complete,85359,8932,4129,211,225,37,19,2,25,3,0
+PriMock57,Realtime,Deepgram Nova-3 Medical,Standard,57,57,0,0,complete,85359,9196,4129,239,225,51,19,1,25,1,1
+PriMock57,Realtime,ElevenLabs Scribe v3 Live,Standard,57,57,0,0,complete,85359,7558,4129,213,225,49,19,2,25,2,0
+PriMock57,Realtime,Google Chirp 3,Standard,57,57,0,0,complete,85359,10108,4129,297,225,64,19,3,25,2,0
+PriMock57,Realtime,Microsoft MAI-2 Streaming,Standard,57,57,0,0,complete,85359,8797,4129,193,225,52,19,1,25,1,0
+PriMock57,Realtime,Omi Medical 2,Closing transcript,57,57,3,0,flagged,85359,7222,4129,201,225,40,19,1,25,1,0
+PriMock57,Realtime,OpenAI GPT Transcribe,Standard,57,57,0,0,complete,85359,9618,4129,183,225,33,19,1,25,1,1
+PriMock57,Realtime,Reson8 Rumble-2,Standard,57,57,0,0,complete,85359,7115,4129,191,225,46,19,1,25,1,0
+PriMock57,Realtime,Soniox v6,Standard,57,57,0,0,complete,85359,8455,4129,187,225,50,19,2,25,1,0
+PriMock57,Realtime,Speechmatics Enhanced Medical,Standard,57,57,0,0,complete,85359,7790,4129,196,225,41,19,1,25,3,0
+PriMock57,Realtime,Voxtral Mini Realtime 3,Standard,57,57,0,0,complete,85359,9826,4129,211,225,40,19,1,25,1,1

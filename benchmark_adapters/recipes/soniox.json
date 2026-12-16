@@ -1,0 +1,101 @@
+{
+  "vendor": "soniox",
+  "sources": [
+    "https://docs.soniox.com/stt/models",
+    "https://docs.soniox.com/stt/concepts/context"
+  ],
+  "modes": {
+    "batch": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "English v6 transcription."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Both v6 models write spoken commands such as new line as words. Reuse the standard transcript."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Soniox assigns execution of spoken commands to the application. A shared offline renderer can consume the literal transcript."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "context": {
+            "general": [
+              {
+                "key": "domain",
+                "value": "clinical dictation"
+              }
+            ]
+          }
+        },
+        "note": "Experimental generic domain hint on natural dictation. This carries no per-recording vocabulary."
+      }
+    },
+    "live": {
+      "standard": {
+        "status": "baseline",
+        "override": {},
+        "note": "English v6 transcription."
+      },
+      "literal": {
+        "status": "baseline",
+        "override": {},
+        "note": "Both v6 models write spoken commands such as new line as words. Reuse the standard transcript."
+      },
+      "formatted": {
+        "status": "unsupported",
+        "override": {},
+        "note": "Soniox assigns execution of spoken commands to the application. A shared offline renderer can consume the literal transcript."
+      },
+      "natural": {
+        "status": "prompted",
+        "override": {
+          "context": {
+            "general": [
+              {
+                "key": "domain",
+                "value": "clinical dictation"
+              }
+            ]
+          }
+        },
+        "note": "Experimental generic domain hint on natural dictation. This carries no per-recording vocabulary."
+      }
+    }
+  },
+  "requests": {
+    "batch": {
+      "vendor": "soniox",
+      "mode": "batch",
+      "model": "stt-async-v6",
+      "endpoint": "https://api.soniox.com/v1/transcriptions",
+      "parameters": {
+        "model": "stt-async-v6",
+        "language_hints": [
+          "en"
+        ]
+      }
+    },
+    "live": {
+      "vendor": "soniox",
+      "mode": "live",
+      "model": "stt-rt-v6",
+      "endpoint": "wss://stt-rt.soniox.com/transcribe-websocket",
+      "parameters": {
+        "model": "stt-rt-v6",
+        "language_hints": [
+          "en"
+        ],
+        "audio_format": "pcm_s16le",
+        "sample_rate": 16000,
+        "num_channels": 1,
+        "enable_endpoint_detection": true
+      }
+    }
+  }
+}

@@ -1,9 +1,4 @@
-# ============================================
-# Medical STT Benchmark - .gitignore
-# ============================================
-
-# ==================== SENSITIVE FILES ====================
-# NEVER commit these - they contain API keys and secrets
+# Credentials
 .env
 .env.local
 .env.*.local
@@ -11,88 +6,45 @@
 secrets.json
 credentials.json
 *_credentials.json
-api_keys.txt
 
-# ==================== PYTHON ====================
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
+build/
+dist/
 .venv/
 venv/
-ENV/
-env/
-.conda/
+.pytest_cache/
+.coverage
 
-# ==================== DATA FILES ====================
-# WAV files tracked via Git LFS (see .gitattributes)
-# Other audio formats excluded
-data/raw_audio/*.mp3
-data/raw_audio/*.flac
-data/raw_audio/*.txt
-data/raw_transcripts/
-
-# ==================== RESULTS ====================
-# Generated transcripts - now tracked for reproducibility
-transcribe/results/
-
-# Keep metrics and comparisons for leaderboard
-!results/metrics/
-!results/comparisons/
-
-# ==================== IDE & EDITORS ====================
+# Editors and OS
 .idea/
 .vscode/
 *.swp
-*.swo
 *~
 .DS_Store
 Thumbs.db
-
-# ==================== JUPYTER ====================
 .ipynb_checkpoints/
-*.ipynb
 
-# ==================== TESTING ====================
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-.nox/
-
-# ==================== BUILD ====================
+# Local scratch
 *.log
 *.tmp
-*.temp
-
-# ==================== EXTERNAL EXAMPLES ====================
-# These are external repos included for reference
-BringingAdvancedSpeechToTextCapabilitiesToYourApp/
-apple-speechanalyzer-cli-example/
-
-# ==================== LOCAL NOTES ====================
-# Author's working notes and exploratory analysis
-private_analysis/
-
-# ==================== MISC ====================
 *.bak
 *.orig
 .claude/
+private_analysis/
+
+# Local evaluation inputs, outputs and raw provider responses from the quickstart
+/local-receipts/
+/audio/
+/files.jsonl
+/standard.jsonl
+/dictation.jsonl
+/refs.jsonl
+/omi.jsonl
+/other.jsonl
+/deepgram.jsonl
+
+# Local comparison runs, including audio, transcripts and judge receipts
+/runs/
